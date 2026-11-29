@@ -1,7 +1,7 @@
 ---
 type: brief
-brief_date: 2026-11-28
-generated: 2026-11-28T06:09
+brief_date: 2026-11-29
+generated: 2026-11-29T06:11
 about: >-
   Rewritten every morning by Claude (Command Center scheduled task) and embedded in Today.md.
   Weekend briefs leave out work. Today.md shows "## Forecasts" at the top and "## Today" under Morning brief. Overwritten each run; the daily note is the record, not this file.
@@ -9,11 +9,11 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Clouds and sun with a high of 56°, a west wind gusting to 22 mph and no rain; tonight is partly cloudy with a low of 34°.
+**Fishersville.** Times of clouds and sun with a high of 59° and a 25% chance of rain by day; periods of rain tonight (96%, about half an inch) with a low of 46°.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A Winter Weather Advisory runs until 8am; after that today clears to sun with a high near 36° and west winds gusting to 44 mph, easing this afternoon, and tonight is partly cloudy with a low around 29°. Sunday is mostly cloudy with a high near 44° and a slight chance of rain around 2pm, then rain arrives after 7pm with south winds gusting to 46 mph and mixes with snow after 4am Monday.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Today is mostly cloudy with a high near 45° and south gusts to 36 mph, and tonight brings rain, a low near 32° and gusts to 44 mph. Monday's rain may mix with snow after 10am as temperatures fall to 31° under northwest gusts to 49 mph; after that the week dries out and warms to 51° by Thursday, with rain Friday and rain and snow likely Saturday. NWS lists no active advisories, watches or warnings.
 
-**Freezing and snow, 7 days:** Tonight 29°, Sunday night 30°, Monday 32°, Monday night 22°, Tuesday night 27°. Rain mixing with snow late Sunday night and snow Monday morning, little or no accumulation either time; Friday brings rain likely with a high near 50°.
+**Freezing and snow, 7 days:** Tonight 32°, Monday falling to 31° by 3pm, Monday night 23°, Tuesday night 27°. Rain mixing with snow Monday, little or no accumulation; rain and snow likely Saturday, no amount given.
 
 ## Today
 
@@ -21,11 +21,11 @@ about: >-
 - Nothing on the calendar.
 
 **Worth knowing**
-- Seven personal tasks are due or overdue, six of them overdue; the only one due today is checking the traditional IRA for pre-tax money before the backdoor Roth conversion, which has a December 15 deadline.
-- The p1 is sizing and signing Allison's 2026 solo 401(k) deferral election, overdue since Wednesday and legally due by December 31; it hangs on the overdue quarterly finance review and the $3,000 November transfer to Ally Savings, so one open afternoon could clear all three.
-- The whole day is open. The South River is still high and stained after the Thanksgiving storm, so Mossy, Beaver or Buffalo in the early afternoon is the better bet if you fish.
+- Six personal tasks are due today and none are overdue. The p1 is Allison's 2026 solo 401(k) deferral election, which must be signed by December 31; the traditional IRA check before the Roth conversion has a December 15 deadline.
+- The weekly finance review and meal planning (6pm) both land today, so the evening is spoken for before the 7pm check-in.
+- The day is open and dry until the rain arrives this evening. The South River is the most fishable it has been since the storm, best from late morning to mid-afternoon.
 
 **For Claude**
 No open requests.
 
-<small>Written 6:09am from Google Calendar, Todoist, AccuWeather (Fishersville) and NWS Snowshoe.</small>
+<small>Written 6:11am from Google Calendar, Todoist, AccuWeather (Fishersville) and NWS Snowshoe.</small>
