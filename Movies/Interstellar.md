@@ -14,4 +14,4 @@ my_rating:
 
 As Earth's crops fail, a former test pilot leads a team through a wormhole in search of a new home for humanity, gambling years of his life against the survival of the children he leaves behind.
 
-Directed by [[Christopher Nolan]].
+Directed by [[Christopher Nolan]]. Stars [[Michael Caine]].

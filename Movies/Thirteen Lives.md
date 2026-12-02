@@ -14,4 +14,4 @@ my_rating:
 
 A dramatization of the 2018 global effort to rescue a Thai youth soccer team and their coach trapped deep inside the flooded Tham Luang cave.
 
-Often paired with [[The Rescue]], the documentary on the same cave rescue.
+Directed by [[Ron Howard]]. Often paired with [[The Rescue]], the documentary on the same cave rescue.

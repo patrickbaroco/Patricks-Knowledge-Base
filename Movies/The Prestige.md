@@ -14,4 +14,4 @@ my_rating: 5
 
 Two rival Victorian-era magicians turn a bitter feud into deadly obsession as each tries to uncover the secret behind the other's greatest illusion.
 
-Directed by [[Christopher Nolan]].
+Directed by [[Christopher Nolan]]. Stars [[Michael Caine]].

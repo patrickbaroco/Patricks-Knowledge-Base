@@ -13,3 +13,5 @@ my_rating:
 ---
 
 In 1970s Massachusetts, an out-of-work carpenter masterminds an audacious art museum heist that soon begins to unravel.
+
+Directed by [[Kelly Reichardt]].

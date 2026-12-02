@@ -14,4 +14,4 @@ my_rating:
 
 Three years after a man-made virus wiped out most of humanity and turned survivors into nocturnal mutants, military virologist Robert Neville lives alone in an empty New York with his dog, searching for a cure.
 
-Often thought of alongside [[World War Z]].
+Directed by [[Francis Lawrence]]. Often thought of alongside [[World War Z]].

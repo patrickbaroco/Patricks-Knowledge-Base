@@ -17,3 +17,5 @@ my_rating:
 A widowed, bigoted Korean War veteran forms an unlikely bond with the Hmong teenager next door after the boy tries to steal his prized 1972 Gran Torino, drawing him into a confrontation with a local gang.
 
 Directed by [[Clint Eastwood]].
+
+Collections: [[Honor]].

@@ -14,4 +14,4 @@ my_rating:
 
 A renowned Polish-Jewish pianist fights to survive in Warsaw, hiding among the ruins as the Nazis destroy the ghetto around him.
 
-Holocaust drama — often paired with [[Schindler's List]].
+Directed by [[Roman Polanski]]. Holocaust drama — often paired with [[Schindler's List]].

@@ -1,28 +1,30 @@
 ---
 type: brief
-brief_date: 2026-11-30
-generated: 2026-11-30T13:25
-headline: "Rounds are behind you, Patrick. One half-hour council, then the afternoon opens."
-day_start: "06:00"
+brief_date: "2026-12-02"
+generated: "2026-12-02T06:10"
+headline: "Rounds and meetings run nearly unbroken until a quarter to four, Patrick, then the evening is clear."
+day_start: "06:30"
 acts:
-  - label: "7 – 11:45 AM"
-    until: "11:45"
-    text: "Tonal at 7, then admissions rounds at ANR from 9 to 11:45."
-    motif: dawn
-  - label: "11:45 AM – 3 PM"
-    until: "15:00"
-    text: "Summit Square until 1. The VA cadence call at 1:30 is recap-only, and the athena Clinician Council picks up the inbox policy at 2:30."
-    motif: ""
-  - label: "3 PM onward"
+  - label: "6:30 AM – 1:30 PM"
+    until: "13:30"
+    text: "Tonal at 7, then BRC regs and ALF rounds from 9, with the Signature Standards review taken at the facility at 11."
+    motif: "dawn"
+  - label: "1:30 – 3:45 PM"
+    until: "15:45"
+    text: "Notes until 3 wrap around the Athena comms check-in at 2, and Jen follows on Teams at 3."
+    motif: "ridge"
+  - label: "3:45 PM onward"
     until: "21:00"
-    text: "Nothing on the calendar after 3. Tomorrow opens with Legacy IDT at 9."
-    motif: birds
+    text: "The 4 o'clock seminar is off this week, so the evening opens early."
+    motif: "birds"
 events:
-  - {start: "07:00", end: "07:50", weight: 1, title: "Tonal"}
-  - {start: "09:00", end: "11:45", weight: 3, title: "Round at ANR, admissions"}
-  - {start: "11:45", end: "13:00", weight: 2, title: "Round at Summit Square SNF & ALF"}
-  - {start: "13:30", end: "14:30", weight: 0, title: "VA Operations Cadence Call (recap only)"}
-  - {start: "14:30", end: "15:00", weight: 1, title: "athena Weekly Clinician Council"}
+  - {start: "07:00", end: "07:50", weight: 2, title: "Tonal"}
+  - {start: "09:00", end: "13:30", weight: 3, title: "Round at BRC, SNF regs and ALF"}
+  - {start: "11:00", end: "11:30", weight: 1, title: "Signature Standards review"}
+  - {start: "12:30", end: "15:00", weight: 3, title: "Notes"}
+  - {start: "14:00", end: "14:30", weight: 1, title: "Weekly Athena comms check-in"}
+  - {start: "15:00", end: "15:45", weight: 2, title: "Jen and Patrick"}
+  - {start: "16:00", end: "17:00", weight: 0, title: "Weekly Clinical Seminar (skipping)"}
 about: >-
   Rewritten every morning by Claude (Obsidian morning brief scheduled task) and rendered in Today.md.
   Frontmatter carries the drawing (headline, day_start, acts, events); the body after "## Today" carries
@@ -31,37 +33,34 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Breezy with a morning shower possible, then clearing to sun, high 59° with a 55% rain chance; mainly clear and much colder tonight, low 26°.
+**Fishersville.** Sunny to partly cloudy with a high of 57° and no rain in the forecast; partly cloudy tonight, low 33°.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Rain and snow on the summit until about 1pm, little or no accumulation, with the temperature falling from 39° to about 28° by 4pm and west winds gusting to 39 mph; tonight clears to a low of 27°. The week warms to 48° Wednesday and 53° Thursday, then rain arrives Friday afternoon and through Friday night (80 to 100%), a 50% chance of rain lingers Saturday with a windy high of 48°, and Sunday is mostly cloudy near 42°. No NWS hazards are posted.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Sunny on the summit today with a high near 47°, then increasing clouds tonight and a low around 33°. Thursday is mostly cloudy near 55°, rain moves in Friday afternoon and runs through Friday night (90 to 100%, a tenth to a quarter inch each period), Saturday carries a 40% chance of rain before 1pm with a high near 50°, and Sunday turns to rain after 1pm near 50°. Rain and wind carry into Monday, and Monday night brings a chance of rain and snow as the low drops to 31°; no NWS hazards are posted.
 
-**Freezing and snow, 7 days:** Today falling to 28° by afternoon, tonight 27°, Tuesday night 28°. Rain and snow this morning, little or no accumulation, with a slight chance of snow 1 to 2pm. Saturday night bottoms out at 33°.
+**Freezing and snow, 7 days:** Monday night 31° is the only period at or below freezing, and it carries the only frozen precipitation: a 40% chance of rain and snow, no amount given.
 
 ## Today
 
 **Needs attention**
-1. **Send CQC first-meeting dates to Kat and Mary** In [[Logbook/Weekly/2026-W48|last week's Handoff]], the possible dates promised on 10/28 for within November were set to go out today, unless the 11/21 welcome reply already carried them.
-2. **[Call Kia about the $1,680.60 lease balance](https://app.todoist.com/app/task/6j5xCJW3Jxw7PHqc)** [In Todoist](https://app.todoist.com/app/task/6j5xCJW3Jxw7PHqc), flagged p1 for today: the end-of-term balance has been past due since the 6 Nov final notice and charges off around 4 January. The line is open weekdays from 8.
-3. **[Sign Allison's solo 401(k) deferral election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86)** [In Todoist](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86), p1 and due since yesterday: one signed, dated page electing about $10,000, with the Roth addendum in the same sitting. The written election cannot slip past 31 December.
-4. **[Start the Vanguard IRA rollover to Fidelity](https://app.todoist.com/app/task/6hmhC2w4Mhj32hG6)** [In Todoist](https://app.todoist.com/app/task/6hmhC2w4Mhj32hG6): the rollover has to settle by 31 December for a 2026 conversion, so the plan is to start it to complete by 15 December, once whoever prepares the Forms 8606 confirms the basis.
-5. **[Fix the failed MDVIP membership payment](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1883126111801938077)** [MDVIP wrote on Saturday](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1883126111801938077) that the scheduled payment didn't go through and asked for payment "at your earliest convenience."
-6. **Ask Will to hold December EQuIP slots** In [[Logbook/Weekly/2026-W48|last week's Handoff]], the diabetes education material has been ready since October, and December starts tomorrow. The Eventus subpage question rides along.
-7. **[Decide where tomorrow's Byrne 1:1 fits](https://www.google.com/calendar/event?eid=Mmc3bmhiY2E3YTI3cGV1MTBwOXBtZW51c28gcGF0cmlja0BiYXJvY28ubWU)** [On your calendar](https://www.google.com/calendar/event?eid=Mmc3bmhiY2E3YTI3cGV1MTBwOXBtZW51c28gcGF0cmlja0BiYXJvY28ubWU), the 12:30 1:1 with Dr. Byrne sits inside BRC admissions rounds (12 to 1:45), and this morning's screenshot check confirmed both.
-
-**Resolved**
-1. **[Tomorrow's Legacy IDT overlap is gone](https://www.google.com/calendar/event?eid=c2tlMmI5b3IxMDJ1czlhYmQ0MGg4NDcxM2cgcGF0cmlja0BiYXJvY28ubWU)** [On your calendar](https://www.google.com/calendar/event?eid=c2tlMmI5b3IxMDJ1czlhYmQ0MGg4NDcxM2cgcGF0cmlja0BiYXJvY28ubWU), corrected from the screenshot this morning: ANR Regs/Acutes now starts at 10:30, after IDT ends.
-2. **Tomorrow's green 12:30 item is a form link** In [[Projects/Week Ahead/Calendar|the Week Ahead calendar note]], your correction this morning: it is the Legacy payment-form link, not a meeting.
-3. **[VA Operations Cadence Call is recap-only today](https://www.google.com/calendar/event?eid=ODQzdTQ5bjZyMnBtMHA5cmgyOXN0Z2JrdW8gcGF0cmlja0BiYXJvY28ubWU)** [On your calendar](https://www.google.com/calendar/event?eid=ODQzdTQ5bjZyMnBtMHA5cmgyOXN0Z2JrdW8gcGF0cmlja0BiYXJvY28ubWU), marked this morning as not attending; the recap is the part that comes to you.
-4. **Apple Card payment went through** An Apple Card notice this morning confirmed the payment was received.
+1. **[Call Kia about the $1,680.60 lease balance](https://app.todoist.com/app/task/6j5xCJW3Jxw7PHqc)** [In Todoist](https://app.todoist.com/app/task/6j5xCJW3Jxw7PHqc), p1 and set for yesterday at 8: the balance charges off and goes to the credit bureaus around 4 January, and the $889.08 property tax due 17 December can go on the same call. The line opens at 8, an hour before BRC rounds.
+2. **[Sign Allison's solo 401(k) deferral election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86)** [In Todoist](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86), p1: one signed, dated page electing about $10,000, with the Roth addendum in the same sitting, and the written election has to exist by 31 December.
+3. **[Start the Vanguard IRA rollover to Fidelity](https://app.todoist.com/app/task/6hmhC2w4Mhj32hG6)** [In Todoist](https://app.todoist.com/app/task/6hmhC2w4Mhj32hG6), deadline 15 December, 13 days out: it has to settle by 31 December for a 2026 conversion, and the Forms 8606 preparer confirms the basis first.
+4. **[Renew the Virginia medical license](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1881064891433111859)** [The Board of Medicine wrote on 6 November](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1881064891433111859): the license expires 31 December, and Medicaid providers are asked to renew "at least two weeks before the license expiration date," which is 17 December.
+5. **[Seed the drainfield with the Gentleman's Mix](https://app.todoist.com/app/task/6hcFvgqXm8HXCg7P)** [In Todoist](https://app.todoist.com/app/task/6hcFvgqXm8HXCg7P), due today: the dormant-seeding window closes in early December.
+6. **Send CQC first-meeting dates to Kat and Mary** In [[Logbook/Weekly/2026-W48|last week's Handoff]], dates were promised for within November and were due out Monday; nothing here shows they went.
+7. **[Sign the Legacy Hospice DocuSign](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1882856853358367765)** [Kristi Chittum sent it on 25 November](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1882856853358367765) to review and sign, and it has been open a week.
+8. **[Fix the card on file for MDVIP and the rest](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1883126111801938077)** [MDVIP wrote on Saturday](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1883126111801938077): "Update your card or choose another way to pay." Barren Ridge and ChargePoint failed on payment too, which points to one card that changed.
 
 **For Claude**
 No open requests.
 
 **Schedule**
 - 7:00–7:50 · Tonal
-- 9:00–11:45 · **Round at ANR, admissions**
-- 11:45–1:00 · Round at Summit Square SNF & ALF
-- 1:30–2:30 · VA Operations Cadence Call (not attending; recap only)
-- 2:30–3:00 · athena Weekly Clinician Council
+- 9:00–1:30 · **Round at BRC, SNF regs and ALF rounds**
+- 11:00–11:30 · **Signature Standards review** (at BRC, during rounds)
+- 12:30–3:00 · Notes
+- 2:00–2:30 · Weekly Athena comms check-in
+- 3:00–3:45 · Jen:Patrick (Teams)
+- 4:00–5:00 · Weekly Clinical Seminar (skipping)
 
-<small>Rewritten 1:25pm from the corrected calendar screenshot, Google Calendar, Gmail, Todoist and the W48 Handoff.</small>
+<small>Written 6:10am from the W49 calendar transcription, Google Calendar, Gmail, Todoist, the W48 Handoff, AccuWeather (Fishersville) and NWS Snowshoe.</small>

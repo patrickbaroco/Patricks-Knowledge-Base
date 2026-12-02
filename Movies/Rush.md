@@ -16,4 +16,4 @@ The rivalry between charismatic James Hunt (Chris Hemsworth) and methodical Niki
 
 Often thought of alongside [[Ford v Ferrari]] as a true-story racing rivalry film.
 
-Often thought of alongside [[Senna]] as a portrait of Formula One danger in the 1970s and 1980s.
+Directed by [[Ron Howard]]. Often thought of alongside [[Senna]] as a portrait of Formula One danger in the 1970s and 1980s.

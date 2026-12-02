@@ -17,4 +17,4 @@ my_rating: 5
 
 After years abroad, Bruce Wayne returns to a corrupt Gotham and forges himself into Batman, confronting the crime and fear that shaped him.
 
-Directed by [[Christopher Nolan]]. Part of the [[Batman]] trilogy — [[Batman Begins]], [[The Dark Knight]], [[The Dark Knight Rises]].
+Directed by [[Christopher Nolan]]. Stars [[Michael Caine]]. Part of the [[Batman]] trilogy — [[Batman Begins]], [[The Dark Knight]], [[The Dark Knight Rises]].

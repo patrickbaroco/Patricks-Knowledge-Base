@@ -17,4 +17,4 @@ my_rating: 5
 
 Batman, Lieutenant Gordon, and DA Harvey Dent take on Gotham's mob, only to be pushed to the edge by an anarchic criminal called the Joker.
 
-Directed by [[Christopher Nolan]]. Part of the [[Batman]] trilogy — [[Batman Begins]], [[The Dark Knight]], [[The Dark Knight Rises]].
+Directed by [[Christopher Nolan]]. Stars [[Michael Caine]]. Part of the [[Batman]] trilogy — [[Batman Begins]], [[The Dark Knight]], [[The Dark Knight Rises]].

@@ -15,3 +15,5 @@ my_rating:
 A cocky Navy lawyer defends two Marines charged in a hazing death, uncovering a cover-up that leads to an explosive courtroom clash with a hardline base commander.
 
 Stars [[Jack Nicholson]].
+
+Collections: [[Honor]], [[Navy]].

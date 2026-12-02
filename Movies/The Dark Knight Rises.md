@@ -17,4 +17,4 @@ my_rating: 5
 
 Eight years after taking the blame for Harvey Dent's death, a broken Bruce Wayne dons the cape again to save Gotham from the merciless terrorist Bane.
 
-Directed by [[Christopher Nolan]]. Part of the [[Batman]] trilogy — [[Batman Begins]], [[The Dark Knight]], [[The Dark Knight Rises]].
+Directed by [[Christopher Nolan]]. Stars [[Michael Caine]]. Part of the [[Batman]] trilogy — [[Batman Begins]], [[The Dark Knight]], [[The Dark Knight Rises]].

@@ -18,3 +18,5 @@ my_rating:
 In 13th-century Scotland, commoner William Wallace rallies his countrymen in a bloody rebellion against the tyrannical rule of England's King Edward I after the murder of his wife.
 
 Directed by [[Mel Gibson]].
+
+Collections: [[Honor]].

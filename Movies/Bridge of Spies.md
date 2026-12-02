@@ -15,3 +15,5 @@ my_rating:
 At the height of the Cold War, an American insurance lawyer is recruited to defend a captured Soviet spy and then to negotiate a tense prisoner exchange in East Berlin.
 
 Directed by [[Steven Spielberg]].
+
+Collections: [[Honor]].

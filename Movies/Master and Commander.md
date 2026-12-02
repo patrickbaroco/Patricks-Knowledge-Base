@@ -14,4 +14,6 @@ my_rating: 5
 
 During the Napoleonic Wars, Captain Jack Aubrey drives HMS Surprise and her crew around Cape Horn in pursuit of a larger, faster French warship.
 
-Often paired with [[Greyhound]] as a naval war film built on the detail of command at sea.
+Directed by [[Peter Weir]]. Often paired with [[Greyhound]] as a naval war film built on the detail of command at sea.
+
+Collections: [[Honor]], [[Navy]].

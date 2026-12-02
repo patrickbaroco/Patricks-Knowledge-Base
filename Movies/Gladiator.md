@@ -13,3 +13,7 @@ my_rating: 5
 ---
 
 A betrayed Roman general, enslaved after the emperor's treacherous son murders his father and seizes the throne, rises through the gladiatorial arena to avenge the murder of his family and his emperor.
+
+Directed by [[Ridley Scott]].
+
+Collections: [[Honor]].

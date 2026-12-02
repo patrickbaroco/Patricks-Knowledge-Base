@@ -14,4 +14,4 @@ my_rating:
 
 A secret agent learns to manipulate the flow of time itself in a mission to prevent an attack more catastrophic than nuclear war.
 
-Directed by [[Christopher Nolan]].
+Directed by [[Christopher Nolan]]. Stars [[Michael Caine]].

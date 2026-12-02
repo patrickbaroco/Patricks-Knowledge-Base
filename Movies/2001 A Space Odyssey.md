@@ -14,4 +14,4 @@ my_rating:
 
 Spanning from prehistory to a voyage to Jupiter, a crew's mission aboard a spacecraft controlled by the sentient computer HAL 9000 turns deadly, leading to a mysterious encounter with an alien monolith.
 
-Followed by [[2010 The Year We Make Contact]].
+Directed by [[Stanley Kubrick]]. Followed by [[2010 The Year We Make Contact]].

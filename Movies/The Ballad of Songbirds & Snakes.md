@@ -14,4 +14,4 @@ my_rating:
 
 Sixty-four years before Katniss Everdeen, a young Coriolanus Snow is assigned to mentor Lucy Gray Baird, a tribute from District 12, in the 10th Hunger Games. As he works to make her a spectacle the Capitol will root for, his ambition and his feelings for her pull him in opposite directions.
 
-Part of the [[Hunger Games]] series.
+Directed by [[Francis Lawrence]]. Part of the [[Hunger Games]] series.
