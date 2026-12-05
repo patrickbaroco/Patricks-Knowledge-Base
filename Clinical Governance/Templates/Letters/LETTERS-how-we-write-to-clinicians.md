@@ -1,6 +1,6 @@
 # How We Write to Clinicians
 
-*Applies to every letter in Templates 09–13 and to the CQC letters in `practitioner-audit-notice-template.md`. Drawn from the Eventus stewardship statement: exacting about performance, generous about people.*
+*Applies to every letter in Templates 08–17 and to the CQC letters in `practitioner-audit-notice-template.md`. Drawn from the Eventus stewardship statement: exacting about performance, generous about people.*
 
 **Write to a colleague, because that is who is reading.** The clinician chose to spend part of their working life with us. Letters use their name, plain language and a clinician's signature. No form-letter passive voice.
 
@@ -19,5 +19,9 @@
 **Say what does not change.** The clinician's schedule, supervision and standing are unaffected unless the letter says otherwise. No one may act against them for being reviewed or for taking part.
 
 **Close the loop.** Every matter ends with a letter saying it has ended.
+
+**Tell them how to reply.** Every letter goes from the committee mailbox, encloses Template 18, and carries this block before the signature:
+
+> **How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
 
 **What letters never contain:** the name of whoever raised a concern; any statement about the reliability of an audit instrument; a comment on another function's policy; the clinician's health; and anything about another clinician.

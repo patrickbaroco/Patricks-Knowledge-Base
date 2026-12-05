@@ -9,8 +9,8 @@ python3 packet-filter.py "$S/Packet/governance-framework-overview.md" packet/01.
   --retitle "What is not yet settled=>Health, impairment and fitness" \
   --drop-first-para "What is not yet settled"
 python3 packet-filter.py "$S/Packet/audit-program-explainer.md"       packet/05.md --no-standfirst
-python3 packet-filter.py "$S/cqc-member-guide.md"              packet/06.md --drop "What is not settled yet"
-python3 packet-filter.py "$S/prc-member-guide.md"              packet/07.md --drop "What is not settled yet"
+python3 packet-filter.py "$S/Guides/cqc-member-guide.md"              packet/06.md --drop "What is not settled yet"
+python3 packet-filter.py "$S/Guides/prc-member-guide.md"              packet/07.md --drop "What is not settled yet"
 node md2docx.js packet/00.md "$D/00 - Start Here.docx"                                4F6469 E8EDEE "Clinical Governance — what is in this packet"
 node md2docx.js packet/01.md "$D/01 - Framework Overview.docx"                        4F6469 E8EDEE "Clinical Governance Framework — Overview"
 node md2docx.js packet/05.md "$D/05 - How a Quality Audit Would Work.docx"            0E6F6B E3EFEE "How a Quality Audit Would Work"

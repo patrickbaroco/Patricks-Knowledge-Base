@@ -7,7 +7,7 @@ set -e
 S="$(cd "$(dirname "$0")/.." && pwd)"; B="$S/_build"; T="${TMPDIR:-/tmp}"
 D="${D:-$HOME/Library/Mobile Documents/com~apple~CloudDocs/To Share/Clinical Governance/For Dr. Rucci — 2026-09-29}"
 TS="$(dirname "$D")"; mkdir -p "$D"
-for c in cqc prc; do python3 - "$S/$c-charter-draft.md" "$T/$c.md" <<'PY'
+for c in cqc prc; do python3 - "$S/Charters/$c-charter-draft.md" "$T/$c.md" <<'PY'
 import sys,re
 t=open(sys.argv[1]).read(); body=t[:t.index('\n# Open items in this draft')].rstrip()
 body=re.sub(r'\n---\s*$','',body).rstrip()+'\n'

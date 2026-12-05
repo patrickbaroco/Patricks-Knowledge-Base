@@ -48,6 +48,8 @@ If you would like to talk about the finding or anything in this letter, I would 
 
 ## 11C — A Quality Intervention: education, discussion or monitoring (§ 8.2)
 
+*A short general form. For directed education, case discussion or a later look at charts, use the fuller letters in Template 15.*
+
 **PEER REVIEW: [CASE NUMBER] — OUTCOME AND PLAN**
 
 [Name],

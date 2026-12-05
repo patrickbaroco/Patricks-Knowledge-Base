@@ -24,7 +24,7 @@ Why it belongs to the CQC rather than to education or to peer review: a question
 
 ## Decisions
 
-- **2026-09-06: registered as a CQC project under [[Clinical Quality Framework]].** The CQC has no note of its own — it lives in `Clinical Governance/cqc-charter-draft.md` and the seat map — so its projects hang off the goal umbrella and name the Committee as owner here.
+- **2026-09-06: registered as a CQC project under [[Clinical Quality Framework]].** The CQC has no note of its own — it lives in `Clinical Governance/Charters/cqc-charter-draft.md` and the seat map — so its projects hang off the goal umbrella and name the Committee as owner here.
 - **2026-09-06: this project absorbs "restructure office hours meeting."** Carried in `Projects/_Inbox` since 2026-07-21 awaiting a scope line; it is the same problem seen from the other end, and gets closed there rather than promoted separately.
 - **Diagnose before designing.** The roundtable's own participants can't say what it is, so the first move is finding out what both forums do today, not proposing a channel.
 - **2026-09-23: Picasso MD in-sourcing folds in here.** The 9/23 Weekly Clinical Seminar covered Picasso MD, the program for virtual specialist referrals; Patrick wants to talk to Will about in-sourcing more of that work rather than routing it through Picasso. Same idea as this project: the route a clinician's question takes to an answer, here the questions that currently go to an outside specialist.

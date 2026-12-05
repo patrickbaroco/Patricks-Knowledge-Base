@@ -1,0 +1,26 @@
+---
+title: Clinical Governance — Index
+type: index
+updated: 2026-12-05
+---
+
+# Clinical Governance — where things are
+
+| Folder | What is in it |
+|---|---|
+| `Charters/` | The CQC and PRC charters, their revision records, the PRC simplification record, and the Audit Referral Policy |
+| `two-paths/` | The CEO-path summary (B1) and the CEO Authorization (B2), with their build script |
+| `Operations/` | How the committees run: the referral routing procedure, Lindsey's committee duties, the committee site and operations plan (Teams/SharePoint, workflows, reporting) and its IT request, committee time and cost, the CQC agenda queue |
+| `Templates/Forms/` | Forms 00–07, 12, 14, 19: legend and file naming, intake and referral, case log and key, conflict attestation, screening record, CQC concern review, case review worksheet, agenda and minutes, intervention plan and exit, confidentiality acknowledgment, quarterly report to the CMO and COO |
+| `Templates/Letters/` | Letters 08–11, 13, 15–18, the letters guide, and the CQC audit letters. Letter 16 (restrictions and hearings) is a draft for counsel |
+| `Guides/` | The CQC and PRC member guides |
+| `Counsel/` | The privilege memo for Jeff Wells |
+| `Measures/` | The Measure Register, measure specs and data reviews |
+| `Packet/` | What circulates; start with `packet-start-here.md` |
+| `Reference/` | The peer review and PSO primers |
+| `_archive/` | Superseded documents, under their own names |
+| `_build/` | Scripts that build the Word and PDF exports |
+
+The EQuIP corrective-insulin measure and its review form stay at the top of the folder. The project's rules link them from the Measure Register instead of moving them.
+
+**No case material in this vault.** Blank templates and policies only. Completed forms and letters live on the committees' private Teams site.

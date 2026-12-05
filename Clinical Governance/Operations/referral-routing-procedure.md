@@ -13,7 +13,7 @@ related:
 
 # Referral Routing Procedure
 
-*Operating procedure under PRC Charter Articles IV, XII, XIII and XIV and CQC Charter Articles V to VIII. Not charter text. Draft, not adopted. Templates referred to by number are in `Templates/`.*
+*Operating procedure under PRC Charter Articles IV, XII, XIII and XIV and CQC Charter Articles V to VIII. Not charter text. Draft, not adopted. Templates referred to by number are in `Clinical Governance/Templates/` (forms in `Forms/`, letters in `Letters/`).*
 
 ---
 
@@ -111,9 +111,9 @@ Summarised here so the routing can be read in one place; the Charter governs.
 
 **7.2 Names live in one place.** File names, folder names, email subjects, meeting agendas and Teams posts carry the case number only. Clinician and resident names appear only in the case key (Template 02, part B) and inside the documents of the case itself. Counsel's email allows patient names in file names; we use numbers because file names appear in notifications, search results and activity feeds, and a number discloses nothing if one leaks.
 
-**7.3 Separate libraries.** On the private Teams site: a PRC case library, a CQC protected library, and a governance library, each with its own access list; nothing is moved between them. Nothing goes in an HR file, a credentialing file or the EHR, and no committee finding is copied into a chart or a performance review.
+**7.3 Separate libraries.** On the private Teams site: a PRC case library, a CQC protected library, and a governance library, each with its own access list; nothing is moved between them. Nothing goes in an HR file, a credentialing file or the EHR, and no committee finding is copied into a chart or a performance review. The site design, with each library built as a private channel with its own member list, is in `committee-site-and-operations-plan.md`.
 
-**7.4 The legend.** Every page of every committee record carries the legend in `Templates/00-records-legend-and-naming.md`. It goes only on genuine committee work: not on the open record (standards, review guides, education material), which is not confidential (CQC § 8.1(a)).
+**7.4 The legend.** Every page of every committee record carries the legend in `Templates/Forms/00-records-legend-and-naming.md`. It goes only on genuine committee work: not on the open record (standards, review guides, education material), which is not confidential (CQC § 8.1(a)).
 
 **7.5 Email.** Operational emails do not mention that a matter is before a committee. Committee correspondence goes through the Teams site or carries the case number only.
 
@@ -141,6 +141,26 @@ Summarised here so the routing can be read in one place; the Charter governs.
 
 **7.7 The drafting tools hold templates only.** The Obsidian vault and Claude hold policies and blank templates. No case material, name or completed form goes into either.
 
+## 8. How people communicate with the committees
+
+**8.1 One mailbox, encrypted, read by three people.** All committee correspondence with clinicians, referrers and their advisers goes through a shared committee mailbox ([clinicalreview@…]) that only the Coordinator, the alternate and the Chair can open. Letters go out from it, never from a personal mailbox. Subject lines carry the case number only.
+
+- **Letters to a clinician** carry an *Encrypt* sensitivity label: the message is encrypted, but the clinician can save it and forward it to an adviser, because they are entitled to keep their own copy and to take advice (PRC § 5.3, § 10.5(b)).
+- **Committee-internal mail** (to members, panelists, monitors) carries an *Encrypt, Do Not Forward* label. In practice there is little of it, because committee work happens on the Teams site (8.4).
+- **External advisers**, including a clinician's attorney, open encrypted mail with a one-time passcode; no guest access to the Teams site is given.
+
+**8.2 Documents come in through a private exchange folder.** For each open PRC matter, and any CQC matter where a clinician sends documents, the Coordinator creates a folder in a separate *Exchange* library on the committee Teams site and shares that folder alone with the named clinician (specific-people link, internal only, upload allowed). The clinician sees only that folder. The Coordinator moves what arrives into the case library the same day, confirms receipt (Template 17A), and closes the folder when the matter closes. *SharePoint's "Request files" feature is not used: it needs "Anyone" links, which counsel's no-guest rule excludes.*
+
+**8.3 Charts are referenced, never copied.** Clinicians, referrers and reviewers identify a chart by resident and date of service; the reader opens it in Athena. No chart text, screenshot or export is put in a reply, a form or a worksheet beyond what the finding needs to quote.
+
+**8.4 Committee members, reviewers and monitors work inside the Teams site.** Worksheets, screening records, monitor reports and panel proposals are written in the case folder, not attached to email. Channel posts and @-mentions carry the case number only, and notification emails are set not to include file names where IT can configure it. A monitor or the person performing a restriction reports by filing a dated note in the case folder and telling the Coordinator by phone or Teams call that it is there.
+
+**8.5 Conversations.** Interviews, ratification meetings and meetings with the Chair are by Teams meeting from the committee account, or in person or by phone. Chat is off and recording is off, except the record of a hearing under PRC § 10.5(c). Nothing about a matter goes by text message, Teams chat or personal email, in either direction.
+
+**8.6 Every letter tells the reader how to reply.** Template 18, *How to Reach the Committee Securely*, is enclosed with every letter to a clinician and given to every referrer, and each letter closes with a short reply block pointing to it.
+
+**8.7 What IT sets up** (with the site in § 7.3): the shared mailbox and its three members; the two sensitivity labels; the Exchange library with per-folder sharing; audit logging on the mailbox and all libraries; notification settings in 8.4. IT confirms each before the first case. The full IT request is `it-request-committee-site.md`.
+
 ---
 
 ## Open items in this draft
@@ -149,5 +169,6 @@ Summarised here so the routing can be read in one place; the Charter governs.
 - **The CQC Charter does not yet provide for receiving a concern outside the audit.** Section 4 rests on CQC §§ 3.1, 7.5, 7.7 and 7.8.8 and on the Chair's ownership of the program, but no section says the CQC may read charts on a concern someone raised. Recommend a short CQC § 7.9 *Concerns received*, stating what section 4 does, that it produces no Article V observation or finding, and that its record is protected under § 8.1(b). For Patrick's decision.
 - Bracketed periods to confirm: Chair confirmation [two] business days; CQC Concern Review [fifteen] business days; repeat-concern window [twelve] months.
 - Whether a facility complaint naming a clinician should default to the CQC (as drafted) or to PRC screening, which PRC § 4.2 treats as "a signal to look." Drafted to the CQC under the doubt rule; PRC screening remains open to the facility under 3.4.
+- 2026-12-05: § 8 added (secure communication), at Patrick's request. IT to confirm the mailbox labels, per-folder sharing and notification settings are available in Eventus's Microsoft 365 tenant.
 - Counsel to approve: the legend, the case-number naming rule, the aggregate reporting template, and the charter routes in § 7.6(2).
 - 2026-12-05: § 7.6 rewritten as three cases (front-door handoffs with no check; charter routes approved once; everything else case by case), after Patrick's question on how routing fits counsel's rule. Matches section 9 of Lindsey's duties.

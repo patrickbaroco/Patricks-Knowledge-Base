@@ -29,6 +29,8 @@ They will also ask, as they do in every review, whether a process, staffing, too
 
 **Timeline.** We expect the reviewers to finish within [sixty] days of opening and the Committee to decide within [fifteen] days after that. If it takes longer, we will tell you why.
 
+**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
+
 **Questions.** The Coordinator, [name, contact], handles every procedural question: dates, documents and scheduling. If you would like to talk with me about any of this, I would be glad to; call me at [number].
 
 [Patrick Baroco, MD]
