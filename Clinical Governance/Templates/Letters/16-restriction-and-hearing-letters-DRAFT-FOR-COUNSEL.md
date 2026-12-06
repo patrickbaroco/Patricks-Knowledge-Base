@@ -30,7 +30,7 @@ I am writing to tell you that, as of [date, time], your clinical authorization i
 
 **What changes and what does not.** Your schedule will be adjusted only as the restriction requires; those who arrange assignments have been told its terms and nothing else. They have not been told the reason, the concern or anything from the review. Your employment is not before the Committee.
 
-**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
+**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator, the Coordinator's alternate and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
 
 **Help.** You may take advice from anyone, including an attorney. The Coordinator, [name, contact], handles dates and documents. Call me at [number] at any time.
 
@@ -102,7 +102,7 @@ I am writing to tell you that the Peer Review Committee, at its meeting on [date
 
 **What does not change now.** Your practice continues as it is[, except for the restriction already in effect under (16A/16B)]. Your employment is not before the Committee or any hearing panel.
 
-**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
+**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator, the Coordinator's alternate and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
 
 **Help.** I know this is serious, and that you will want advice. You may consult anyone, including an attorney. The Coordinator, [name, contact], answers every procedural question. I am also willing to talk with you, or with your representative.
 

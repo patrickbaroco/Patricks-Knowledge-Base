@@ -49,4 +49,4 @@ The CEO launches the structure by signing a one-page authorization. The authoriz
 5. It commits Eventus to defend and indemnify committee members for their good-faith service, and confirms that insurance covers them.
 6. It sets the reporting described above and requires the CEO's approval for any later change to the charters.
 
-After the authorization, the Chair appoints the members of both committees. The Clinical Governance Steering Committee then dissolves into the Clinical Quality Committee, and the current informal peer review process ends when the Peer Review Committee takes its first case.
+After the authorization, the Chair appoints the members of both committees. The Clinical Governance Steering Committee dissolves into the Clinical Quality Committee at that Committee's first meeting, and the current informal peer review process ends when the Peer Review Committee takes its first case.

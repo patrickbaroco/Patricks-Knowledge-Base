@@ -24,7 +24,7 @@ A question was raised about some of your care in [clinical area], and the Clinic
 
 **Help, if you want it.** [A half-hour conversation with a clinician who works in this area, a short teaching session, or a case discussion.] Reply to ask. We do not record who asks, and it plays no part in anything that follows. [**For APCs:** you may share this letter with your supervising physician, or ask them for help without sharing it.]
 
-**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
+**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator, the Coordinator's alternate and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
 
 [Patrick Baroco, MD], Chair, for the Clinical Quality Committee
 Questions: [Coordinator, contact]

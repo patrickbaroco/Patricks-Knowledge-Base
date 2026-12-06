@@ -1,7 +1,7 @@
 ---
 title: Clinical Governance — Index
 type: index
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Clinical Governance — where things are
@@ -16,10 +16,10 @@ updated: 2026-12-05
 | `Guides/` | The CQC and PRC member guides |
 | `Counsel/` | The privilege memo for Jeff Wells |
 | `Measures/` | The Measure Register, measure specs and data reviews |
-| `Packet/` | What circulates; start with `packet-start-here.md` |
+| `Packet/` | What circulates; start with `packet-start-here.md`. The December 2026 leadership packet (charters, CEO path, confidentiality, coordinator, how concerns reach the committees) starts at `leadership-packet-start-here.md`; its PDFs are in `Packet/Leadership Packet 2026-12/` and in Dropbox `/Clinical Chair/Packet` |
 | `Reference/` | The peer review and PSO primers |
 | `_archive/` | Superseded documents, under their own names |
-| `_build/` | Scripts that build the Word and PDF exports |
+| `_build/` | Scripts that build the Word and PDF exports (`leadership-packet/` builds the December 2026 packet) |
 
 The EQuIP corrective-insulin measure and its review form stay at the top of the folder. The project's rules link them from the Measure Register instead of moving them.
 

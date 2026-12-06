@@ -6,7 +6,7 @@ started: 2026-09-06
 next_action: "Standing — weekly NYT Cooking digest fires Sundays 07:00 ET (trig_01PJAuLaDLHwexCjfvrPeKHL). Open: resolve library duplicates. Settled 9/21: scheduled runs reach the vault and the Meal Planning folder through the MacBook but only while it is awake; a `device_absent` suspension disables the task until re-enabled."
 related:
   - "[[Week Ahead]]"
-last_touched: 2026-11-08
+last_touched: 2026-12-06
 ---
 
 ## Context
@@ -34,7 +34,7 @@ Drawn from what is actually saved, not from stated preference.
 
 ## Calibration log
 
-**Running tally: 70 of 90 across seven digests (9/6, 9/14, 9/20, 10/11, 10/25, 11/1, 11/8).** The first four rejects arrived 10/11, and all four were about link quality or a stretched gap argument, not taste. Keep seeding the list with a borderline pick — the 10/11 borderline (Italian Grinder Sliders, no Asian or seafood angle at all) was saved, which says the packable-lunch weighting outranks the cuisine profile.
+**Running tally: 81 of 106 across eight digests (9/6, 9/14, 9/20, 10/11, 10/25, 11/1, 11/8, 12/6).** The first four rejects arrived 10/11, and all four were about link quality or a stretched gap argument, not taste. Keep seeding the list with a borderline pick — the 10/11 borderline (Italian Grinder Sliders, no Asian or seafood angle at all) was saved, which says the packable-lunch weighting outranks the cuisine profile. The seed ran four digests before missing on 12/6.
 
 **2026-09-06 — 10 of 10 saved** (manual run, Aug 24–Sep 6). He asked for `Asian` on technique-driven dishes even when the ingredient list is pantry-generic (Scallion-Oil Fish).
 
@@ -81,6 +81,20 @@ Drawn from what is actually saved, not from stated preference.
 - Rancho Gordo is worth treating as a real source rather than a shop promo: he buys the beans, and its recipes come with clean public URLs.
 - First run using a checklist artifact instead of asking him to list his saves. He ticked the boxes and the picks were read straight back - do this again; it removes the reporting step entirely.
 
+
+**2026-12-06 - 11 of 15 saved. NYT 11/14, other email 0/1, Bare Minimum 0/0.** 40 emails, half of them Cookie Week. He went back for the white bean soup after the log was first written. Lessons:
+
+- **Pantry pressure decides it, and the popularity signal held after all.** Lemony White Bean Soup with Turkey and Greens (23,539 ratings, the week's largest number by far) was left unticked in the first pass and then saved, in his words, because "we have beans we need to use." So the 11/8 skip of Lemony Chicken-Feta Meatball Soup does not generalise into a closed brothy-soup niche, and the 11/1 reading of review counts stands - do not demote it. Eight existing white-bean recipes did not make a ninth redundant.
+- **A pantry surplus he mentions is worth acting on.** The soup was saved because "we have beans we need to use." He buys Rancho Gordo (noted 11/8), but whether bean-forward one-pots deserve standing weight is still unanswered - treat it as this week's surplus until he says otherwise.
+- **A near-duplicate on the identical ingredient pair does not land.** Tofu and Broccoli (3,848) skipped against his Buttery Gochujang Tofu and Broccoli. The 9/20 rule to list rather than filter still holds for near-dups that differ in protein or preparation (Ginger Beef & Broccoli, 11/1), but same-two-ingredients with a different sauce is a different thing. Flag it, expect a pass.
+- **Stuffed peppers, not bell peppers.** Stuffed Peppers (8,227 ratings) was skipped and I first read it as the bell-pepper gap being soft. Wrong, and he corrected it the same day: he loves bell peppers, he just does not love stuffed bell peppers. Bell peppers stay on the gap list and still earn a flag, and the 10/11 rule - gap credit needs the actual ingredient - is unchanged. The narrow lesson: a gap ingredient does not redeem a dish he does not want, so the dish has to stand on its own first.
+- **Do not refill a slot with something already cut for redundancy.** I deduped Chicken and Chickpea Tray Bake against Chicken and Mushroom Rice Casserole (both oven chicken one-pans), then put it back to reach 15. He took the casserole and left the tray bake, exactly as the 11/1 rule predicts. A freed slot goes to an unoccupied niche or the list runs short of 15.
+- **The one-per-niche rule does not apply to packable lunches.** Both cold Southeast Asian salads landed (kale-and-shrimp with fish sauce dressing, chicken-and-herb with nuoc cham). Listing two was a deliberate risk against the 11/1 rule and it paid; lunch is the exception.
+- **Seafood 2/2** (ginger-scallion steamed fish, soy butter fish and peas). Fourth week confirming the 10/25 correction.
+- **Other email sources are now 1 of 8 across four digests.** The Red Boat shepherd's pie was this week's borderline seed, had a clean savable URL, and still lost to his existing Classic Savory Shepherd's Pie. NYT carries the digest almost alone when Tim does not post.
+- The seasonal pick worked: Classic Potato Latkes, zero latkes in 709, Hanukkah week.
+- Second run using the tick-back checklist artifact. Worked again, no reporting step.
+- `bare-minimum-last-reviewed.txt` read 11-13 while the 11/20 and 11/27 posts were already imported; advanced it by hand to 11-27. The 12/4 post is subscriber-gated and did not fetch - still open.
 
 ## Paprika mechanics
 

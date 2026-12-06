@@ -28,7 +28,7 @@ A concern about some of your care came to the Peer Review Committee, and I want 
 
 **If you would rather not.** You may decline without giving a reason. The review would then go ahead in the usual way, with all the rights it gives you, and declining counts for nothing in it.
 
-**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
+**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator, the Coordinator's alternate and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
 
 **Before you decide**, you are welcome to take advice from anyone you trust and to ask the Coordinator, [name, contact], any question about the process. I am glad to talk it through too.
 

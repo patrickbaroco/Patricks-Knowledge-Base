@@ -17,10 +17,9 @@ The Peer Review Committee met on [date] and completed its review. I am writing t
 **Contributing conditions.** [Whether a systems condition contributed and what is being done. If none was found, say so.]
 
 **The education.**
-- **What:** [course, module, reading list or session, with source and approximate hours]
+- **What:** [Eventus education material: handbook chapter, one-pager, module, reading list or session, with approximate hours]
 - **By when:** [date] — [weeks] from today, chosen so it fits around your clinical schedule. If that date is not workable, tell the Coordinator and we will find one that is.
 - **Who confirms it:** [clinical monitor], a [physician / APC] in [service line] who is not your supervisor and has no part in your employment. They confirm that it was done. We do not test you on it.
-- **Time and cost:** [Eventus covers any fee, and the hours count as (paid education time / CME)].
 
 **What finishes it.** [Exit criteria: e.g. completion of the module and one half-hour conversation with (monitor) about two of your current residents on the same medication.] When the criteria are met, the Committee closes the matter and tells you in writing.
 
@@ -29,7 +28,7 @@ The Peer Review Committee met on [date] and completed its review. I am writing t
 **Teaching points.** Separate from the finding, requiring nothing:
 1. [ ]
 
-**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
+**How to reply.** Answer the message this letter came in; it is encrypted and only the Coordinator, the Coordinator's alternate and I can read the committee mailbox. Send documents through the private folder link in the same message. Please don't use text, Teams chat or personal email, and don't copy chart notes into a reply: tell us the resident and date and we will read the chart. The enclosed sheet has the details.
 
 I know being asked to do this takes time you would rather give your patients or your family. The reason we ask is that the residents involved cannot speak up for themselves, and we owe you the means to do this part of the work as well as you do the rest. If anything about the plan does not fit, tell me.
 

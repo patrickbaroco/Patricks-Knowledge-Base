@@ -238,7 +238,7 @@ The analytics function produces the figures from chart data; the per-clinician f
 3. **Everyone signs Template 14** before being added to the Team. Lindsey keeps the register.
 4. **A dry run.** Lindsey and Patrick run an invented matter, TEST-2026-001, from intake to closure: log it, open a folder, share an Exchange folder with a test account, send a labeled letter, try to print and download, hold a channel meeting, close it. IT checks that the audit log recorded each step. The test folder is then deleted.
 5. **Lindsey gets an hour with IT** on folder access lists and the List.
-6. **The CGSC and informal peer review stop** when the first matter is logged, and their records stay where they are (PRC § 13.9).
+6. **The CGSC dissolves into the CQC at the CQC's first meeting, and informal peer review ends when the PRC takes its first case.** Their records stay where they are (PRC § 13.9).
 
 ---
 
