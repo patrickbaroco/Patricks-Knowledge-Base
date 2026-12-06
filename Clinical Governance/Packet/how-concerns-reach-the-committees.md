@@ -29,10 +29,10 @@ One front door means nothing is lost between two committees, nothing is handled 
 
 | Route | Address | Who it suits | What happens |
 |---|---|---|---|
-| **Email** | The committee mailbox, [clinicalreview@eventus…] | Anyone, inside or outside Eventus | Read only by the coordinator, the coordinator's alternate and the Chair. Our replies are encrypted. |
+| **Email** | The committee mailbox, TBD | Anyone, inside or outside Eventus | Read only by the coordinator, the coordinator's alternate and the Chair. Our replies are encrypted. |
 | **Online form** | *Raise a clinical concern*, linked from the Clinical Excellence page and pinned in Teams | Eventus staff, signed in with their Eventus account | Goes straight into the committees' private intake list. The person filling it in cannot see any other entry. It asks for the minimum: who and where, the dates, what happened, and how to reach the sender. |
-| **Phone** | The coordinator, [number] | Anyone who would rather talk | The coordinator takes the concern down on the intake form during the call. |
-| **The Chair directly** | [number], or in person | Anything urgent, sensitive, or that the sender wants to say to a physician | The Chair hands it to the coordinator to log. |
+| **Phone** | The coordinator, TBD | Anyone who would rather talk | The coordinator takes the concern down on the intake form during the call. |
+| **The Chair directly** | TBD, or in person | Anything urgent, sensitive, or that the sender wants to say to a physician | The Chair hands it to the coordinator to log. |
 | **Committee to committee** | Internal | The Clinical Quality Committee's audit | An audit finding reaches the Peer Review Committee only through the written criteria of the Audit Referral Policy, once that policy is adopted. |
 
 **If a resident may be in danger right now, call the Chair.** Whoever takes the call reaches the Chair the same day without waiting for paperwork, and the Chair decides at once whether an immediate restriction is needed. This is not an emergency service: a resident who needs care now gets it from the facility and the clinician on site first.
@@ -48,7 +48,7 @@ One front door means nothing is lost between two committees, nothing is handled 
 
 1. **Logged.** The concern gets a case number (CQC-, PRC- or X- with the year and a running count). Names go only into a restricted case key, never into file names, email subjects or calendar entries.
 2. **Acknowledged.** The sender is told it was received. Later they are told it has been looked at. They are not told the outcome. The clinician is not told who raised it, unless the law or the review process requires it: for example, where the person is a witness to facts the clinician must be able to answer.
-3. **Sorted.** The coordinator applies the checklist below and proposes a route. The Chair confirms it the same day for anything urgent and within [two] business days otherwise.
+3. **Sorted.** The coordinator applies the checklist below and proposes a route. The Chair confirms it the same day for anything urgent and within two business days otherwise.
 
 ## How it is sorted
 
@@ -69,7 +69,7 @@ One front door means nothing is lost between two committees, nothing is handled 
 
 ## What the Clinical Quality Committee does with a concern about a named clinician
 
-**It looks at the care to see what can be improved, and makes no finding about the clinician.** The Chair, or a member the Chair designates, reads the concern and the charts it points to and records a short review within [fifteen] business days. The review answers four questions:
+**It looks at the care to see what can be improved, and makes no finding about the clinician.** The Chair, or a member the Chair designates, reads the concern and the charts it points to and records a short review within fifteen business days. The review answers four questions:
 
 1. **Is there a system problem?** A process, staffing, tooling or workflow problem goes to the function that can fix it, without naming the clinician.
 2. **Does it suggest a standard or a measure?** If so, it is noted for the Committee's standards work.
@@ -78,7 +78,7 @@ One front door means nothing is lost between two committees, nothing is handled 
 
 **The clinician hears from us when their charts were read.** The letter says, in general terms, what was raised, what we found, any teaching point, and the offer of help. It imposes nothing. A concern that proves unsupported or mistaken is closed without contacting the clinician.
 
-**The matter goes on to the Peer Review Committee** when the review finds a question whether care met the standard of care, when the same concern about the same clinician arrives again within [twelve] months from a different source, when the concern reaches beyond one clinical area, or when any of rules 1 to 3 above turns out to apply. The person who reviewed it makes the referral and then takes no part in the matter at peer review.
+**The matter goes on to the Peer Review Committee** when the review finds a question whether care met the standard of care, when the same concern about the same clinician arrives again within twelve months from a different source, about a separate episode of care or with information that does not come from the first report (two people describing the same event count as one concern), when the concern reaches beyond one clinical area, or when any of rules 1 to 3 above turns out to apply. The person who reviewed it makes the referral and then takes no part in the matter at peer review.
 
 **This is not the audit.** A concern reviewed this way produces no audit finding and counts toward nothing under the Audit Referral Policy.
 

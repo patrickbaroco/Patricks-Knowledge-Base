@@ -645,3 +645,42 @@ Recorded as item 71. New § 2.12 states counsel's role in one place; § 2.11 now
 **Follow-up, 2026-11-17 (§ 16.3).** Item 72: the effective-date condition in § 16.3(a) is now counsel's written confirmation of formation and safeguards; privilege by state is advice under § 2.12, not a condition, so that peer review is not held up and new states do not reopen the condition.
 
 **Follow-up, 2026-11-17 (§ 16.3(c)).** Item 73: the health pathway designation removed as a condition of effect; health matters go to HR under its own policy. The § 9.7 counsel question withdrawn from the memo and the counsel questions.
+
+---
+
+# Revision of 2026-12-06: the Coordinator's reporting line
+
+Recorded as item 74 (Patrick). The Coordinator reports to the Chair, and the likely alternate reports to a Department Chair who screens primary care matters, so the bar in §§ 2.7.1 and 2.9(a) on discussing any matter with the reporting line would have stopped the Coordinator speaking with the people running the matter. § 2.7.1 now carves out a person acting for the Committee or a hearing panel in that matter, in that role; what they receive is Committee information under § 13.6, is not used in supervising the Coordinator or for Management, and a recused person receives nothing. § 2.9(a) cross-refers. Conformed: routing procedure § 1, Lindsey's duties (sections 6, "What you don't do", "Protections"), PRC member guide. Pre-revision copy: `_archive/prc-charter-draft-2026-12-06-before-coordinator-line.md`.
+
+---
+
+# Revision of 2026-12-06 (second): ten members; one APC and one physician on an APC's panel
+
+Recorded as item 75 (Patrick, on an outside review of the leadership packet). § 2.2: [six] → [ten] members. § 2.4: floors now [three] primary care physicians, [two] primary care APCs, [three] psychiatrists, [two] APCs practicing in psychiatry. The 2026-10-27 seats (eight) plus a third psychiatrist and a second psychiatric APC, added the same day so that psychiatry covers its own recusals with no Reviewer Pool (Patrick). Quorum unchanged (majority of members not recused). § 6.3(b): an APC's panel is [one] APC and [one] physician, the physician making the Article VII assessment; the Chair adds a second APC where the matter turns on APC practice itself and records why. Previously [two] APCs, with a physician only where the supervisory arrangement was in question. The cost estimate already assumed one APC and one physician. Pre-revision copy: `_archive/prc-charter-draft-2026-12-06-before-eight-members.md`.
+
+---
+
+# Revision of 2026-12-06 (third): request to reconsider a Quality Intervention
+
+Recorded as item 76 (Patrick, on an outside review of the leadership packet). New § 8.2.2: within [ten] business days of the letter imposing a Quality Intervention, the Practitioner may ask in writing for reconsideration on three grounds only: a factual error, a disproportionate burden, or an impractical completion plan. The Chair and one member who did not serve on the Panel decide on the papers within [ten] business days; their decision is final and is not a hearing; the intervention continues unless the Chair directs otherwise; a factual error bearing on the finding goes back to the Committee. Template 15 carries the offer; Letter 17E gives the decision. Pre-revision copy: `_archive/prc-charter-draft-2026-12-06-before-items-6-7.md`.
+
+---
+
+# Revision of 2026-12-06 (fourth): final corrections to the leadership packet
+
+Patrick, on a final outside review. § 6.3(b): the sentence adding a second APC "where the matter turns on APC practice itself" is removed; an APC's panel is one APC and one physician, by design, combining a physician's medical knowledge and experience with review by a true peer. The physician's Article VII assessment, service-line matching (§ 6.4) and recusal (Article XII) are unchanged. § 8.2.2: "rarely contested" deleted from the closing sentence, since the programme has not yet operated; the reconsideration period still runs from the date of the letter (receipt is hard to establish; read receipts may help but do not set the deadline). Item 75 updated. Conformed: PRC member guide § 6.3 table; both cost documents (second-APC bullet removed, Reviewer Pool wording, full-admin-day figure described as a planning allowance); B1 and the decision sheet now state the forty-five-day end as § 9.5 has it; sample letter and Template 15 (finding limited to the five residents reviewed; disclosure only as the charter authorizes or the law requires); coordinator role page conformed to § 2.7.1 as amended. Pre-revision copies: `_archive/*-2026-12-06-before-final-corrections.md`.
+
+---
+
+# Revision of 2026-12-06 (fifth): the psychiatric APC panel
+
+Patrick. § 6.3(c): an APC practicing in psychiatry is reviewed by [one] APC practicing in psychiatry and [one] psychiatrist, the psychiatrist making the Article VII assessment, matching § 6.3(b). Previously [two] panelists with psychiatric training, at least one an APC practicing in psychiatry, which allowed a panel with no psychiatrist. Kept unchanged by decision: the Chair's power to add a third panelist with reasons recorded (§ 6.1), and the hearing-request period running from receipt (§ 10.2), now a question for counsel. Conformed: PRC member guide; cost pages already assumed one psychiatrist and one psychiatric APC (and the line on the earlier 50-minute estimate was cut). Pre-revision copy: `_archive/prc-charter-draft-2026-12-06-before-psych-apc-panel.md`.
+
+
+# Revision of 2026-12-06: simplification before circulation
+
+Patrick, on outside review. The PRC Charter was shortened under the test that a provision stays only if it protects a meaningful right, changes a decision, or helps someone do the work. Section numbers are kept, with [Reserved.] where a section's content moved. Operating detail moved to procedures adopted by vote. Every section's fate, and every substantive change, is in `simplification-change-map-2026-12.md`; open values are in `simplification-open-decisions-2026-12.md`. Pre-simplification text: `_archive/before-simplification-2026-12-06/`.
+
+# Revision of 2026-12-06 (v3): ratification period
+
+Patrick, after the benchmark against comparable charters (`Reference/benchmark-against-comparable-charters-2026-12.md`). §§ 9.2 and 2.10: a precautionary restriction lapses three business days after imposition unless ratified (was five), and the Committee convenes within three business days. The forty-five-day hard stop in § 9.5 is unchanged. No appeal after the hearing is kept; the question is added to the counsel memo.

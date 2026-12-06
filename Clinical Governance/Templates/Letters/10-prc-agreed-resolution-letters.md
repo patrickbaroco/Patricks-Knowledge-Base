@@ -4,7 +4,7 @@
 
 ---
 
-## 10A — Proposal (§ 5.7.3)
+## 10A — Proposal (§ 5.7.4)
 
 *Issued within [five] business days of the Panel's concurrence. Where screening recommended it, this letter replaces the notice of opening.*
 
@@ -65,7 +65,7 @@ We have read your charts in [clinical area] for [quarter] and [quarter]. They me
 
 ---
 
-## 10D — The plan was declined, or not completed (§§ 5.7.2, 5.7.4)
+## 10D — The plan was declined, or not completed (§§ 5.7.4, 5.7.5)
 
 **PEER REVIEW: [CASE NUMBER] — THE REVIEW CONTINUES**
 

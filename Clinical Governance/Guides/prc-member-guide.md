@@ -79,11 +79,11 @@ Three definitions worth fixing in your head:
 | | |
 |---|---|
 | **Chair** | The Chair of Clinical Excellence, by virtue of the office. **Presides and does not vote**, and is not counted for quorum or any voting threshold (§ 2.1). Signs each decision (§ 2.1.1). |
-| **Members** | Six, appointed by the Chair. **All must be licensed clinicians in active practice.** Two-year terms, staggered (§ 2.2). |
-| **Discipline mix** | At least three physicians, at least two APCs, and at least one clinician with psychiatric training (§ 2.4). Nurse practitioners and physician assistants are both APCs, and the Charter treats them as peers (§ 1.6(i)). |
+| **Members** | Ten, appointed by the Chair. **All must be licensed clinicians in active practice.** Two-year terms, staggered (§ 2.2). |
+| **Discipline mix** | Three primary care physicians, two primary care APCs, three psychiatrists and two psychiatric APCs (§ 2.4). Nurse practitioners and physician assistants are both APCs, and the Charter treats them as peers (§ 1.6(i)). |
 | **Vice-Chair** | Elected annually from the members; presides whenever the Chair is recused or absent, and while presiding stands in the Chair's place and does not vote in that matter (§ 2.6). |
 | **Reviewer Pool** | An optional list of practising clinicians the Chair may keep, reached only where a panel cannot be discipline-matched from the members (§ 2.5). It may be empty. Pool membership is not a Committee appointment and carries no obligation to take a particular matter. **Members review**; the Pool is the fallback, and an external reviewer sits behind it. |
-| **Coordinator** | The Executive Coordinator, Clinical Excellence. Keeps the records, runs the notices and the clocks, maintains the case register. Non-voting (§ 2.7). |
+| **Coordinator** | The Executive Coordinator of Clinical Excellence. Keeps the records, runs the notices and the clocks, maintains the case register. Non-voting (§ 2.7). |
 
 **Nobody with Employment Authority serves — on the Committee or in the Pool** (§ 2.3). They may refer matters, be interviewed, and give information, and they are protected by federal law when they do. They do not review, deliberate, or vote.
 
@@ -93,7 +93,7 @@ Three definitions worth fixing in your head:
 
 **One clock worth knowing:** screening runs continuously between meetings and does not wait for one (§ 2.10). The Chair can call a special meeting on two business days' notice, or on less where an emergency restriction is in play.
 
-**The Coordinator's other job.** The Coordinator has operational duties elsewhere in the organization that put her in regular contact with clinicians who may be reviewed. The Charter treats that as manageable rather than disqualifying, and says how (§ 2.9): she does not discuss a matter with its subject or with anyone in her own reporting line, her operational duties are performed as if the matter did not exist, and where the Chair judges her working relationship with a clinician close enough that custody of the file could reasonably be questioned, an alternate takes the file for that matter. That decision is recorded, applies to that matter only, and says nothing about her.
+**The Coordinator's other job.** The Coordinator has operational duties elsewhere in the organization that put her in regular contact with clinicians who may be reviewed. The Charter treats that as manageable rather than disqualifying, and says how (§ 2.9): she does not discuss a matter with its subject, or with anyone in her own reporting line except in their role on that matter (the Chair, for instance, is both her supervisor and the person running the matter), her operational duties are performed as if the matter did not exist, and where the Chair judges her working relationship with a clinician close enough that custody of the file could reasonably be questioned, an alternate takes the file for that matter. That decision is recorded, applies to that matter only, and says nothing about her.
 
 ---
 
@@ -111,7 +111,7 @@ From any source. The Charter lists seven:
 
 **The audit is one source and not the main one.** Nothing limits this Committee to conduct that some written standard happens to cover. Matters arriving by any route other than the audit are measured against the standard of care, and need no adopted standard of any kind.
 
-**A facility complaint is a reason to look, not a finding** (§ 4.2). A facility's interests in a matter are not confined to the quality of the care, and a complaint may follow from a clinical position the clinician was right to take — on antimicrobial stewardship, say, or on how often residents get sent to hospital. The complaint is screened on its clinical merits and its source is recorded.
+**A facility complaint is a reason to look, not a finding** (§ 4.1(e)). A facility's interests in a matter are not confined to the quality of the care, and a complaint may follow from a clinical position the clinician was right to take — on antimicrobial stewardship, say, or on how often residents get sent to hospital. The complaint is screened on its clinical merits and its source is recorded.
 
 ### Matters that must be referred, and must be opened (§ 4.3)
 
@@ -125,7 +125,7 @@ Two duties, on different people.
 
 **The duty to open.** A matter in that list cannot be screened out as a systems condition or as an administrative matter. If it also reflects a systems condition — and it often will — the Committee identifies that during the review and refers it on, rather than instead of reviewing.
 
-**One exception, narrow on purpose** (§ 4.3(c)). A mandatory referral can be closed at screening on one ground only: the named clinician was not involved in the care or event, or the matter is administrative and does not touch clinical practice, competence, or fitness. A referral naming the wrong clinician, or a licensing action over a lapsed registration or unmet continuing education, is what this exists for. **A judgment that the care was probably fine is not a ground.** The decision is recorded with reasons and counted in the next quarterly report (§ 15.10).
+**One exception, narrow on purpose** (§ 4.3(b)). A mandatory referral can be closed at screening on one ground only: the named clinician was not involved in the care or event, or the matter is administrative and does not touch clinical practice, competence, or fitness. A referral naming the wrong clinician, or a licensing action over a lapsed registration or unmet continuing education, is what this exists for. **A judgment that the care was probably fine is not a ground.** The decision is recorded with reasons and counted in the next quarterly report (§ 15.10).
 
 ### The one boundary rule that is easy to miss (§ 4.7)
 
@@ -144,11 +144,11 @@ Four things to hold onto:
 
 ## Step 2 — Screening (§ 4.4)
 
-The Chair and the Department Chair for the clinician's service line (primary care or psychiatry) screen every referral within ten business days. **Screening decides the route, not the merits** (§ 4.6). No finding adverse to anyone is made at screening, and nothing is imposed there.
+The Chair and the Department Chair for the clinician's service line (primary care or psychiatry) screen every referral within ten business days. **Screening decides the route, not the merits** (§ 4.4). No finding adverse to anyone is made at screening, and nothing is imposed there.
 
 **The Department Chair screens for this Committee and is not a member of it** (§ 2.5.1). They do not vote, sign the same confidentiality undertaking as members, and are bound by the same recusal rules. Nothing they learn at screening goes back to the department. Screening this way means every member comes to an opened review without having seen the referral.
 
-**A member of the clinician's discipline screens instead** where the Department Chair took part in the Quality Committee's decision on an audit referral, since both Department Chairs sit on the Quality Committee; and where the Department Chair is recused, unavailable, or holds employment authority (§ 4.4.1). **Where care crosses service lines**, the Chair may add the other Department Chair; a primary care clinician's antipsychotic prescribing is the usual example (§ 4.4.2). **Where the screeners disagree**, a member of the clinician's discipline who took no other part decides (§ 4.4.3).
+**A member of the clinician's discipline screens instead** where the Department Chair took part in the Quality Committee's decision on an audit referral, since both Department Chairs sit on the Quality Committee; and where the Department Chair is recused, unavailable, or holds employment authority (§ 4.4.1). **Where care crosses service lines**, the Chair may add the other Department Chair; a primary care clinician's antipsychotic prescribing is the usual example (§ 4.4.1). **Where the screeners disagree**, a member of the clinician's discipline who took no other part decides (§ 4.4.3).
 
 | Disposition | Meaning | Where it goes |
 |---|---|---|
@@ -222,7 +222,7 @@ Within five business days of the decision to open, the clinician gets written no
 
 **Two looks at the care that follows** (§ 5.7.6). After the matter closes, a member of the clinician's discipline examines a sample of their charts in the clinical area the plan covered, twice: once for care in the first full quarter after completion, and once for the second. **These look at the care, and at nothing the clinician learned.** No review is open while they run, and the notice says they will happen before the clinician decides whether to accept. If both find the care meets the standard, the clinician is told that nothing further follows. An apparent departure is a new matter, and it cannot be resolved by agreement a second time.
 
-**When it is not available** (§ 5.7.7). Not where the matter involves death or serious harm; not where it was a mandatory referral; not where the concern extends beyond the defined clinical area or bears on the clinician's care generally; not where an emergency restriction is in force; and not where the clinician had an agreed resolution on a related concern within the past two years. **This is for a bounded gap in someone about whom there is no wider concern.** It is not a lighter disposition for a serious matter.
+**When it is not available** (§ 5.7.1). Not where the matter involves death or serious harm; not where it was a mandatory referral; not where the concern extends beyond the defined clinical area or bears on the clinician's care generally; not where an emergency restriction is in force; and not where the clinician had an agreed resolution on a related concern within the past two years. **This is for a bounded gap in someone about whom there is no wider concern.** It is not a lighter disposition for a serious matter.
 
 **Why it exists.** Between an offer of help nobody is obliged to accept and a contested review that determines whether care fell below standard, there was nothing in between. A programme that is near-certain a bounded knowledge gap exists needs a way to see it closed and to know that it was. **A concern serious enough to reach peer review leaves the organization obliged to be able to say the care now meets the standard**, and completing a plan shows only that the plan was done; that is what the two looks are for.
 
@@ -239,8 +239,8 @@ Within five business days of the decision to open, the clinician gets written no
 | Clinician under review | Panel must include |
 |---|---|
 | Physician | At least two physicians |
-| APC | At least two APCs — plus a physician where the matter involves the adequacy of collaborative or supervisory arrangements |
-| APC practising in psychiatry | At least two panelists with psychiatric training, at least one of them an APC practising in psychiatry |
+| APC | One APC and one physician, who assesses the collaborative or supervisory arrangement |
+| APC practising in psychiatry | One APC practising in psychiatry and one psychiatrist, who assesses the collaborative or supervisory arrangement |
 
 **Setting matters too** (§ 6.4). Where the matter turns on care in a particular setting, at least one panelist must currently practise in that setting. **Post-acute and assisted living count as different settings.**
 
@@ -340,13 +340,13 @@ Three consequences:
 
 **Who may be the clinical monitor** (§ 8.6(c)): a member of the Committee or of the Pool, named at the time. Where clinical judgment is involved they are discipline-matched on the same terms as a panel, and where setting matters, setting-matched.
 
-**Who may not** (§ 8.6(d)): nobody holding Employment Authority; not the clinician's collaborating or supervising physician; nobody subject to a recusal trigger in the matter. An intervention overseen by the person who supervises the clinician is supervision conducted under this Charter's name.
+**Who may not** (§ 8.6(c)): nobody holding Employment Authority; not the clinician's collaborating or supervising physician; nobody subject to a recusal trigger in the matter. An intervention overseen by the person who supervises the clinician is supervision conducted under this Charter's name.
 
-**Ordinary clinical supervision carries on regardless** (§ 8.6(e)). An intervention does not supplement, suspend, or discharge the supervisory or collaborative arrangement that already applies. That arrangement continues and is performed exactly as it would be if no intervention existed. This is said out loud because the rule above will otherwise be read as moving an oversight duty onto this Committee, and the predictable result is that both sides step back.
+**Ordinary clinical supervision carries on regardless** (§ 8.6(d)). An intervention does not supplement, suspend, or discharge the supervisory or collaborative arrangement that already applies. That arrangement continues and is performed exactly as it would be if no intervention existed. This is said out loud because the rule above will otherwise be read as moving an oversight duty onto this Committee, and the predictable result is that both sides step back.
 
-**The monitor reports facts, and may recommend** (§ 8.6(f)). What was required, what was done, what was observed, and, if the monitor chooses, a reasoned view on whether the exit criteria were met. **The Committee is not bound by that view; whether the criteria were met is the Committee's determination.** The monitor reports to the Committee and to no one else.
+**The monitor reports facts, and may recommend** (§ 8.6(e)). What was required, what was done, what was observed, and, if the monitor chooses, a reasoned view on whether the exit criteria were met. **The Committee is not bound by that view; whether the criteria were met is the Committee's determination.** The monitor reports to the Committee and to no one else.
 
-**The exit determination** (§ 8.6(g)). On the exit date the Committee determines whether the criteria were met, not met, or met in part, and records the basis. Met closes the matter and the clinician is told. **Not met is a ground to reconsider the disposition — it is not a ground to extend as a matter of course.** An intervention may be extended once, and only where the Committee records why a further period is likely to achieve what the first did not.
+**The exit determination** (§ 8.6(f)). On the exit date the Committee determines whether the criteria were met, not met, or met in part, and records the basis. Met closes the matter and the clinician is told. **Not met is a ground to reconsider the disposition — it is not a ground to extend as a matter of course.** An intervention may be extended once, and only where the Committee records why a further period is likely to achieve what the first did not.
 
 **Anti-drift** (§ 8.3). An intervention that has been extended once and reaches the end, or that has run past six months, comes back to the Committee, which must either close it or propose a Professional Review Action with full process. **Tier One may not be used to accomplish by accumulation what Tier Two requires process to accomplish directly.**
 
@@ -354,7 +354,7 @@ Three consequences:
 
 ## When a restriction is proposed — notice, hearing, and final action (Article X)
 
-**No Professional Review Action becomes final before the clinician's hearing rights are used or waived** (§ 10.1). The hearing is about the clinician's Clinical Authorization and nothing else. It is not a court proceeding and it decides nothing about employment (§ 10.1.1).
+**No Professional Review Action becomes final before the clinician's hearing rights are used or waived** (§ 10.1). The hearing is about the clinician's Clinical Authorization and nothing else. It is not a court proceeding and it decides nothing about employment (§ 10.1).
 
 **The notice** (§ 10.2) states that an action has been proposed, the reasons in enough detail to answer, the action and how long it would last or what would end it, and that the clinician has thirty days from receipt to request a hearing. With it, or within five business days, the clinician receives the material the Committee relied on: the findings, the evidence, and any response they have already given. They do not receive the Committee's deliberations.
 
@@ -393,7 +393,7 @@ Three consequences:
 |---|---|
 | **Same day** | The Coordinator notifies every member (§ 9.2). |
 | **24 hours** | Notice to the clinician under § 5.1 issues, and the review proceeds on an expedited schedule (§ 9.3). |
-| **5 business days** | **The restriction lapses automatically unless it is ratified by members who did not join in imposing it**, by majority, with at least three of them present. Lapse requires no action by anyone (§§ 9.2, 9.2.1). |
+| **3 business days** | **The restriction lapses automatically unless it is ratified by members who did not join in imposing it**, by majority, with at least three of them present. Lapse requires no action by anyone (§§ 9.2, 9.2.1). |
 | **Day 20** | The Coordinator notifies the Chair and the members that the reportability clock is approaching (§ 9.4). |
 | **30 days** | **A restriction still in force may become reportable** — whatever it is called, and whether or not the review has finished. The clock runs from imposition, not ratification. The Committee determines reportability with counsel; the label does not control (§ 9.4). |
 | **45 days** | **The restriction terminates**, unless before that day the Committee has taken a Professional Review Action with the full process of Article X, or one of the two exceptions below applies (§ 9.5). |
@@ -546,13 +546,13 @@ The rule on medical director designation is narrow because a Committee record av
 
 ### Referrals and screening (Article IV)
 
-The audit is one source of matters and not the principal one (§ 4.1). A facility's interests in a matter are not confined to the quality of the care, and a complaint may follow a clinical position the clinician was right to take, on antimicrobial stewardship or on hospitalization rates, for example (§ 4.2).
+The audit is one source of matters and not the principal one (§ 4.1). A facility's interests in a matter are not confined to the quality of the care, and a complaint may follow a clinical position the clinician was right to take, on antimicrobial stewardship or on hospitalization rates, for example (§ 4.1(e)).
 
-The narrow exception for mandatory referrals is for a referral naming the wrong clinician, or a licensure action on a purely administrative ground such as a lapsed registration or unmet continuing education (§ 4.3(c)).
+The narrow exception for mandatory referrals is for a referral naming the wrong clinician, or a licensure action on a purely administrative ground such as a lapsed registration or unmet continuing education (§ 4.3(b)).
 
 The health pathway is designated outside the Charter so that a change to the HR policy behind it needs no amendment. The Committee does not keep a health matter because it has no standard by which to decide one. It keeps the safety question because the concern that a clinician may be furnishing care unsafely is its own, and stays open until something answers it (§ 4.3(d)).
 
-A Department Chair does not screen a matter they helped send from the CQC; both Department Chairs withdraw from CQC referral decisions in their own service line (§ 4.4.1). A primary care clinician's prescribing of an antipsychotic is the ordinary case for adding the other Department Chair to screening (§ 4.4.2).
+A Department Chair does not screen a matter they helped send from the CQC; both Department Chairs withdraw from CQC referral decisions in their own service line (§ 4.4.1). A primary care clinician's prescribing of an antipsychotic is the ordinary case for adding the other Department Chair to screening (§ 4.4.1).
 
 The safety question is asked at screening so that the moment it is first asked is fixed, and its recorded answer is what gives meaning to the statement Management receives (§§ 4.4.4, 4.5.2). A supervisor answers for the patients and facilities of a region, and may properly ask whether a clinician is safe to keep seeing patients. That can be answered without the substance of the matter (§ 4.5.2).
 
@@ -564,9 +564,9 @@ The rule on referrals drawn from audit information keeps the protections of the 
 
 The opening notice states every possible outcome, including closing with no finding, because a clinician is entitled to the whole picture and not only its most serious end (§ 5.1).
 
-What a clinician learned under an agreed resolution is not graded, because grading it would be a judgment about competence, and the agreed resolution rests on none (§ 5.7.4).
+What a clinician learned under an agreed resolution is not graded, because grading it would be a judgment about competence, and the agreed resolution rests on none (§ 5.7.3).
 
-The agreed resolution exists because, between an offer of support that no one must accept and a contested review, there was nothing. A gap serious enough to reach peer review leaves Eventus obliged to know that the care now meets the standard. Completing a plan shows that the plan was done; the two later examinations show whether the care changed, and two quarters are examined because one sample of a narrow clinical area can be too small or too early to show it. The matter closes on completion so that no review stays open against a clinician about whom no finding was made (§§ 5.7.5 to 5.7.7).
+The agreed resolution exists because, between an offer of support that no one must accept and a contested review, there was nothing. A gap serious enough to reach peer review leaves Eventus obliged to know that the care now meets the standard. Completing a plan shows that the plan was done; the two later examinations show whether the care changed, and two quarters are examined because one sample of a narrow clinical area can be too small or too early to show it. The matter closes on completion so that no review stays open against a clinician about whom no finding was made (§§ 5.7.5 to 5.7.1).
 
 ### Panels and APC reviews (Articles VI and VII)
 
@@ -590,7 +590,7 @@ A clinician's supervisor cannot monitor an intervention, because oversight by th
 
 ### Restrictions (Article IX)
 
-A precautionary restriction can be imposed at once by the Chair and two members, and it cannot be kept in place by them. Unless the Committee ratifies it within five business days, it lapses on its own (§ 9.2).
+A precautionary restriction can be imposed at once by the Chair and two members, and it cannot be kept in place by them. Unless the Committee ratifies it within three business days, it lapses on its own (§ 9.2).
 
 The ordinary review timelines would run past the forty-five-day stop, so they are switched off for a matter under this Article. The Chair sets a schedule at the outset that lets the Committee decide, and give notice of any proposed action, before the forty-five days run out (§ 9.3).
 
@@ -614,7 +614,7 @@ A restriction is never rolled forward. Continuing one without process would deny
 
 ### The CQC interface, recusal and records (Articles XI to XIV)
 
-The clinician's submission to the CQC travels with a referral so that the PRC starts independently, and not where the CQC ended (§ 11.3). The PRC concurs in the Audit Referral Policy because the Policy defines a route into the PRC, and the body that receives referrals by that route is the one able to say whether they can be screened and reviewed (§ 11.5).
+The clinician's submission to the CQC travels with a referral so that the PRC starts independently, and not where the CQC ended (§ 11.4). The PRC concurs in the Audit Referral Policy because the Policy defines a route into the PRC, and the body that receives referrals by that route is the one able to say whether they can be screened and reviewed (§ 11.5).
 
 Prior service as monitor disqualifies a later reviewer, because months of case discussion form views that are not on the record of the next matter. The supervisory trigger looks back five years, and the reasonable-person test covers older relationships, because an unlimited lookback across five states would exhaust the matched reviewers before it protected anyone (§ 12.1).
 
@@ -636,7 +636,7 @@ Counsel's question is about Eventus's legal position, and the Committee's is abo
 
 - **Whether the Chief Executive Officer's authorization is enough for state privilege.** Indiana's statute protects committees "organized by the governing body," and whether a committee established by the Chief Executive Officer's authorization meets that is with counsel.
 - **Other questions with counsel**, set out in the memo to counsel.
-- **The bracketed defaults throughout** — six members with three physicians among them, two-member panels, two-year terms, the ten/five/twenty/sixty/fifteen-day clocks, the six-month Tier One limit, the five-day lapse and forty-five-day stop, the four-member floor for votes on Professional Review Actions, the three-member hearing panel and the hearing periods, seven-year retention. All are drafting defaults and all are open to argument.
+- **The bracketed defaults throughout** — ten members and their discipline mix, two-member panels, two-year terms, the ten/five/twenty/sixty/fifteen-day clocks, the six-month Tier One limit, the five-day lapse and forty-five-day stop, the four-member floor for votes on Professional Review Actions, the three-member hearing panel and the hearing periods, seven-year retention. All are drafting defaults and all are open to argument.
 
 ---
 
@@ -658,7 +658,7 @@ Counsel's question is about Eventus's legal position, and the Committee's is abo
 
 **Investigatory restriction** — a restriction of up to fourteen days, imposed by the Chair and two members while a review is open, for a concern short of imminent danger. Ends on its own, is never extended or repeated on the same facts, and rests on no finding.
 
-**Precautionary restriction** — an immediate, temporary restriction imposed by the Chair and two members where waiting could put someone in danger. Lapses in five business days unless ratified by members who did not impose it.
+**Precautionary restriction** — an immediate, temporary restriction imposed by the Chair and two members where waiting could put someone in danger. Lapses in three business days unless ratified by members who did not impose it.
 
 **Professional Review Action ("Tier Two")** — a formal action restricting Clinical Authorization. The Committee's to propose and, after notice and hearing rights, to take. Capable of being reportable.
 

@@ -2,13 +2,13 @@
 
 *Templates for the letters issued under §§ 5.4.1, 5.5(a)(5), 5.5(c) and 5.11 of the CQC Charter. Operating documents, not charter text. Draft, not adopted. Revised 2026-10-04 for the review report; the earlier single notice is in `_archive/practitioner-audit-notice-template-2026-10-04-before-two-step.md`.*
 
-*Four letters. Almost every clinician will only ever receive the first. The second is the formal notice: it goes to a clinician whose follow-up look finds the same gap on a standard that can lead to a referral on repetition, and, with the first letter, where a standard can refer on a single occasion or a clinician's figures would meet the pattern rule (§ 5.4.2(b), (c)). The third closes a follow-up that was clear. The fourth reports the outcome of a formal notice. Each is signed by a clinician.*
+*Four letters. Almost every clinician will only ever receive the first. The second is the formal notice: it goes to a clinician whose follow-up look finds the same gap on a standard that can lead to a referral on repetition, and, with the first letter, where a standard can refer on a single occasion (§ 5.4.2(b)). The third closes a follow-up that was clear. The fourth reports the outcome of a formal notice. Each is signed by a clinician.*
 
 ---
 
 ## 1. Review report (§ 5.4.1)
 
-*Issued to every clinician whose charts were read in the cycle, whether or not anything was found. Bracketed sections drop out when empty. The version for a clinician whose charts all met the standard is the first section, the "What we read" table, any commendation, any clinical comment, the offer of help, and for APCs the sharing statement.*
+*Issued to every clinician whose charts were read in the cycle, whether or not anything was found. Bracketed sections drop out when empty. The version for a clinician whose charts all met the standard is the first section, the "What we read" table, any strengths ("Something done well", CQC § 5.12), any educational feedback ("A clinical note from a colleague", § 5.5(d)), the offer of help, and for APCs the sharing statement.*
 
 **CLINICAL QUALITY FEEDBACK: [STANDARD]**
 
@@ -16,9 +16,9 @@
 
 [Name],
 
-This quarter's quality review looked at [standard, in plain words: e.g. antipsychotic prescribing for residents with dementia]. Every clinician whose residents were included receives this same report. We read [n] of your charts.
+This quarter's quality review looked at [standard, in plain words: e.g. antipsychotic prescribing for residents with dementia]. Every clinician whose charts were read receives this same report. We read [n] of your charts, [drawn at random from all residents the standard applies to / drawn because your rate on this measure, from [data source], was above a threshold set in advance for every clinician / read as part of the routine review of clinical leaders].
 
-**What the standard asks.** [One or two sentences, element by element. E.g.: For a resident with dementia on an antipsychotic, the note names the behavior being treated and whether it is one that warrants the drug, what has been tried besides the medication, and where the resident stands on dose reduction: the date of the last attempt and how the target behavior responded, or why one is not due.] The review guide is attached, with examples of notes that meet it.
+**What the standard asks.** [One or two sentences, element by element. E.g.: For a resident with dementia on an antipsychotic, the note names the behavior being treated and whether it is one that warrants the drug, what has been tried besides the medication, and where the resident stands on dose reduction: the date of the last attempt and how the target behavior responded, or why one is not due.] **Why it matters:** [the purpose from the review guide, e.g. the next clinician can see why the drug continues and when it will next be reviewed]. Any wording that gives your reasoning and plan meets the standard. The review guide is attached; its examples are examples, not required wording. A short note does it: *[e.g. "Haloperidol for nightly hitting of staff; redirection and pain plan tried; GDR attempted 9/1, behavior returned; next attempt 12/1."]*
 
 **What we read.**
 
@@ -31,7 +31,7 @@ This quarter's quality review looked at [standard, in plain words: e.g. antipsyc
 
 [**A clinical note from a colleague.** *[Comment text, signed by its author, e.g.: Quetiapine was restored to the prior dose after two evenings of calling out following the reduction. Calling out that settles with redirection may not need the full dose back; a partial restoration, or a second attempt after treating evening pain, could be worth considering. I'd be glad to talk it through. — [Name, credentials]]* This is one clinician's view, offered as advice. It is not a finding and counts toward nothing.]
 
-[**A formal notice is enclosed** — include only where § 5.4.2(b) or (c) applies: For [the items marked], this standard is one where [a single gap can be referred / your figures, as reported, would meet the pattern rule in the Audit Referral Policy]. Those items are checked with you formally, under the enclosed notice, which sets ten business days for a response. The rest of this report is as described below.]
+[**A formal notice is enclosed** — include only where § 5.4.2(b) applies: For [the items marked], this standard is one where a single gap can be referred. Those items are checked with you formally, under the enclosed notice, which sets ten business days for a response. The rest of this report is as described below.]
 
 **If we got something wrong, tell us.** Charts get attributed to the wrong clinician, diagnoses get miscoded, and notes sit in places a search does not reach: a scanned document, an addendum, a section the search does not read. If any of the charts above is wrong for one of these reasons, reply and say which and where to look. **There is no deadline.** If you correct every item before a follow-up look, the look does not happen. Anything you correct comes off this report.
 
@@ -60,7 +60,7 @@ Questions: [Coordinator, contact]
 
 ## 2. Formal notice (§§ 5.4.2, 5.5(a)(5))
 
-*The formal check. Written below for the follow-up case (§ 5.4.2(a)), where it lists the new items and the items from the earlier report together. For a single-occasion or pattern case (§ 5.4.2(b), (c)) it is enclosed with the review report: drop the first paragraph and the references to an earlier report.*
+*The formal check. Written below for the follow-up case (§ 5.4.2(a)), where it lists the new items and the items from the earlier report together. For a single-occasion case (§ 5.4.2(b)) it is enclosed with the review report: drop the first paragraph and the references to an earlier report.*
 
 **CLINICAL QUALITY: FORMAL NOTICE ON [STANDARD] — RESPONSE INVITED BY [DATE, ten business days]**
 
@@ -81,9 +81,9 @@ In [month] we sent you a report on [standard] and said we would look at a sample
 5. The timing is wrong: the care predates the date the standard started counting.
 6. [Where the standard allows it:] another clinician's note documents what the standard accepts.
 
-**What does not:** a reason that appears only in another clinician's note, where the standard asks your own note to account for the element; reasoning you can give now but did not write down (tell us anyway: it is recorded and travels with the file); an addendum made after the report or notice in which the item was first listed; and an argument that the care was right, which is not this Committee's question.
+**What does not:** a reason that appears only in another clinician's note, where the standard asks your own note to account for the element; reasoning you can give now but did not write down (tell us anyway: it is recorded, travels with the file, and the outcome letter will say what it established); an addendum made after the report or notice in which the item was first listed; and an argument that the care was right, which is not this Committee's question.
 
-**What happens next.** Each item is withdrawn, recorded as a systems issue, or confirmed. If no item from the earlier report is confirmed, the new items are treated as a first report of their own and nothing is referred on repetition. [Single-occasion or pattern case, and any standard carrying a single-occasion designation: confirmed items can be referred under that rule.] If items from both reviews are confirmed, the Audit Referral Policy, which is open to everyone, decides whether the matter goes to the Peer Review Committee. You will hear the outcome of every item either way.
+**What happens next.** Each item is withdrawn, recorded as a systems issue, or confirmed. If no item from the earlier report is confirmed, the new items are treated as a first report of their own and nothing is referred on repetition. [Where the standard carries a single-occasion designation: confirmed items can be referred under that rule.] If items from both reviews are confirmed, the Audit Referral Policy, which is open to everyone, decides whether the matter goes to the Peer Review Committee. You will hear the outcome of every item either way.
 
 The offer of help in the earlier report still stands.
 
@@ -92,7 +92,7 @@ Questions: [Coordinator, contact]. You are welcome to call before you respond.
 
 ---
 
-## 3. Follow-up result: clear (§ 5.11.3(a))
+## 3. Follow-up result: clear (§ 5.11.3)
 
 **CLINICAL QUALITY FOLLOW-UP: [STANDARD]**
 
@@ -118,11 +118,13 @@ We read [n] of your charts on [standard] covering care from [date] to [date], as
 
 Thank you for your response of [date]. [Or: We did not receive a response, and have reviewed the items on the record.] Here is what became of each item.
 
-| Resident | Date of service | Outcome | Ground, if corrected |
-|---|---|---|---|
-| [ ] | [ ] | Withdrawn | [e.g. not your resident] |
-| [ ] | [ ] | Systems issue | [e.g. order set has no field for the indication] |
-| [ ] | [ ] | Confirmed | |
+| Resident | Date of service | Outcome | Ground, if corrected | What your response established |
+|---|---|---|---|---|
+| [ ] | [ ] | Withdrawn | [e.g. not your resident] | |
+| [ ] | [ ] | Systems issue | [e.g. order set has no field for the indication] | |
+| [ ] | [ ] | Confirmed | | [e.g. You rechecked the potassium by phone with the lab on 3/4. The note does not record the plan, so the item stands.] |
+
+**What a confirmed item means.** The note did not show [the element]. That is a finding about the record. It is not a finding that your care was wrong, and this Committee does not judge that question.
 
 [If every item was withdrawn:] Every item has been withdrawn, and nothing further follows.
 

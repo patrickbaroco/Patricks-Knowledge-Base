@@ -23,7 +23,7 @@ related:
 
 **The locks Jeff asked for are settings IT turns on**: no guests, no sharing outside Eventus, a label on every file that stamps the legend and blocks printing, downloading and forwarding, and an audit log of who opened what. Some of these come with Eventus's existing Microsoft licenses and some need an add-on. Section 6 says which, and what we do if we don't have the add-on.
 
-**Lindsey runs the work from a case log built as a Microsoft List** (a shared spreadsheet that lives on the site, with date reminders). The quarterly report to the CMO and COO is counted from that list onto a one-page template (Template 19) that names no one.
+**Lindsey runs the work from a case log built as a Microsoft List** (a shared spreadsheet that lives on the site, with date reminders). The quarterly report to the CMO and COO is counted from that list onto the quarterly report template (Template 19), which names no one.
 
 **Nothing in Jeff's email is excessive.** It is the standard advice for keeping peer review records privileged. Section 9 notes three places where applying it literally would collide with something the charters promise clinicians, and how the plan handles each.
 

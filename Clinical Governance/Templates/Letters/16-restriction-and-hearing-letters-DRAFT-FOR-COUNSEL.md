@@ -21,7 +21,7 @@ I am writing to tell you that, as of [date, time], your clinical authorization i
 **Why.** The Chair and [two] members of the Peer Review Committee concluded that not restricting your authority now might result in imminent danger to the health of a resident, on the basis of [the concern, in factual terms sufficient to understand and respond to]. **This rests on no finding about your care.** A review has been opened to find out what happened, and the enclosed notice explains it.
 
 **What happens next, and when.**
-- **[Date: five business days]:** the restriction ends automatically unless the Committee ratifies it. You may address the Committee at that meeting on [date, time], in person or by Teams, and may send anything in writing beforehand.
+- **[Date: three business days]:** the restriction ends automatically unless the Committee ratifies it. You may address the Committee at that meeting on [date, time], in person or by Teams, and may send anything in writing beforehand.
 - The review runs on an expedited schedule, set out in the enclosed notice. You have at least [ten] days to respond, and more if you ask.
 - **[Date: forty-five days]:** the restriction ends unless, before then, the Committee has taken an action with the full notice and hearing process, or you have asked for a hearing on a proposed action.
 - You may ask the Committee to end or change the restriction at any time.

@@ -10,7 +10,7 @@ source: "[[19-quarterly-aggregate-report]]"
 
 *A blank copy of the report the Chair brings to the quarterly meeting with the CMO and COO. The CEO receives the same report. Its contents are those the two charters require (CQC Charter § 7.4, PRC Charter § 15.10).*
 
-**This report identifies no clinician and describes no matter.** Peer Review figures are for Eventus as a whole and are never broken down by state, territory, discipline or service line. Any Clinical Quality Committee figure below [five] is shown as "fewer than five." No case numbers appear.
+**This report identifies no clinician and describes no matter.** Peer Review figures are for Eventus as a whole and are never broken down by state, territory, discipline or service line. Any Clinical Quality Committee figure below five is shown as "fewer than five." No case numbers appear.
 
 **Where the figures come from.** Concerns and Peer Review figures are counted from the committees' case log. Standards and policy figures come from the standards register and the Committee's minutes; audit figures from the audit register; education from the education team's record; and measure movement from analytics.
 
@@ -41,10 +41,12 @@ source: "[[19-quarterly-aggregate-report]]"
 | Referred to the health pathway | | |
 | Reviews opened | | |
 | Closed with no finding | | |
+| Adverse finding without intervention (care fell short, no plan needed) | | |
 | Agreed resolutions completed | | |
 | Quality Interventions (education, mentoring, later chart look) | | |
+| Requests to reconsider a Quality Intervention, and how many changed it | | |
 | Professional Review Actions | | |
-| Matters open more than [90] days | | |
+| Matters open more than 90 days | | |
 | Reports to the Data Bank or a licensing board | | |
 | Teaching points given (any outcome, counted separately) | | |
 
@@ -83,11 +85,11 @@ source: "[[19-quarterly-aggregate-report]]"
 
 ## 4. System problems sent for action
 
-| Condition (no clinician named) | Sent to | Date | Response received? | Acted on? |
-|---|---|---|---|---|
-| | | | | |
+| Condition (no clinician named) | Owner (copy to COO) | Sent | Response due | Response | Status |
+|---|---|---|---|---|---|
+| | | | | | |
 
-Any transmittal left without a response after [thirty] days is listed.
+Each condition goes to the operational leader who owns the process, with a copy to the COO, and a written response is due in thirty days. **Anything unanswered or not yet resolved stays on this list, report after report, until it is fixed or the owner states in writing that it will not act.**
 
 ## 5. Education delivered
 

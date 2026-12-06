@@ -5,7 +5,7 @@
 **Case number:** [PRC-YYYY-NNN]  ·  **Referral received:** [date]  ·  **Screening due:** [date + ten business days]
 
 **Screeners:** Chair [ ] · Department Chair, [primary care / psychiatry] [ ]
-☐ Substitute screener [ ] under PRC § 4.4.1 because [ ] ☐ Other Department Chair added for care across service lines (§ 4.4.2)
+☐ Substitute screener [ ] under PRC § 4.4.1 because [ ] ☐ Other Department Chair added for care across service lines (§ 4.4.1)
 ☐ Both screeners have completed the conflict attestation (Template 03)
 
 **Source** (§ 4.1): ☐ (a) CQC under the Audit Referral Policy ☐ (b) clinician or employee ☐ (c) Management ☐ (d) adverse event or outcome ☐ (e) facility, patient or family ☐ (f) external event ☐ (g) self-referral
@@ -28,12 +28,12 @@ Charts or records looked at to decide the route (not the merits): [ ]
 
 ## 3. Disposition (§ 4.4)
 
-- ☐ (a) **No action** — outside scope, or not supported by information capable of review. *Not available for a mandatory referral except on the § 4.3(c) ground: not involved, or administrative.*
+- ☐ (a) **No action** — outside scope, or not supported by information capable of review. *Not available for a mandatory referral except on the § 4.3(b) ground: not involved, or administrative.*
   - ☐ Close without notice ☐ Close with a notice of concern to the clinician under § 4.5.1 (Template 11D) ☐ Unsupported, mistaken or bad faith: close without notice
 - ☐ (b) **Systems** → CQC under Article XI, clinician not identified
 - ☐ (c) **Administrative** → Management under Article XIV
 - ☐ (d) **Open a review** ☐ with an agreed resolution recommended (§ 5.7.1); proposed plan: [ ]
-  - ☐ Checked § 5.7.7: no death or serious harm, not mandatory, confined to one clinical area, no Article IX restriction, no agreed resolution in [two] years on a related concern
+  - ☐ Checked § 5.7.1: no death or serious harm, not mandatory, confined to one clinical area, no Article IX restriction, no agreed resolution in [two] years on a related concern
 - ☐ (e) **Practitioner Health** → designated pathway today; counsel notified [date]; [thirty]-day diary set [date]. *No health information recorded or requested.*
 
 **Reasons:** [ ]

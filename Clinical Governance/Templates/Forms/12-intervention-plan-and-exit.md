@@ -16,13 +16,13 @@
 | Administration | Coordinator: dates and confirmations from the record only |
 | Monitor reports to | the Committee only |
 
-## Part B — Monitor's report (§ 8.6(f))
+## Part B — Monitor's report (§ 8.6(e))
 
 What was required: [ ]  ·  What was done: [ ]  ·  What was observed: [ ]
 Any apparent further departure in focused review → reported as a new matter under § 4.1 on [date]; not a finding here.
 Recommendation (not binding): ☐ criteria met ☐ not met ☐ met in part — reasons: [ ]
 
-## Part C — Exit determination (§ 8.6(g))
+## Part C — Exit determination (§ 8.6(f))
 
 ☐ **Met** → matter closed; letter below
 ☐ **Not met** → disposition reconsidered under § 8.4; not extended as of course

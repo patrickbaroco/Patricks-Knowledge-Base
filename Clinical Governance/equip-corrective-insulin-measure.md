@@ -29,6 +29,8 @@ Two examples, both passing:
 - "Receiving approximately 4 units every other day over the past month. Continuing, because [reason]."
 - "Receiving approximately 6 units with each meal. Increasing basal insulin, will monitor corrective insulin given over the next two weeks and reassess."
 
+Any wording that states what was received and what the clinician intends meets it. A short note does: *"SSI about 4 u/wk; adding glargine 6 u; recheck FS Thursday."*
+
 **The reviewer does not evaluate the reason.** The question is whether the clinician looked at what is being administered and said what they intend to do about it. The clinical decision itself remains theirs.
 
 **Discontinuation passes by removing the resident from the measure.** Nothing here asks a clinician to continue corrective insulin.

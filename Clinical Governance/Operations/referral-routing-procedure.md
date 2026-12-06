@@ -19,11 +19,11 @@ related:
 
 ## 1. One front door
 
-**Every concern about clinical care, from any source, goes to one place: the Executive Coordinator, Clinical Excellence (Lindsey Marks).** A clinician, a supervisor, a facility, a family, Management or a committee member can raise a concern by email, phone or in person. Lindsey records it on the Concern Intake Form (Template 01) the day it arrives and gives it a number.
+**Every concern about clinical care, from any source, goes to one place: the Executive Coordinator of Clinical Excellence (Lindsey Marks).** A clinician, a supervisor, a facility, a family, Management or a committee member can raise a concern by email, phone or in person. Lindsey records it on the Concern Intake Form (Template 01) the day it arrives and gives it a number.
 
 A single front door exists so that nothing is lost between two committees, so that the person raising a concern does not have to know which committee handles it, and so that every concern has a record showing what was done with it.
 
-**What Lindsey does not do.** She makes no clinical judgment, does not contact the clinician about the substance, and does not discuss any matter with anyone in her own operational reporting line, her supervisor included (PRC § 2.7.1, § 2.9(a)). She sorts by a written checklist and the Chair confirms every sort.
+**What Lindsey does not do.** She makes no clinical judgment, does not contact the clinician about the substance, and and discusses a matter only with the people acting for the committee in it, in that role. Anyone else in her reporting line hears nothing about it (PRC § 2.7.1, § 2.9(a)). She sorts by a written checklist and the Chair confirms every sort.
 
 ## 2. Two committees, two different jobs
 
@@ -44,7 +44,7 @@ Lindsey applies these in order and stops at the first that fits. The Chair confi
 - an external event: a licensure board action, a malpractice claim or settlement, a Data Bank query result, or loss of privileges or authorization elsewhere;
 - removal from duties on performance grounds, including to finish overdue notes, for more than [seven] days in total or [three] or more times within [ninety] days.
 
-**3.3 A question of health, impairment or fitness to practise → PRC screening, the same day.** The PRC does not decide these. Screening refers the matter at once to the health pathway the CEO has designated, notifies counsel, and diaries a [thirty]-day check on two facts only: whether the matter has been acted on, and whether the clinician is still seeing patients (PRC § 4.3(d)). Lindsey records the referral and runs the diary. **She records no information about anyone's health, and none is requested.**
+**3.3 A question of health, impairment or fitness to practise → PRC screening, the same day.** The PRC does not decide these. Screening refers the matter at once to the health pathway the CEO has designated, notifies counsel, and diaries a thirty-day check on two facts only: whether the matter has been acted on, and whether the clinician is still seeing patients (PRC § 4.3(d)). Lindsey records the referral and runs the diary. **She records no information about anyone's health, and none is requested.**
 
 **3.4 The person raising it asked for peer review, or the clinician refers themselves → PRC.** Anyone may refer directly to the PRC (PRC § 4.1(b), (g); CQC § 6.6). A referral addressed to peer review goes to PRC screening as sent; screening can return it to the CQC as a systems matter under PRC § 4.4(b).
 
@@ -52,19 +52,19 @@ Lindsey applies these in order and stops at the first that fits. The Chair confi
 - billing and coding → Compliance;
 - attendance, timeliness, overdue notes without a patient-welfare effect, conduct not affecting patient care, medical director role performance → Management under its own policy (PRC § 14.1);
 - a concern about a psychotherapist's care → Management;
-- a request for help from a clinician about their own practice → the education function, without a log entry naming the clinician (CQC § 7.7, § 8.1.1).
+- a request for help from a clinician about their own practice → the education function, without a log entry naming the clinician (CQC §§ 7.7, 8.1).
 
 An administrative matter comes back to the PRC where it has a nexus to patient welfare or where Management has acted and refers it on (PRC § 14.2). Overdue notes that leave a facility without information it needs to care for a resident have that nexus.
 
-**3.6 Everything else, and anything unclear → CQC.** This includes a concern about one clinician's care that does not fit 3.1 to 3.4, a pattern seen across several clinicians, a facility complaint about care, a process or tooling problem, an idea for a standard or measure, and a policy causing a problem in care (CQC § 7.8.8).
+**3.6 Everything else, and anything unclear → CQC.** This includes a concern about one clinician's care that does not fit 3.1 to 3.4, a pattern seen across several clinicians, a facility complaint about care, a process or tooling problem, an idea for a standard or measure, and a policy causing a problem in care (CQC § 7.8.6).
 
 **When Lindsey is unsure between CQC and PRC, the answer is CQC. When she is unsure whether something is urgent, she calls the Chair.**
 
 ## 4. What the CQC does with a routed concern
 
-**4.1 The Chair, or a CQC member the Chair designates, reads the concern and the charts it points to, and records a CQC Concern Review (Template 05) within [fifteen] business days.** The record answers four questions:
+**4.1 The Chair, or a CQC member the Chair designates, reads the concern and the charts it points to, and records a CQC Concern Review (Template 05) within fifteen business days.** The record answers four questions:
 
-1. **Is there a systems condition?** A process, staffing, tooling or workflow problem. If so, it is transmitted to the person or function able to act on it (CQC § 7.5), without naming the clinician.
+1. **Is there a systems condition?** A process, staffing, tooling or workflow problem. If so, it is transmitted on Form 20 to the operational leader who owns the process, with a copy to the COO, without naming the clinician; a written response is due in thirty days, and anything unanswered or unresolved stays on the quarterly report (CQC §§ 7.5, 7.5.1).
 2. **Does it suggest a standard or a measure?** If so, a one-line `idea` row goes in the Measure Register with its source.
 3. **Would education help?** For the clinician, an offer of help on the terms of CQC § 7.7, made in a letter the clinician can ignore. For a group, the education function hears the topic.
 4. **Does it raise a question about the standard of care that only peer review can answer?** If so, section 5 applies.
@@ -78,7 +78,7 @@ An administrative matter comes back to the PRC where it has a nexus to patient w
 **5.1 The CQC sends a concern on to the PRC where any of the following appears at any point:**
 - (a) any trigger in 3.1 to 3.3;
 - (b) a question whether care fell below the standard reasonably expected of a clinician of that discipline in that setting, which only the PRC decides (PRC § 8.1);
-- (c) the same concern about the same clinician coming in again within [twelve] months from a different source;
+- (c) the same concern about the same clinician coming in again within twelve months from a different source, where the second concerns a separate episode of care or brings information that does not come from the first report. Two people describing the same event count as one concern, and the second report is added to the first;
 - (d) a concern that extends beyond one clinical area, or bears on the clinician's care generally.
 
 **5.2 The referral is made by the person who reviewed the concern, under PRC § 4.1(b), on the PRC Referral form (Template 01, part C).** It states what the concern is and why it reached this point. That person then recuses from the matter at the PRC (PRC § 12.1: gave an opinion on the care from which the referral arose).
@@ -117,6 +117,8 @@ Summarised here so the routing can be read in one place; the Charter governs.
 
 **7.5 Email.** Operational emails do not mention that a matter is before a committee. Committee correspondence goes through the Teams site or carries the case number only.
 
+**Deadlines.** Every period in this procedure and in both charters is listed, with its starting event and owner, in `deadline-schedule.md`. The charters govern where the two differ.
+
 **7.6 What leaves the committees, and when counsel is asked.** Counsel's rule (points 7 and 8) is that no committee material or discussion goes outside the committees without his approval. Three cases follow from it.
 
 **(1) Front-door handoffs are not committee material.** A concern sorted elsewhere at intake under § 3.5 never became committee work. It is forwarded the same day, as received, in the sender's words, with no case number, no legend and nothing the committee added, and needs no check with counsel. The X number stays in the case log only.
@@ -137,7 +139,7 @@ Summarised here so the routing can be read in one place; the Charter governs.
 
 **Case by case, always:** notice of a Professional Review Action to Management (PRC § 3.4); any outcome for a supervisor; anything to credentialing, a licensing board, the Data Bank, a facility, a facility committee, a payer, or outside counsel; any request for committee information from anyone outside the committees; and any handoff that would carry more than its template allows.
 
-**Health concerns are not front-door handoffs.** They go through PRC screening (§ 3.3) because PRC § 4.3(d) requires the Committee to record the referral, notify counsel and keep the [thirty]-day diary. The approved route lets the referral go the same day, and counsel hears of it the same day.
+**Health concerns are not front-door handoffs.** They go through PRC screening (§ 3.3) because PRC § 4.3(d) requires the Committee to record the referral, notify counsel and keep the thirty-day diary. The approved route lets the referral go the same day, and counsel hears of it the same day.
 
 **7.7 The drafting tools hold templates only.** The Obsidian vault and Claude hold policies and blank templates. No case material, name or completed form goes into either.
 
@@ -166,9 +168,9 @@ Summarised here so the routing can be read in one place; the Charter governs.
 ## Open items in this draft
 
 - 2026-12-05: Drafted from the 12/4 meeting and counsel's follow-up email. Routing default "when in doubt, CQC" as decided by Patrick.
-- **The CQC Charter does not yet provide for receiving a concern outside the audit.** Section 4 rests on CQC §§ 3.1, 7.5, 7.7 and 7.8.8 and on the Chair's ownership of the program, but no section says the CQC may read charts on a concern someone raised. Recommend a short CQC § 7.9 *Concerns received*, stating what section 4 does, that it produces no Article V observation or finding, and that its record is protected under § 8.1(b). For Patrick's decision.
-- Bracketed periods to confirm: Chair confirmation [two] business days; CQC Concern Review [fifteen] business days; repeat-concern window [twelve] months.
-- Whether a facility complaint naming a clinician should default to the CQC (as drafted) or to PRC screening, which PRC § 4.2 treats as "a signal to look." Drafted to the CQC under the doubt rule; PRC screening remains open to the facility under 3.4.
+- 2026-12-06: **CQC § 7.9 *Concerns received* added** (Patrick), giving section 4 its charter basis.
+- 2026-12-06 (simplification): periods settled at the drafted values (Chair confirmation two business days; CQC Concern Review fifteen business days; repeat-concern window twelve months) and listed in `deadline-schedule.md`. The PRC § 4.3(a) list in 3.2 stays bracketed until Patrick and counsel settle it.
+- Whether a facility complaint naming a clinician should default to the CQC (as drafted) or to PRC screening, which PRC § 4.1(e) screens on its clinical merits. Drafted to the CQC under the doubt rule; PRC screening remains open to the facility under 3.4.
 - 2026-12-05: § 8 added (secure communication), at Patrick's request. IT to confirm the mailbox labels, per-folder sharing and notification settings are available in Eventus's Microsoft 365 tenant.
 - Counsel to approve: the legend, the case-number naming rule, the aggregate reporting template, and the charter routes in § 7.6(2).
 - 2026-12-05: § 7.6 rewritten as three cases (front-door handoffs with no check; charter routes approved once; everything else case by case), after Patrick's question on how routing fits counsel's rule. Matches section 9 of Lindsey's duties.

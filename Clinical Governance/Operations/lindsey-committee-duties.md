@@ -78,7 +78,7 @@ You're applying a checklist, not weighing the care. If a concern doesn't fit cle
 
 ## 5. Dates and deadlines
 
-**Both charters run on clocks, and a missed date can undo a step.** The clinician has set periods to respond, notices have to go out within a set number of days, and some decisions lapse automatically if they aren't confirmed in time. You keep a calendar of every date for every open case and remind me, and anyone else who owes something, before the date falls due. The clocks you run are listed in the case log template (Template 02, in Templates/Forms). One example: a concern sent to the CQC is reviewed within [fifteen] business days.
+**Both charters run on clocks, and a missed date can undo a step.** The clinician has set periods to respond, notices have to go out within a set number of days, and some decisions lapse automatically if they aren't confirmed in time. You keep a calendar of every date for every open case and remind me, and anyone else who owes something, before the date falls due. Every clock you run is listed in one place, the deadline schedule (`Operations/deadline-schedule.md`), with what starts it, how long it runs, who owes the step and what happens if it is missed. The case log (Template 02) carries the dates for each open case. One example: a concern sent to the CQC is reviewed within fifteen business days.
 
 The case log is where those dates live. If a deadline is about to be missed, tell me that day.
 
@@ -90,7 +90,7 @@ The case log is where those dates live. If a deadline is about to be missed, tel
 
 **You also send the procedural letters yourself** (Template 17): confirming that something arrived, granting more time when I've agreed to it, and a short monthly update while a case is open. Letters about a restriction or a hearing (Template 16) are drafts for Jeff and never go out until he has reviewed them.
 
-**When you talk with a clinician whose care is being reviewed, you handle process only:** when something is due, how to send a response, when a meeting is, how to ask for their records. You don't discuss what the review is about, what anyone thinks of it, or how it is likely to end, even if they ask and even if you know. The kind answer is "That's one for Dr. Baroco or the committee; I can set up a time." The same goes for anyone else who asks about a case, including your own supervisor.
+**When you talk with a clinician whose care is being reviewed, you handle process only:** when something is due, how to send a response, when a meeting is, how to ask for their records. You don't discuss what the review is about, what anyone thinks of it, or how it is likely to end, even if they ask and even if you know. The kind answer is "That's one for Dr. Baroco or the committee; I can set up a time." The same goes for anyone else who asks about a case, including anyone in management.
 
 ---
 
@@ -158,7 +158,7 @@ If someone asks you for committee information, the answer is "I'll need to check
 
 - Judge whether care was good or bad, or decide where a concern really belongs beyond the checklist.
 - Record any detail of a clinician's health.
-- Discuss the substance of any case with the clinician involved, with your supervisor, or with anyone outside the committees.
+- Discuss the substance of any case with the clinician involved, with anyone in management, or with anyone not working on that case for the committee.
 - Share, forward or summarize committee material for anyone outside the committees, except by a standing route in section 10 or with Jeff's approval.
 - Accept lists or files about clinicians outside the front door.
 - Monitor a clinician's practice yourself. You track the dates from the record; the committee decides whether what was needed was done.
@@ -170,7 +170,7 @@ If someone asks you for committee information, the answer is "I'll need to check
 
 The charters were written with this role in mind, and they protect you in four ways.
 
-- **Your duty runs to the committees.** For this work you act for the committees, not for management. You don't report case matters to anyone in your management line, including your own supervisor, and an ordinary instruction from management doesn't change that. If anyone presses you, send it to me and I'll record it.
+- **Your duty runs to the committees.** For this work you act for the committees, not for management. You talk about a case only with the people working on that case for the committee. I'm one of them, because I chair the committees, and I hear about a case in that role, never as your supervisor. No one else you report to hears anything, and an ordinary instruction from management doesn't change that. If anyone presses you, send it to me and I'll record it.
 - **Your evaluation.** I assess how you do this work. What a case is about, who it concerns or how it ends can never be used in your evaluation, pay or any employment decision about you.
 - **No retaliation.** No one may take action against you for doing this work, for what you tell a committee, or for refusing to share protected material. If it happens, I report it to the CEO.
 - **A backup when it's personal.** If you work closely with a clinician who becomes the subject of a case, I'll name someone else to handle that case, so no one can question how it was filed. That says nothing about you; it's a standard safeguard.
@@ -212,5 +212,5 @@ The charters were written with this role in mind, and they protect you in four w
 - **Legend.** Shown as the generic multistate wording (Template 00, in Templates/Forms), pending Jeff's approval.
 - **Sorting checklist, templates, case numbers.** Conformed to `referral-routing-procedure.md` and `Templates/Forms`, `Templates/Letters` from the parallel routing thread: four always-PRC routes override "when in doubt, CQC"; health concerns go to PRC screening (PRC § 4.3(d)); the referrer hears only receipt and screening (PRC § 4.5); X numbers for items passed elsewhere.
 - **Retention** is the PRC charter's bracketed [seven] years.
-- **Formal role.** The charters name the post "Executive Coordinator, Clinical Excellence." Whether Lindsey holds it formally, and how it fits Ben's CSS operations work, is not addressed here.
+- **Formal role.** The charters name the post "Executive Coordinator of Clinical Excellence." Whether Lindsey holds it formally, and how it fits Ben's CSS operations work, is not addressed here.
 - **Charter sources:** PRC §§ 2.7–2.7.5, 2.9, 2.11, 4.1, 4.3, 4.5, 13.1–13.2, 13.5–13.6, 15.8; CQC § 2.7.

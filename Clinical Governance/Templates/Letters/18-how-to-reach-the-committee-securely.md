@@ -6,13 +6,13 @@
 
 **Replying to a letter from the Clinical Quality Committee or the Peer Review Committee**
 
-Our letters come from the committees' own mailbox, **[clinicalreview@…]**, and are encrypted. Only the Coordinator, [Lindsey Marks], the Chair, [Dr. Patrick Baroco], and the Coordinator's alternate can read that mailbox.
+Our letters come from the committees' own mailbox, **TBD**, and are encrypted. Only the Coordinator, [Lindsey Marks], the Chair, [Dr. Patrick Baroco], and the Coordinator's alternate can read that mailbox.
 
 **To reply, answer the message our letter came in.** Your reply stays encrypted and reaches only the people above. Use the case number we gave you; you do not need to repeat anyone's name in the subject line.
 
 **To send documents**, use the private folder link in our message. Only you and the committee can see that folder. Anything you put there goes into your file the same day, and we will confirm what arrived.
 
-**To talk**, call the Coordinator at [number] about dates, documents and process, or the Chair at [number] about anything else. If you would like a meeting with the reviewers, we set it up by Teams from the committee's account, or in person.
+**To talk**, call the Coordinator at TBD about dates, documents and process, or the Chair at TBD about anything else. If you would like a meeting with the reviewers, we set it up by Teams from the committee's account, or in person.
 
 **Please don't:**
 - send anything about a review by text message, Teams chat, or personal email;

@@ -54,3 +54,19 @@ Nothing has been decided about these. If you would like to respond, please do so
 A short note to say where your review stands: [step]. We expect [next step] by [date]. Nothing has been decided. Call me at [number] or the Coordinator at [contact] with any question.
 
 [Patrick Baroco, MD], Chair
+
+---
+
+## 17E — Your request to reconsider the plan: the decision (§ 8.2.2)
+
+**PEER REVIEW: [CASE NUMBER] — YOUR REQUEST TO RECONSIDER THE PLAN**
+
+[Name],
+
+Thank you for your request of [date] to reconsider [the education / the case discussions / the later look at your charts], on the ground that [factual error / the burden is out of proportion to what was found / the completion plan cannot work in practice]. [I / The Vice-Chair] and [a member who did not review your case] read it with the review record on [date].
+
+**Our decision.** [Either: The plan is changed: (what changes — new date, different material, different completion step). Everything else stays as it was.] [Or: The plan stays as it is, because (the specific reason, answering what the request said).] [Or, where a factual error bears on the finding: The error you identified bears on the finding itself, so the full Committee will look at it again on (date), and the plan is paused until then.]
+
+This decision is final. It is not a hearing, and asking for it counts against you in nothing.
+
+[Patrick Baroco, MD], Chair

@@ -33,8 +33,10 @@
 | Referred to the health pathway (§ 4.4(e)) | | |
 | Reviews opened | | |
 | Closed with no finding | | |
+| Adverse finding without intervention (§ 8.5.1) | | |
 | Agreed resolutions completed | | |
 | Quality Interventions | | |
+| Requests to reconsider a Quality Intervention, and how many changed it (§ 8.2.2) | | |
 | Professional Review Actions | | |
 | Matters open more than [90] days | | |
 | Reports to outside bodies under Article XV | | |
@@ -63,11 +65,11 @@ Audit results for the enterprise and by territory are reported separately, as op
 
 ## 4. Systems conditions
 
-| Condition (no clinician named) | Sent to | Date | Acted on? |
-|---|---|---|---|
-| | | | |
+| Condition (no clinician named) | Owner (copy to COO) | Sent | Response due | Response | Status |
+|---|---|---|---|---|---|
+| | | | [thirty days] | [received date / none] | [resolved / in progress, by (date) / declined in writing / **open: unanswered**] |
 
-Each transmittal left unanswered is listed (CQC § 7.5.1).
+**Open items carry forward.** Every condition unanswered, or answered but not yet resolved, is listed on each report until the owner reports it resolved or states in writing that it will not act (CQC § 7.5.1).
 
 ## 5. Education delivered
 

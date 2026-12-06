@@ -23,9 +23,13 @@ Residents on the clinician's panel with an active order for any insulin or any s
 
 Exclusions to align with the corrective insulin measure (to confirm): more than 30 days since admission or a qualifying readmission, and at least 30 days on the clinician's panel. Both are population exclusions rather than defenses.
 
+## Purpose
+
+The note shows the clinician noticed the low A1c and decided what to do about the regimen, so the next clinician knows whether tight control is intended or the dose should come down.
+
 ## What counts as met
 
-A note within the cycle that acknowledges the low A1c and documents either a medication change or a reason for continuing the current regimen. Patrick's example of a passing reason: "patient is 68 years old with good functional status and has had no hypoglycemia or near-hypoglycemia on current regimen and would benefit from ongoing excellent control on current regimen."
+A note within the cycle that acknowledges the low A1c and documents either a medication change or a reason for continuing the current regimen. Patrick's example of a passing reason: "patient is 68 years old with good functional status and has had no hypoglycemia or near-hypoglycemia on current regimen and would benefit from ongoing excellent control on current regimen." A short note passes equally: "A1c 6.4, no lows, active; continue glipizide." Any wording that gives the decision and the reason meets it.
 
 The reviewer does not evaluate the reason. A note stating that the A1c is unreliable (transfusion, erythropoiesis-stimulating agent, hemolysis, advanced CKD) is a reason and passes. Discontinuing the insulin or sulfonylurea removes the resident from the measure.
 

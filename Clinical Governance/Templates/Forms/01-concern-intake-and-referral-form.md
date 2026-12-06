@@ -54,7 +54,7 @@ Apply in order; stop at the first that fits (Referral Routing Procedure § 3).
 
 **CQC number:** [ ]  ·  **New PRC number:** [ ]  ·  **Referred by:** [name, role]
 
-**Ground:** ☐ 3.1–3.3 trigger ☐ a standard-of-care question only peer review can decide ☐ repeat concern from a different source within [twelve] months ☐ concern beyond one clinical area
+**Ground:** ☐ 3.1–3.3 trigger ☐ a standard-of-care question only peer review can decide ☐ repeat concern from a different source (separate episode, or information not from the first report) within [twelve] months ☐ concern beyond one clinical area
 
 **What the concern is, and why it reached this point:** [ ]
 

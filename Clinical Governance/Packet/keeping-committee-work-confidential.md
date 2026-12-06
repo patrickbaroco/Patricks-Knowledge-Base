@@ -39,7 +39,7 @@ The protection covers the committees' own work: their discussions, findings and 
 
 ## What leadership receives
 
-**The CMO and COO meet quarterly with the Chair and receive a one-page report in totals only**: how many matters, their sources and outcomes, matters open past [90] days, reports to outside bodies, system problems referred and whether they were acted on, and the Quality Committee's standards, education and audit results. Peer review figures are reported for Eventus as a whole, never by state or service line, and any small Quality Committee figure is shown as "fewer than five," so no report can point to a person. The report is shown at the meeting from the committee site; a copy, if wanted, is the protected file, not a forwarded attachment.
+**The CMO and COO meet quarterly with the Chair and receive a short report in totals only**: how many matters, their sources and outcomes, matters open past 90 days, reports to outside bodies, system problems referred and each one still open with its owner, and the Quality Committee's standards, education and audit results. Peer review figures are reported for Eventus as a whole, never by state or service line, and any small Quality Committee figure is shown as "fewer than five," so no report can point to a person. The report is shown at the meeting from the committee site; a copy, if wanted, is the protected file, not a forwarded attachment.
 
 **The CEO receives the same quarterly report**, and prompt notice of four events: litigation arising from a review, a report to the Data Bank, a restriction lasting more than thirty days, or an allegation that the process was not followed. The notice states the fact only.
 
