@@ -74,3 +74,4 @@ None recorded yet.
 ## Log
 
 - 2026-10-02: Patrick emails Barb Pereira ("Diabetes measures") proposing overtreatment and insulin monotherapy as additions to corrective insulin. Same day: available data confirmed as medication orders and A1c results; overtreatment chosen. Spec opened at `design`.
+- 2026-12-06: Rollout set by Patrick. Signature Standards continue as the EQuIP clinical quality component for Q1 and Q2 2027. In Q3 2027 the new diabetes measure (corrective insulin and diabetes overtreatment) rolls out with no money attached, while physicians audit the Signature Standards. From Q4 2027 the new measure is the paid component.

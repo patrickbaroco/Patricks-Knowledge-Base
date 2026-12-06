@@ -12,7 +12,7 @@ related:
 
 # Simplification change map — December 2026
 
-*Version 3. What the pre-circulation simplification of December 6 did to each charter, section by section, and what it did to the packet and the operating documents. The full pre-simplification text of everything touched is in `_archive/before-simplification-2026-12-06/`, under its own file names. The reasons removed from the charters live on in the two member guides and in that archive.*
+*Version 5. What the pre-circulation simplification of December 6 did to each charter, section by section, and what it did to the packet and the operating documents. The full pre-simplification text of everything touched is in `_archive/before-simplification-2026-12-06/`, under its own file names. The reasons removed from the charters live on in the two member guides and in that archive.*
 
 ## How to read this
 
@@ -303,6 +303,8 @@ related:
 
 ## Version history
 
-- **v1 (2026-12-06):** first simplified version. PDFs kept as `_v1 2026-12-06/` in the same folder.
+- **v1 (2026-12-06):** first simplified version. PDFs in `Packet/Leadership Packet - simplified v1 (2026-12-06)/`.
 - **v2 (2026-12-06):** after Patrick's outside review. Recognition restored as a duty (CQC §§ 1.2, 3.1(g), 5.12; procedure § 4; Letter 21; PRC § 8.5 acknowledgment); § 5.11.2 exclusions restored; follow-up periods per standard; extension rule narrowed.
-- **v3 (2026-12-06):** after the benchmark against comparable charters (`Reference/benchmark-against-comparable-charters-2026-12.md`). Ratification shortened to three business days; forty-five-day hard stop kept; no post-hearing appeal kept, with the question added to the counsel memo; How It Works explains recredentialing (notice of final actions plus usual credentialing checks; findings and individual audit results stay with the committees). v2 PDFs kept in `_v2 2026-12-06/`.
+- **v3 (2026-12-06):** after the benchmark against comparable charters (`Reference/benchmark-against-comparable-charters-2026-12.md`). Ratification shortened to three business days; forty-five-day hard stop kept; no post-hearing appeal kept, with the question added to the counsel memo; How It Works explains recredentialing (notice of final actions plus usual credentialing checks; findings and individual audit results stay with the committees). Each version's PDFs are in their own folder under `Packet/`, named `Leadership Packet - simplified vN (2026-12-06)`.
+- **v4 (2026-12-06):** final cleanups after a second outside review, with no rewrite. Salaried hours read 50 to 64 throughout (document 09; Operations time and cost); the sample letter and Template 15 say a factual error affecting the finding goes back to the Committee (PRC § 8.2.2; Letter 17E already did); the open-decisions list rewritten as plain questions, with the no-appeal and hearing-request questions for Jeff; cover and combined packet labeled "Proposed governance structure and charters for review and approval"; this change map kept internal, outside the set that goes to recipients. Three-business-day ratification confirmed as intended.
+- **v5 (2026-12-06):** launch dates, as Patrick approved. CQC § 10.6 effective January 1, 2027; PRC § 16.3 effective February 1, 2027, still conditioned on counsel's confirmation and Data Bank registration. Launch Checklist rebuilt in four stages (approval by December 18; CQC effective January 1, first meeting the week of January 12 with the Audit Referral Policy on the agenda and the Teams-site fallback; PRC effective February 1; front door opens with the PRC, informal peer review continuing until its first case). Decision sheet decision 5, How It Works, the Authorization ("effective on the date signed below") and the open-decisions list carry the dates.

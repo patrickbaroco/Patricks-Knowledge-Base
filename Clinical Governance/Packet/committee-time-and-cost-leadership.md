@@ -82,7 +82,7 @@ Physician time is costed at $50,000 a year per weekly day, about $120 an hour. A
 
 ## Salaried time
 
-About 48 to 62 hours a month falls within salaried roles, at no added cost:
+About 50 to 64 hours a month falls within salaried roles, at no added cost:
 - the three chairs' Clinical Quality Committee time, about 10.5 hours;
 - the two Clinical Quality Committee psychiatrists, about 20 hours;
 - the three Peer Review Committee psychiatrists, about 11 to 18 hours;

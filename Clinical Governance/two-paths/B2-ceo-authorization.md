@@ -4,7 +4,7 @@
 
 ---
 
-I authorize the following on behalf of Eventus WholeHealth ("Eventus"), effective [date].
+I authorize the following on behalf of Eventus WholeHealth ("Eventus"), effective on the date signed below.
 
 1. **Two committees.** The Clinical Quality Committee and the Peer Review Committee are established as committees of Eventus, and the attached charters are approved. Each is established as a peer review and quality assurance committee of Eventus, for the purpose of furthering quality health care, under federal law and the law of each state in which Eventus practices.
 

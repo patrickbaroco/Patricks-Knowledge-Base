@@ -534,7 +534,7 @@ A CQC referral does not by itself require the Chair or a Department Chair to rec
 
 **16.2A Operating procedures.** **The Committee adopts its operating procedures by vote.** Each carries a version number and date, is kept in the governance record, and is amended the same way. A procedure carries templates, scheduling and filing steps and reporting workflow, and may not reduce a right or safeguard this Charter gives. Where the two conflict, this Charter governs.
 
-**16.3 Effective date.** [DATE], and not before each of the following is in place:
+**16.3 Effective date.** February 1, 2027, and not before each of the following is in place:
 
 - (a) counsel's written confirmation of the Committee's legal formation and of the safeguards it requires; and
 - (b) the Entity's registration under § 15.5.

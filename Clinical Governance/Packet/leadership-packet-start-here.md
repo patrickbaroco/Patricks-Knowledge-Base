@@ -6,11 +6,11 @@ updated: 2026-12-06
 audience: Ben Wanamaker, Cary Trainor, Jen Rucci, Jeff Wells
 ---
 
+<div style="font-size:8.5pt;letter-spacing:0.08em;font-weight:600;margin:0 0 4pt 0">PROPOSED GOVERNANCE STRUCTURE AND CHARTERS FOR REVIEW AND APPROVAL</div>
+
 # Clinical Quality and Peer Review Committees: Decisions for Leadership
 
-**Leadership is placing responsibility for clinical standards and clinical judgments with practicing clinicians. The committees exercise that authority on Eventus's behalf, through a fair process and with accountability for their work.**
-
-*Following the December 4 discussion, this packet sets out the two committees and their safeguards, and asks for five decisions.*
+**Leadership is placing responsibility for clinical standards and clinical judgments with practicing clinicians. The committees exercise that authority on Eventus's behalf, through a fair process and with accountability for their work.** This packet asks for five decisions.
 
 ---
 
@@ -20,13 +20,13 @@ audience: Ben Wanamaker, Cary Trainor, Jen Rucci, Jeff Wells
 
 **3. Assign a committee coordinator and an alternate, with protected time.** The role runs intake, records, meetings, deadlines, access and the quarterly report for both committees: 0.4 to 0.5 FTE proposed, reviewed after the first quarter. Analytics and education support are also needed. *Cary, Jen.*
 
-**4. Ask counsel to settle the legal and confidentiality questions.** The legend, case-number naming, the quarterly report template, the standing handoffs, the restriction and hearing letters, the written confirmation of formation on which the Peer Review Committee's charter takes effect, the wording on legal protection for committee records, and four bracketed values: what must always come to peer review (PRC § 4.3(a)), when counsel is brought in (§ 15.11.1), routine Data Bank queries (§ 15.12) and records retention. *Jeff, with the Chair.*
+**4. Ask counsel to settle the legal and confidentiality questions.** The legend, case-number naming, the quarterly report template, the standing handoffs, the restriction and hearing letters, the written confirmation of the Peer Review Committee's formation, the wording on legal protection for committee records, and four bracketed values: what must always come to peer review (PRC § 4.3(a)), when counsel is brought in (§ 15.11.1), routine Data Bank queries (§ 15.12) and records retention. *Jeff, with the Chair.*
 
-**5. Agree the launch plan, an owner and a target date.** The Launch Checklist (document 03) separates approval, each charter's effective date and the day the front door opens. The Chair of Clinical Excellence owns implementation. Proposed opening: [date]. *All.*
+**5. Agree the launch plan.** Signature and counsel's answers by December 18. The Clinical Quality Committee starts January 1 and meets the week of January 12; the Peer Review Committee starts February 1, once counsel confirms its formation and Data Bank registration is done. The Chair owns the Launch Checklist (03). *All.*
 
 <div style="break-before: page"></div>
 
-**Not enclosed: the Audit Referral Policy**, the criteria under which an audit finding may go to peer review. The Clinical Quality Committee adopts it, with the Peer Review Committee's concurrence, once both are seated. Until then the audit refers nothing; concerns go by document 10. *The charters' periods and figures are settled. The few values still in brackets are the ones decisions 2 and 4 ask for, plus the opening date.*
+**Not enclosed: the Audit Referral Policy**, the criteria under which an audit finding may go to peer review. It is on the Clinical Quality Committee's January agenda and is adopted with the Peer Review Committee's concurrence once both are seated. Until then the audit refers no one; concerns go by document 10. *The charters' periods and figures are settled. The few values still in brackets are the ones decisions 2 and 4 ask for.*
 
 ## Reading order
 

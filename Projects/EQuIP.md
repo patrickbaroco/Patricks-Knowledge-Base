@@ -5,13 +5,13 @@ aliases:
 status: active
 domain: professional
 started: 2026-09-21
-next_action: "Name the four quarters for the December announcement; settle chart count and allowance now that overtreatment is in."
+next_action: "Plan the Q3 2027 unpaid rollout of the diabetes measure: education runway and at least 60 days' notice before Q3, and settle chart count and allowance. Signature Standards continue for Q1 and Q2 2027."
 todoist_label: prj-equip
 stakeholders: [Jennifer Rucci, Jaime, Will Sampson]
 related:
   - "[[Clinical Quality Framework]]"
   - "[[Clinical Governance]]"
-last_touched: 2026-10-05
+last_touched: 2026-12-06
 ---
 
 ## Context
@@ -33,6 +33,8 @@ Her 2026-09-15 questions run to the design rather than the principle: the number
 - **2026-09-28: broadened from Insulin Quality Measure to EQuIP.** The project now covers everything Patrick owns inside the EQuIP bonus: the corrective insulin measure, replacing the signature-standards audits it supersedes, and fitting both to EQuIP v2 scoring. Label renamed `prj-insulin` → `prj-equip`. The insulin measure stays deliberately independent of the governance committees ([[two-audit-split]] logic); tasks here do not carry `prj-peer`.
 - **2026-10-02: Diabetes overtreatment added as the second diabetes component, alongside corrective insulin.** A resident on insulin or a sulfonylurea with A1c below 7.0% needs acknowledgment of the low A1c and a medication change or a reason for continuing. Built on medication orders and A1c, the only data available. Insulin monotherapy considered and not chosen. Spec: [[Diabetes overtreatment (EQuIP)]]. Pending Rucci.
 
+- **2026-12-06: rollout schedule (Patrick).** Signature Standards continue as the EQuIP clinical quality component for Q1 and Q2 2027. In Q3 2027 the new diabetes measure (corrective insulin and diabetes overtreatment) rolls out with no money attached, while physicians audit the Signature Standards. From Q4 2027 the new measure is the paid component. This replaces the 2026-10-05 plan to start with diabetes in Q1 and name all four quarters at the December announcement.
+
 ## Open questions
 
 - Does the two-month education runway start from the announcement or from the first cycle date? The gap between those two determines how late the design can be settled.
@@ -51,3 +53,4 @@ Her 2026-09-15 questions run to the design rather than the principle: the number
 - 2026-10-05: Rucci, final pass ([[Jen Rucci — Final Pass Before Ben, 2026-10-05]]). **Diabetes overtreatment accepted** ("I like that") as a second component for everyone, sampled at about two charts a quarter, which also eases the 90% arithmetic. Emily Johnson (Bridgewater) took four residents off corrective pens to none, the case for a facility passing corrective insulin by doing its job. Rucci wants **all four quarters named at the early-December EQuIP announcement**: diabetes Q1, heart failure Q2, atrial fibrillation Q3, kidneys suggested by Rucci; details can follow. EQuIP rule: no mid-year changes unless in the clinician's favor; Patrick holds to 60 days' notice. Diabetes education largely built (handbook chapter, two one-pagers, two decks, infographics); Rucci wants Will holding December slots.
 - 2026-10-20: Kelly Anderson, *Connect on EQuIP Signature Standards Measure*. She likes the diabetes quality measure as the replacement for the signature-standards audits. Taken to Josh Gilpatrick 10/22.
 - 2026-10-22: *Psychiatrist Team Mtg*, 2:00. Went well; started brainstorming quality standards for psych in EQuIP. *Discuss 2027 Changes to Signature Standards* with Kelly Anderson and Josh Gilpatrick, 4:00. Went great; Josh thinks there are plenty of patients for the insulin measure. Same morning, Grumet's thread on ACP added to the signature-standards audit without notice.
+- 2026-12-06: Patrick sets the rollout: Signature Standards continue as the EQuIP clinical quality component for Q1 and Q2 2027. In Q3 2027 the new diabetes measure (corrective insulin and diabetes overtreatment) rolls out with no money attached, while physicians audit the Signature Standards. From Q4 2027 the new measure is the paid component. Next action rewritten. Measure register and both specs updated.

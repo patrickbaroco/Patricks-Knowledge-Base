@@ -82,7 +82,7 @@ Time runs heavier in the weeks before each quarter's EQuIP measures and the quar
 
 ## Salaried time
 
-About 48 to 62 hours a month falls within salaried roles, at no added cost:
+About 50 to 64 hours a month falls within salaried roles, at no added cost:
 - the three chairs' Clinical Quality Committee time, about 10.5 hours;
 - the two Clinical Quality Committee psychiatrists, about 20 hours;
 - the three Peer Review Committee psychiatrists, about 11 to 18 hours;

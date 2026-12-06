@@ -27,7 +27,7 @@ The Peer Review Committee met on [date] and completed its review. I am writing t
 
 **What this is not.** This is not discipline and does not restrict your practice. It is not placed in your personnel file and does not routinely go to your supervisor. Outside the Committee, it is disclosed only as the Committee's charter authorizes or the law requires. Your supervising arrangements continue exactly as they are.
 
-**If something in this plan is wrong.** You may ask in writing, within [ten] business days of this letter, for the plan to be reconsidered on any of three grounds: a factual error it rests on, a burden out of proportion to what was found, or a completion plan that cannot work in practice. The Chair and a member who did not review your case decide on the papers within [ten] business days, and their decision is final. The plan continues while they decide unless the Chair says otherwise. Asking counts against you in nothing.
+**If something in this plan is wrong.** You may ask in writing, within [ten] business days of this letter, for the plan to be reconsidered on any of three grounds: a factual error it rests on, a burden out of proportion to what was found, or a completion plan that cannot work in practice. The Chair and a member who did not review your case decide on the papers within [ten] business days, and their decision is final. If the request identifies a factual error affecting the Committee's finding, the Committee will reconsider that finding. The plan continues while they decide unless the Chair says otherwise. Asking counts against you in nothing.
 
 **Teaching points.** Separate from the finding, requiring nothing:
 1. [ ]

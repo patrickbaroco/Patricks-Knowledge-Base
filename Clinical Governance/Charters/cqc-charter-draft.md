@@ -394,7 +394,7 @@ The reviewer takes no further part in the matter at the PRC. **A concern its sen
 
 **10.5 Amendment.** By the Committee, with the written approval of the Chief Executive Officer. An amendment takes effect on approval.
 
-**10.6 Effective date.** [DATE].
+**10.6 Effective date.** January 1, 2027.
 
 ---
 
