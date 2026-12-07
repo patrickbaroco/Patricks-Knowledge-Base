@@ -22,28 +22,23 @@ audience: Ben Wanamaker, Cary Trainor, Jen Rucci, Jeff Wells
 
 **4. Ask counsel to settle the legal and confidentiality questions.** The legend, case-number naming, the quarterly report template, the standing handoffs, the restriction and hearing letters, the written confirmation of the Peer Review Committee's formation, the wording on legal protection for committee records, and four bracketed values: what must always come to peer review (PRC § 4.3(a)), when counsel is brought in (§ 15.11.1), routine Data Bank queries (§ 15.12) and records retention. *Jeff, with the Chair.*
 
-**5. Agree the launch plan.** Signature and counsel's answers by December 18. The Clinical Quality Committee starts January 1 and meets the week of January 12; the Peer Review Committee starts February 1, once counsel confirms its formation and Data Bank registration is done. The Chair owns the Launch Checklist (03). *All.*
+**5. Agree the launch plan.** Signature and counsel's answers by December 18. The Clinical Quality Committee starts January 1 and meets the week of January 12; the Peer Review Committee starts February 1, once counsel confirms its formation and Data Bank registration is done. The Chair owns the Launch Checklist (in attachment 6). *All.*
 
 <div style="break-before: page"></div>
 
-**Not enclosed: the Audit Referral Policy**, the criteria under which an audit finding may go to peer review. It is on the Clinical Quality Committee's January agenda and is adopted with the Peer Review Committee's concurrence once both are seated. Until then the audit refers no one; concerns go by document 10. *The charters' periods and figures are settled. The few values still in brackets are the ones decisions 2 and 4 ask for.*
+**Not enclosed: the Audit Referral Policy**, the criteria under which an audit finding may go to peer review. It is on the Clinical Quality Committee's January agenda and is adopted with the Peer Review Committee's concurrence once both are seated. Until then the audit refers no one; concerns go by the routes in *How Concerns Reach the Committees* (attachment 6). *The charters' periods and figures are settled. The few values still in brackets are the ones decisions 2 and 4 ask for.*
 
 ## Reading order
 
-**Please read** this sheet and How It Works (01). **For signature:** the CEO Authorization (02). **Optional illustrations:** the sample letter (04) and sample quarterly report (05). Everything else supports a decision and is there if wanted.
+**Please read** this sheet (1) and How It Works (2). **For signature:** the CEO Authorization (3). **For approval:** the two charters (4 and 5), which the Authorization adopts. The supporting documents (6) back the decisions and are there if wanted; the sample letter and sample quarterly report show what clinicians and leadership will receive.
 
-| | Document | What it is for |
+| | Attachment | What it is for |
 |---|---|---|
-| 01 | **How It Works** | The two committees, who decides what, and what leadership receives. |
-| 02 | **CEO Authorization** | One page. Signing establishes both committees and adopts their charters. |
-| 03 | **Launch Checklist** | What must be in place, in order, from approval to the first case (decision 5). |
-| 04 | **Sample Letter to a Clinician** | An invented example of what a clinician receives. |
-| 05 | **Sample Quarterly Report** | What leadership receives each quarter: totals only, no names. |
-| 06 | **Keeping Committee Work Confidential** | How each of Jeff Wells's records rules of December 4 will be met. |
-| 07 | **Confidentiality Acknowledgment** | The form everyone signs before touching committee work. |
-| 08 | **The Committee Coordinator** | What the coordinator does and does not do, and the protections the charters give the role. |
-| 09 | **Committee Time and Cost** | Member hours and cost for both committees. |
-| 10 | **How Concerns Reach the Committees** | Who can raise a concern, how, and how it is sorted. |
-| 11 | **How to Reach the Committee Securely** | The sheet sent with every letter and to everyone who raises a concern. |
-| 12 | **Clinical Quality Committee Charter** | The governing text. |
-| 13 | **Peer Review Committee Charter** | The governing text. |
+| 1 | **Decisions for Leadership** | This sheet: the five decisions. |
+| 2 | **How It Works** | The two committees, who decides what, and what leadership receives. |
+| 3 | **CEO Authorization** | One page. Signing establishes both committees and adopts their charters. |
+| 4 | **Clinical Quality Committee Charter** | The governing text. |
+| 5 | **Peer Review Committee Charter** | The governing text. |
+| 6 | **Supporting Documents** | Everything else, in one file, listed below. |
+
+**Attachment 6 contains:** the Launch Checklist (decision 5); a Sample Letter to a Clinician; a Sample Quarterly Report (totals only, no names); Keeping Committee Work Confidential (how each of Jeff Wells's records rules is met); the Confidentiality Acknowledgment; The Committee Coordinator; Committee Time and Cost; How Concerns Reach the Committees; How to Reach the Committee Securely; the CQC Audit Procedure and the Committee Deadline Schedule, which each committee adopts at its first meeting; and the Open Decisions list.
