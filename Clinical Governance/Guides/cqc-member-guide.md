@@ -42,7 +42,7 @@ Two related boundaries:
 3. **Runs the quality audit** against them (Article V).
 4. **Refers individual findings to peer review** where a written rule is met (Article VI).
 
-It also receives systems problems and de-identified summaries back from the Peer Review Committee (§ 7.2), and passes systems problems on to whoever can actually fix them (§ 7.4). It recognizes facilities and teams (§ 7.5). The Chair reports its work quarterly to the Chief Medical Officer and the Chief Operating Officer, and the Chief Executive Officer receives the same report; no clinician is identifiable in it (§ 7.3).
+It also receives systems problems and de-identified summaries back from the Peer Review Committee (§ 7.2), and passes systems problems on to whoever can actually fix them (§ 7.4). It recognizes facilities and teams (§ 7.5). It approves the clinical content of clinical policies (§ 7.7) and of clinical training, and decides which clinical training goes on the education calendar and when; the learning and training team keeps the calendar and runs delivery (§ 7.9). The Chair reports its work quarterly to the Chief Medical Officer and the Chief Operating Officer, and the Chief Executive Officer receives the same report; no clinician is identifiable in it (§ 7.3).
 
 ---
 

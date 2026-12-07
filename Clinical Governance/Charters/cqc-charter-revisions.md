@@ -462,3 +462,7 @@ Pre-revision copy: `_archive/cqc-charter-draft-2026-12-06-before-concerns-receiv
 **The [Reserved.] slots are gone** (§§ 5.5(a)(3), 5.8, 5.11.1, 7.3, 7.9.1, 7.9.2), at Patrick's direction. § 5.5(a)(4) to (8) became (a)(3) to (7); §§ 5.9 to 5.12 became §§ 5.8 to 5.11 (follow-up is § 5.10, with §§ 5.10.1 to 5.10.5; recognition is § 5.11); §§ 7.4 to 7.9 became §§ 7.3 to 7.8 (executive report § 7.3, operations § 7.4, clinical policies § 7.7, concerns received § 7.8 with §§ 7.8.1 and 7.8.2). No wording changed. Old-to-new map: `Packet/Leadership Packet - simplified v7 (2026-12-07)/Internal - not for circulation/`. Entries above this one use the old numbers.
 
 **Same day:** § 5.5(c)(5) and (c)(6) are now (c)(1) and (c)(2); the five close-out questions stay an unnumbered list. Citations conformed.
+
+## 2026-12-07 — clinical training (§ 7.9)
+
+**New § 7.9 Clinical training**, at Patrick's direction: the Committee approves the clinical content of the Entity's clinical training and decides which clinical training is scheduled on the clinical education calendar and when; the responsible function (today the learning and training team) keeps the calendar and runs registration, logistics, delivery and the learning platform. Conformed: § 2.6(c) (education keeps the calendar), § 3.1(j). Also reflected in decision 2 on the decision sheet, How It Works, and the CQC member guide. Added at the end of Article VII so no section renumbers.
