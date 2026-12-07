@@ -684,3 +684,21 @@ Patrick, on outside review. The PRC Charter was shortened under the test that a 
 # Revision of 2026-12-06 (v3): ratification period
 
 Patrick, after the benchmark against comparable charters (`Reference/benchmark-against-comparable-charters-2026-12.md`). §§ 9.2 and 2.10: a precautionary restriction lapses three business days after imposition unless ratified (was five), and the Committee convenes within three business days. The forty-five-day hard stop in § 9.5 is unchanged. No appeal after the hearing is kept; the question is added to the counsel memo.
+
+## 2026-12-07 — § 1.5 patient safety work product
+
+**§ 1.5's second sentence revised** at Patrick's direction. It had said the Committee "receives and relies on none"; the Committee cannot control what reaches it. Now: no Committee record is patient safety work product; the Committee relies on none in any decision; material identified as patient safety work product that reaches it is set aside and not used, and the underlying facts are obtained from original sources such as the medical record. Reason: under 42 U.S.C. § 299b-22 work product cannot be relied on for a hearing or a Data Bank report. Wording added to the counsel memo for Jeff to confirm. Applied in place to packet v6.
+
+## 2026-12-07 — title change
+
+**§ 1.6(f) Management** now names Regional Vice Presidents of Operations in place of Regional Directors of Clinical Operations and Excellence (title change, per Patrick). Area Directors of Operations (formerly ADCOEs) are now also named, at Patrick's direction (2026-12-07). No change in substance.
+
+## 2026-12-07 — terms
+
+**§ 2.2** no longer says terms are staggered (Patrick: with a limited pool most members will be renewed). Added: a member serves until reappointed or a successor is appointed; a vacancy is filled for the rest of the term; a member whose term ends while assigned to a matter continues in it until it closes.
+
+## 2026-12-07 — renumbered (simplified v7)
+
+**The six [Reserved.] slots are gone** (§§ 4.2, 4.3(c), 4.4.2, 4.6, 5.7.7, 6.5), at Patrick's direction. Article IV now runs § 4.1 Referral, § 4.2 Mandatory referral (with (a), (b), (c) health, (c)(2) the safety question), § 4.3 Screening (§§ 4.3.1 to 4.3.3), § 4.4 Every referral is recorded (§§ 4.4.1, 4.4.2), § 4.5 Referrals that arise from the audit. Article VI: § 6.5 External reviewers, § 6.6 The Panel proposes, § 6.7 The sample. No wording changed. Old-to-new map: `Packet/Leadership Packet - simplified v7 (2026-12-07)/Internal - not for circulation/`. Entries above this one use the old numbers.
+
+**Same day:** § 4.2(c)(2), which had no (c)(1), is now an unnumbered paragraph of § 4.2(c) ("The safety question stays open"); citations read § 4.2(c).

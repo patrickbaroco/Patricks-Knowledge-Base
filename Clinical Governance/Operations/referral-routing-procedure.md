@@ -39,24 +39,24 @@ Lindsey applies these in order and stops at the first that fits. The Chair confi
 
 **3.1 A patient may be at risk now → the Chair, the same day, by phone.** Anything suggesting that a clinician's continued practice may put a patient in imminent danger. The Chair decides at once whether to proceed under PRC Article IX. The concern is then logged as a PRC matter. Lindsey does not wait for the form to be complete.
 
-**3.2 A mandatory referral → PRC.** The matters PRC § 4.3(a) requires to be referred, which may not be handled any other way:
+**3.2 A mandatory referral → PRC.** The matters PRC § 4.2(a) requires to be referred, which may not be handled any other way:
 - a death or serious harm event in which a question of a clinician's performance has been raised;
 - an external event: a licensure board action, a malpractice claim or settlement, a Data Bank query result, or loss of privileges or authorization elsewhere;
 - removal from duties on performance grounds, including to finish overdue notes, for more than [seven] days in total or [three] or more times within [ninety] days.
 
-**3.3 A question of health, impairment or fitness to practise → PRC screening, the same day.** The PRC does not decide these. Screening refers the matter at once to the health pathway the CEO has designated, notifies counsel, and diaries a thirty-day check on two facts only: whether the matter has been acted on, and whether the clinician is still seeing patients (PRC § 4.3(d)). Lindsey records the referral and runs the diary. **She records no information about anyone's health, and none is requested.**
+**3.3 A question of health, impairment or fitness to practise → PRC screening, the same day.** The PRC does not decide these. Screening refers the matter at once to the health pathway the CEO has designated, notifies counsel, and diaries a thirty-day check on two facts only: whether the matter has been acted on, and whether the clinician is still seeing patients (PRC § 4.2(c)). Lindsey records the referral and runs the diary. **She records no information about anyone's health, and none is requested.**
 
-**3.4 The person raising it asked for peer review, or the clinician refers themselves → PRC.** Anyone may refer directly to the PRC (PRC § 4.1(b), (g); CQC § 6.6). A referral addressed to peer review goes to PRC screening as sent; screening can return it to the CQC as a systems matter under PRC § 4.4(b).
+**3.4 The person raising it asked for peer review, or the clinician refers themselves → PRC.** Anyone may refer directly to the PRC (PRC § 4.1(b), (g); CQC § 6.6). A referral addressed to peer review goes to PRC screening as sent; screening can return it to the CQC as a systems matter under PRC § 4.3(b).
 
 **3.5 It belongs to another function → that function, logged.** Logged with an X number and forwarded the same day, as received, with the Chair's confirmation (§ 7.6(1)):
 - billing and coding → Compliance;
 - attendance, timeliness, overdue notes without a patient-welfare effect, conduct not affecting patient care, medical director role performance → Management under its own policy (PRC § 14.1);
 - a concern about a psychotherapist's care → Management;
-- a request for help from a clinician about their own practice → the education function, without a log entry naming the clinician (CQC §§ 7.7, 8.1).
+- a request for help from a clinician about their own practice → the education function, without a log entry naming the clinician (CQC §§ 7.6, 8.1).
 
 An administrative matter comes back to the PRC where it has a nexus to patient welfare or where Management has acted and refers it on (PRC § 14.2). Overdue notes that leave a facility without information it needs to care for a resident have that nexus.
 
-**3.6 Everything else, and anything unclear → CQC.** This includes a concern about one clinician's care that does not fit 3.1 to 3.4, a pattern seen across several clinicians, a facility complaint about care, a process or tooling problem, an idea for a standard or measure, and a policy causing a problem in care (CQC § 7.8.6).
+**3.6 Everything else, and anything unclear → CQC.** This includes a concern about one clinician's care that does not fit 3.1 to 3.4, a pattern seen across several clinicians, a facility complaint about care, a process or tooling problem, an idea for a standard or measure, and a policy causing a problem in care (CQC § 7.7.6).
 
 **When Lindsey is unsure between CQC and PRC, the answer is CQC. When she is unsure whether something is urgent, she calls the Chair.**
 
@@ -64,12 +64,12 @@ An administrative matter comes back to the PRC where it has a nexus to patient w
 
 **4.1 The Chair, or a CQC member the Chair designates, reads the concern and the charts it points to, and records a CQC Concern Review (Template 05) within fifteen business days.** The record answers four questions:
 
-1. **Is there a systems condition?** A process, staffing, tooling or workflow problem. If so, it is transmitted on Form 20 to the operational leader who owns the process, with a copy to the COO, without naming the clinician; a written response is due in thirty days, and anything unanswered or unresolved stays on the quarterly report (CQC §§ 7.5, 7.5.1).
+1. **Is there a systems condition?** A process, staffing, tooling or workflow problem. If so, it is transmitted on Form 20 to the operational leader who owns the process, with a copy to the COO, without naming the clinician; a written response is due in thirty days, and anything unanswered or unresolved stays on the quarterly report (CQC §§ 7.4, 7.4.1).
 2. **Does it suggest a standard or a measure?** If so, a one-line `idea` row goes in the Measure Register with its source.
-3. **Would education help?** For the clinician, an offer of help on the terms of CQC § 7.7, made in a letter the clinician can ignore. For a group, the education function hears the topic.
+3. **Would education help?** For the clinician, an offer of help on the terms of CQC § 7.6, made in a letter the clinician can ignore. For a group, the education function hears the topic.
 4. **Does it raise a question about the standard of care that only peer review can answer?** If so, section 5 applies.
 
-**4.2 The clinician hears from us where we looked at their care.** Where the concern named a clinician and their charts were read, they receive the Concern Review Letter (Template 13), which says what was raised in general terms, what we found, any teaching point, and the offer of help. It identifies no one who raised the concern. Where the concern was unsupported or mistaken, it is closed without contacting the clinician, as PRC § 4.5.1 provides for the PRC.
+**4.2 The clinician hears from us where we looked at their care.** Where the concern named a clinician and their charts were read, they receive the Concern Review Letter (Template 13), which says what was raised in general terms, what we found, any teaching point, and the offer of help. It identifies no one who raised the concern. Where the concern was unsupported or mistaken, it is closed without contacting the clinician, as PRC § 4.4.1 provides for the PRC.
 
 **4.3 This route is not the audit.** A concern reviewed under this section produces no observation, review report, individual finding or disposition under CQC Article V, and counts toward nothing under the Audit Referral Policy. It is a look at care that someone raised, recorded in the CQC's protected record.
 
@@ -83,7 +83,7 @@ An administrative matter comes back to the PRC where it has a nexus to patient w
 
 **5.2 The referral is made by the person who reviewed the concern, under PRC § 4.1(b), on the PRC Referral form (Template 01, part C).** It states what the concern is and why it reached this point. That person then recuses from the matter at the PRC (PRC § 12.1: gave an opinion on the care from which the referral arose).
 
-**5.3 Audit findings are different.** A finding from the CQC's audit reaches the PRC only through the Audit Referral Policy (CQC Article VI, PRC § 4.7). Nothing in this procedure is a second route for audit findings. A concern that arrives with no audit origin and is reviewed under section 4 is not audit information.
+**5.3 Audit findings are different.** A finding from the CQC's audit reaches the PRC only through the Audit Referral Policy (CQC Article VI, PRC § 4.5). Nothing in this procedure is a second route for audit findings. A concern that arrives with no audit origin and is reviewed under section 4 is not audit information.
 
 **5.4 The matter receives a PRC number**, and the case log cross-references the CQC number.
 
@@ -129,17 +129,17 @@ Summarised here so the routing can be read in one place; the Charter governs.
 
 | Handoff | Authority | What goes out | What never goes out |
 |---|---|---|---|
-| Health, impairment or fitness → the designated health pathway, after PRC screening, with counsel notified | PRC § 4.3(d) | That a concern was raised, and the concern as received | Any committee deliberation; nothing about health comes back |
-| A referral returned from the PRC to the CQC | PRC §§ 4.4(b), 4.7 | The referral and the reason recorded | Screening deliberation |
+| Health, impairment or fitness → the designated health pathway, after PRC screening, with counsel notified | PRC § 4.2(c) | That a concern was raised, and the concern as received | Any committee deliberation; nothing about health comes back |
+| A referral returned from the PRC to the CQC | PRC §§ 4.3(b), 4.5 | The referral and the reason recorded | Screening deliberation |
 | Administrative matter → Management | PRC § 14.1 | The matter as received, identified as administrative | Screening record, reasons |
-| Systems condition → the function able to fix it | CQC § 7.5, PRC § 11.1 | The condition, with no clinician named | Findings, case number, charts |
-| Safety answer → Management, where it referred or asked | PRC § 4.5.2 | One of the two fixed statements (Template 08B) | Anything else |
-| Acknowledgment → the person who raised the concern | PRC § 4.5 | Received and screened (Template 08A) | The outcome |
-| Quarterly aggregate report → CMO and COO | CQC § 7.4, PRC § 15.10 | De-identified counts on the approved template | Any identifiable matter |
+| Systems condition → the function able to fix it | CQC § 7.4, PRC § 11.1 | The condition, with no clinician named | Findings, case number, charts |
+| Safety answer → Management, where it referred or asked | PRC § 4.4.2 | One of the two fixed statements (Template 08B) | Anything else |
+| Acknowledgment → the person who raised the concern | PRC § 4.4 | Received and screened (Template 08A) | The outcome |
+| Quarterly aggregate report → CMO and COO | CQC § 7.3, PRC § 15.10 | De-identified counts on the approved template | Any identifiable matter |
 
 **Case by case, always:** notice of a Professional Review Action to Management (PRC § 3.4); any outcome for a supervisor; anything to credentialing, a licensing board, the Data Bank, a facility, a facility committee, a payer, or outside counsel; any request for committee information from anyone outside the committees; and any handoff that would carry more than its template allows.
 
-**Health concerns are not front-door handoffs.** They go through PRC screening (§ 3.3) because PRC § 4.3(d) requires the Committee to record the referral, notify counsel and keep the thirty-day diary. The approved route lets the referral go the same day, and counsel hears of it the same day.
+**Health concerns are not front-door handoffs.** They go through PRC screening (§ 3.3) because PRC § 4.2(c) requires the Committee to record the referral, notify counsel and keep the thirty-day diary. The approved route lets the referral go the same day, and counsel hears of it the same day.
 
 **7.7 The drafting tools hold templates only.** The Obsidian vault and Claude hold policies and blank templates. No case material, name or completed form goes into either.
 
@@ -168,8 +168,8 @@ Summarised here so the routing can be read in one place; the Charter governs.
 ## Open items in this draft
 
 - 2026-12-05: Drafted from the 12/4 meeting and counsel's follow-up email. Routing default "when in doubt, CQC" as decided by Patrick.
-- 2026-12-06: **CQC § 7.9 *Concerns received* added** (Patrick), giving section 4 its charter basis.
-- 2026-12-06 (simplification): periods settled at the drafted values (Chair confirmation two business days; CQC Concern Review fifteen business days; repeat-concern window twelve months) and listed in `deadline-schedule.md`. The PRC § 4.3(a) list in 3.2 stays bracketed until Patrick and counsel settle it.
+- 2026-12-06: **CQC § 7.8 *Concerns received* added** (Patrick), giving section 4 its charter basis.
+- 2026-12-06 (simplification): periods settled at the drafted values (Chair confirmation two business days; CQC Concern Review fifteen business days; repeat-concern window twelve months) and listed in `deadline-schedule.md`. The PRC § 4.2(a) list in 3.2 stays bracketed until Patrick and counsel settle it.
 - Whether a facility complaint naming a clinician should default to the CQC (as drafted) or to PRC screening, which PRC § 4.1(e) screens on its clinical merits. Drafted to the CQC under the doubt rule; PRC screening remains open to the facility under 3.4.
 - 2026-12-05: § 8 added (secure communication), at Patrick's request. IT to confirm the mailbox labels, per-folder sharing and notification settings are available in Eventus's Microsoft 365 tenant.
 - Counsel to approve: the legend, the case-number naming rule, the aggregate reporting template, and the charter routes in § 7.6(2).

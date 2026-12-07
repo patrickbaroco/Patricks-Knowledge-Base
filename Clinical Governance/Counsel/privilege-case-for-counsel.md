@@ -99,7 +99,7 @@ I've sorted the rules into four groups, and I'd like you to correct the sorting.
 ### Legal duties
 
 - Data Bank reporting for physicians: an adverse action on Clinical Authorization lasting more than thirty days, a restriction in force more than thirty days while a review runs, and a resignation or surrender during an investigation, with the copy to the state licensing board, registration, and the attestation (§§ 9.4, 15.5 to 15.9).
-- Any state duty to report an impaired practitioner, which the Charter leaves with whoever owns it (§ 4.3(d)).
+- Any state duty to report an impaired practitioner, which the Charter leaves with whoever owns it (§ 4.2(c)).
 - Indiana's access right (§ 13.4.1).
 - Preserving records once litigation is reasonably foreseeable (§ 13.8).
 
@@ -124,9 +124,9 @@ These are the principal choices I'd like you to look at:
 - **The Chief Executive Officer establishes the Committee** (§ 1.1). That is our chosen way of forming it.
 - **Deliberations are passed to no one** (§ 3.3), subject to any access the law grants.
 - **Your role** (§ 2.12). Counsel advises the Committee on its authority, the law, fair process, confidentiality, disclosure and reporting, and attends at the Chair's invitation for a stated legal purpose. Whether a legal duty applies is decided on your advice; the Committee finds the clinical facts and makes the clinical decisions. Routine review doesn't need your attendance or approval.
-- **The Panel investigates and the Committee decides** (§ 6.7). Our design gives the Committee responsibility for the final clinical decision.
+- **The Panel investigates and the Committee decides** (§ 6.6). Our design gives the Committee responsibility for the final clinical decision.
 - **Minutes, separated records and a case register** (§§ 2.11, 13.1, 13.2), built with Ohio's proof requirement in mind.
-- **The Committee works outside any patient safety evaluation system** (§ 1.5).
+- **The Committee works outside any patient safety evaluation system** (§ 1.5). The Committee can't control what reaches it, so § 1.5 does not say it receives no patient safety work product. It says the Committee relies on none in any decision, sets aside and does not use any it identifies, and gets the underlying facts from original sources such as the medical record, since work product can't support a hearing or a Data Bank report (42 U.S.C. § 299b-22). Please confirm the wording works.
 - **The agreed resolution** (§ 5.7). A clinician with a bounded knowledge gap may accept an education plan with no finding, and the Committee then looks at a sample of the clinician's charts in two later quarters.
 - **Reporting APCs.** Federal reporting for APCs is optional. I propose reporting APCs on the same terms as physicians, and the Charter applies one consistent rule (§ 15.9).
 

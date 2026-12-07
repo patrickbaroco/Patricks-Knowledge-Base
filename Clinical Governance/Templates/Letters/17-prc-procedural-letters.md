@@ -16,7 +16,7 @@ We received your [response / documents / request] on [date], and it is now in th
 
 ---
 
-## 17B — Charts from the sample, before anything is proposed (§ 6.8)
+## 17B — Charts from the sample, before anything is proposed (§ 6.7)
 
 **PEER REVIEW: [CASE NUMBER] — CHARTS FROM THE SAMPLE — RESPONSE WELCOME BY [DATE, ten business days]**
 

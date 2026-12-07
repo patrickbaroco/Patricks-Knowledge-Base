@@ -15,13 +15,13 @@
 
 **1.1.2 Withdrawal.** **The Chief Executive Officer may withdraw the authority conferred by the Authorization, in part or in whole, at any time, in writing.** Withdrawal is prospective: it does not vacate a final Professional Review Action, end a restriction otherwise than on its own terms, or extinguish a reporting obligation that has attached. Open matters are concluded or closed under this Charter or whatever the Chief Executive Officer adopts in its place. **The Chief Executive Officer takes no part in individual matters, and the power to withdraw carries no power to direct any matter.**
 
-**1.2 Purpose.** The Committee conducts professional review of individual Practitioners for the purpose of furthering quality health care. Its subject is the care furnished by an identified Practitioner. Systems conditions go to the Clinical Quality Committee ("CQC"), and questions of health, impairment or fitness to practise go to the pathway under § 4.3(d).
+**1.2 Purpose.** The Committee conducts professional review of individual Practitioners for the purpose of furthering quality health care. Its subject is the care furnished by an identified Practitioner. Systems conditions go to the Clinical Quality Committee ("CQC"), and questions of health, impairment or fitness to practise go to the pathway under § 4.2(c).
 
 **1.3 Status.** The Entity provides health care services and, through the Committee, follows a formal peer review process for the purpose of furthering quality health care, within the meaning of 42 U.S.C. § 11151(4)(A)(ii). The Committee, and each hearing panel under § 10.3, is established to serve as a peer review, medical review, quality assurance, or professional review committee within the meaning of Va. Code § 8.01-581.17; Ohio Rev. Code § 2305.25 et seq.; N.C. Gen. Stat. § 90-21.22A; Ind. Code § 34-30-15; and Ky. Rev. Stat. § 311.377, and as a professional review body within the meaning of 42 U.S.C. § 11151(11). **Whether it qualifies under each, and the scope of any protection, is determined by applicable law and by the activity actually undertaken; adoption of this Charter does not by itself establish either.**
 
 **1.4 Guidelines.** The Committee adopts by reference the peer review guidelines published by the Medical Society of Virginia, as amended, for purposes of Va. Code § 8.01-581.17(B)(iii).
 
-**1.5 Outside any patient safety evaluation system.** The Committee operates outside any patient safety evaluation system the Entity may establish. No Committee record is patient safety work product, and the Committee receives and relies on none.
+**1.5 Outside any patient safety evaluation system.** The Committee operates outside any patient safety evaluation system the Entity may establish. No Committee record is patient safety work product. The Committee does not rely on patient safety work product in any decision. Material identified as patient safety work product that reaches the Committee is set aside and not used, and the Committee obtains the underlying facts from original sources such as the medical record.
 
 **1.6 Definitions.** In this Charter, and in the Charter of the Clinical Quality Committee:
 
@@ -30,7 +30,7 @@
 - (c) **Professional Review Action.** An action of the Committee, based on a Practitioner's competence or professional conduct that affects or could affect adversely the health or welfare of a patient, which adversely affects or may adversely affect the Practitioner's Clinical Authorization.
 - (d) **Professional Review Activity.** Activity undertaken to determine whether a Practitioner may furnish care, or the conditions under which care may be furnished, or to change or modify those conditions.
 - (e) **Proposed Action.** A Professional Review Action the Committee has voted to propose under § 10.1, before the Practitioner's rights under Article X have been exhausted or waived.
-- (f) **Management.** The Chief Executive Officer, Chief Operating Officer, Chief Medical Officer, Regional Chief Medical Officers, Regional Directors of Clinical Operations and Excellence, and any other person holding authority over the employment, compensation, contracting, scheduling, or assignment of Practitioners.
+- (f) **Management.** The Chief Executive Officer, Chief Operating Officer, Chief Medical Officer, Regional Chief Medical Officers, Regional Vice Presidents of Operations, Area Directors of Operations, and any other person holding authority over the employment, compensation, contracting, scheduling, or assignment of Practitioners.
 - (g) **Employment Authority.** Authority to hire, terminate, discipline, set compensation for, evaluate for compensation purposes, or direct the assignment of a Practitioner.
 - (h) **The Authorization.** The written authorization referenced in § 1.1.
 - (i) **Advanced Practice Clinician (APC).** A nurse practitioner or physician assistant, including one practicing in psychiatry. **Nurse practitioners and physician assistants are peers for every purpose of this Charter.**
@@ -58,7 +58,7 @@
 
 **2.1.1 The Chair signs the Committee's decisions.** **After each decision that closes a review, imposes a Quality Intervention, proposes or takes a Professional Review Action, or ratifies, modifies, or ends a restriction, the Chair confirms in writing that the process this Charter requires was followed, and signs.** The signature certifies process and confers no authority over the merits. The Chair corrects a clerical defect that could not affect fairness, the findings or the disposition, and records it. **For any other defect, the Chair states it in writing and returns the matter to the Committee**, which cures it and decides again. The Chair does not substitute a different decision. Where the Chair is recused, the Vice-Chair signs under § 12.3.
 
-**2.2 Members.** Ten members appointed by the Chair, each a licensed clinician in active clinical practice, for staggered, renewable terms of two years.
+**2.2 Members.** Ten members appointed by the Chair, each a licensed clinician in active clinical practice, for renewable terms of two years. A member serves until reappointed or a successor is appointed, and a vacancy is filled for the rest of the term. A member whose term ends while assigned to a matter continues in that matter until it closes.
 
 **2.3 No Employment Authority.** **No person holding Employment Authority may serve on the Committee or in the Reviewer Pool.** Such a person may refer a matter, be interviewed and give information, and does not review, deliberate or vote.
 
@@ -66,7 +66,7 @@
 
 **2.5 Reviewer Pool.** **The standing membership is the reviewing body in the ordinary case**, and is sized to handle ordinary cases and one recusal in each discipline. The Chair may keep a Reviewer Pool of licensed clinicians in active practice who hold no Employment Authority, drawn on where several members are conflicted or the expertise a case needs is not on the Committee. Pool membership is not a Committee appointment and carries no obligation to serve on any matter.
 
-**2.5.1 Department Chairs at screening.** **The Department Chair for the Practitioner's service line screens each referral with the Chair under § 4.4, acting for the Committee**, without a vote and without counting for quorum. A screening Department Chair is a person assisting a professional review body for purposes of 42 U.S.C. § 11111(a)(1), signs the undertaking under § 13.5, and is subject to Article XII. **A Department Chair who holds Employment Authority does not screen.** What a Department Chair learns at screening stays in the Committee's record and does not go to the department.
+**2.5.1 Department Chairs at screening.** **The Department Chair for the Practitioner's service line screens each referral with the Chair under § 4.3, acting for the Committee**, without a vote and without counting for quorum. A screening Department Chair is a person assisting a professional review body for purposes of 42 U.S.C. § 11111(a)(1), signs the undertaking under § 13.5, and is subject to Article XII. **A Department Chair who holds Employment Authority does not screen.** What a Department Chair learns at screening stays in the Committee's record and does not go to the department.
 
 **2.6 Vice-Chair.** Elected annually by the members from among themselves. Presides whenever the Chair is recused or absent and, while presiding, stands in the Chair's place under § 2.1.
 
@@ -149,53 +149,45 @@
 
 **A matter from any source other than (a), if opened, is evaluated against the standard of care under § 8.1 and needs no adopted standard.** Nothing in this Charter or the CQC Charter limits the Committee to conduct a written standard addresses.
 
-**4.2** [Reserved.]
-
-**4.3 Mandatory referral, and mandatory opening.**
+**4.2 Mandatory referral, and mandatory opening.**
 
 **(a) The duty to refer.** The following are referred to the Committee and are not handled by Management, a contracted facility, or informally instead: [a death or serious harm event in which a question of Practitioner performance has been raised]; [any external event under § 4.1(f)]; [any matter in which a Practitioner has been removed from duties on performance-related grounds, including to complete overdue documentation, for more than seven days in total, or on three or more occasions, within ninety days]. **The duty falls on any person holding the information and is discharged only by referring**, not by forming a view that the matter would not survive review. It is subject to applicable law and does not require or permit the transfer of patient safety work product or other legally protected material; a person holding information only through such a process refers as far as that law permits and says so.
 
-**(b) The duty to open.** A referral under (a) is opened under § 4.4(d), and may be closed at screening only where **the Practitioner named was not involved in the care or event, or the matter is administrative and does not concern clinical practice, competence or fitness**, recorded with reasons and counted in the next quarterly report. A judgment that the care was probably acceptable is not a ground. A systems or administrative element is referred onward while the matter is still reviewed. A matter of health, impairment or fitness is governed by (d).
+**(b) The duty to open.** A referral under (a) is opened under § 4.3(d), and may be closed at screening only where **the Practitioner named was not involved in the care or event, or the matter is administrative and does not concern clinical practice, competence or fitness**, recorded with reasons and counted in the next quarterly report. A judgment that the care was probably acceptable is not a ground. A systems or administrative element is referred onward while the matter is still reviewed. A matter of health, impairment or fitness is governed by (c).
 
-**(c)** [Reserved.]
+**(c) Health, impairment, and fitness.** **A matter raising a question of a Practitioner's health, impairment or fitness to practise is not adjudicated by this Committee.** It is dispositioned under § 4.3(e) and referred, **without exception and without delay**, to the pathway the Chief Executive Officer designates for practitioner health matters ("the Practitioner Health pathway") in the Authorization or later in writing. The Committee's part in the health matter ends at referral: it does not investigate, adjudicate or manage it, and **neither receives nor requests any information about the Practitioner's health, evaluation, treatment or accommodation.** The Coordinator registers the referral, notifies counsel of it so that any separate reporting duty under state law or contract is considered at the time, and the number of such referrals appears in the quarterly report. Referral is not a report and does not affect any reporting obligation.
 
-**(d) Health, impairment, and fitness.** **A matter raising a question of a Practitioner's health, impairment or fitness to practise is not adjudicated by this Committee.** It is dispositioned under § 4.4(e) and referred, **without exception and without delay**, to the pathway the Chief Executive Officer designates for practitioner health matters ("the Practitioner Health pathway") in the Authorization or later in writing. The Committee's part in the health matter ends at referral: it does not investigate, adjudicate or manage it, and **neither receives nor requests any information about the Practitioner's health, evaluation, treatment or accommodation.** The Coordinator registers the referral, notifies counsel of it so that any separate reporting duty under state law or contract is considered at the time, and the number of such referrals appears in the quarterly report. Referral is not a report and does not affect any reporting obligation.
-
-**(d)(2) The safety question stays open.** **Thirty days after the referral, and every thirty days after that, the Committee establishes two facts and no others: whether the matter has been acted on, and whether the Practitioner continues to furnish care.** Where it has not been acted on and the Practitioner continues to furnish care, the Chair raises it with the person responsible for the Practitioner Health pathway, and Article IX is available where the concern is immediate. The diary closes when either fact changes. This is not a review and not monitoring of the Practitioner.
+**The safety question stays open.** **Thirty days after the referral, and every thirty days after that, the Committee establishes two facts and no others: whether the matter has been acted on, and whether the Practitioner continues to furnish care.** Where it has not been acted on and the Practitioner continues to furnish care, the Chair raises it with the person responsible for the Practitioner Health pathway, and Article IX is available where the concern is immediate. The diary closes when either fact changes. This is not a review and not monitoring of the Practitioner.
 
 **Where the matter also raises a question about care the Practitioner furnished, the Committee reviews the care**, not the condition. A matter presenting fitness alone does not open. Where a restriction under Article IX is in force, § 9.7 applies. Fitness evaluation, accommodation, leave and every employment consequence are Management's.
 
-**4.4 Screening.** **The Chair and the Department Chair for the Practitioner's service line screen every referral within ten business days.** Screening decides the route, not the merits; no adverse finding is made and nothing is imposed at screening. A referral under § 4.1(a) resting on repetition after notice that arrives without the record § 11.3 requires is returned to the CQC under (a). Dispositions:
+**4.3 Screening.** **The Chair and the Department Chair for the Practitioner's service line screen every referral within ten business days.** Screening decides the route, not the merits; no adverse finding is made and nothing is imposed at screening. A referral under § 4.1(a) resting on repetition after notice that arrives without the record § 11.3 requires is returned to the CQC under (a). Dispositions:
 
 - (a) **No action** — not within the Committee's scope, or not supported by information capable of review;
 - (b) **Systems** — a process, staffing, tooling, or workflow condition, referred to the CQC under Article XI;
 - (c) **Administrative** — a performance or conduct matter outside § 1.2, referred under Article XIV;
 - (d) **Open a review** — under Articles V and VI, with or without a recommendation of an agreed resolution under § 5.7; or
-- (e) **Practitioner Health** — referred under § 4.3(d), and the Committee retains nothing.
+- (e) **Practitioner Health** — referred under § 4.2(c), and the Committee retains nothing.
 
-**4.4.1 Substitution.** A member of the Practitioner's discipline designated by the Chair screens instead of the Department Chair where the Department Chair took part in the CQC's decision to make the referral, is recused or holds Employment Authority, or cannot screen within the period. Where care crosses service lines, the Chair may add the other Department Chair.
+**4.3.1 Substitution.** A member of the Practitioner's discipline designated by the Chair screens instead of the Department Chair where the Department Chair took part in the CQC's decision to make the referral, is recused or holds Employment Authority, or cannot screen within the period. Where care crosses service lines, the Chair may add the other Department Chair.
 
-**4.4.2** [Reserved.]
+**4.3.2 Where those screening do not agree**, a member of the Practitioner's discipline who has taken no other part decides on the referral and the reasons each screener recorded.
 
-**4.4.3 Where those screening do not agree**, a member of the Practitioner's discipline who has taken no other part decides on the referral and the reasons each screener recorded.
+**4.3.3 The safety question at screening.** **Before any disposition, those screening ask whether the matter presents a risk to patients that requires action before it concludes, and record the answer.** Where it does, the matter is opened under § 4.3(d) and the Chair considers at once whether to proceed under § 9.1 or § 9.8. The answer is not a finding.
 
-**4.4.4 The safety question at screening.** **Before any disposition, those screening ask whether the matter presents a risk to patients that requires action before it concludes, and record the answer.** Where it does, the matter is opened under § 4.4(d) and the Chair considers at once whether to proceed under § 9.1 or § 9.8. The answer is not a finding.
+**4.4 Every referral is recorded.** No referral is closed without a recorded disposition and its basis. The referrer is told that the referral was received and screened, and not the outcome.
 
-**4.5 Every referral is recorded.** No referral is closed without a recorded disposition and its basis. The referrer is told that the referral was received and screened, and not the outcome.
+**4.4.1 A closed referral.** A referral closed under § 4.3(a) is ordinarily closed without notice to the Practitioner, and **one that was unsupported, mistaken or made in bad faith is closed without notice.** Where those screening conclude that it raised a genuine concern not warranting review, they may tell the Practitioner its substance, that no review was opened, and where the applicable standard and supporting material are found, without identifying the referrer. Such a notice imposes nothing. A referral returned under § 4.5 is answered through the CQC's own notices.
 
-**4.5.1 A closed referral.** A referral closed under § 4.4(a) is ordinarily closed without notice to the Practitioner, and **one that was unsupported, mistaken or made in bad faith is closed without notice.** Where those screening conclude that it raised a genuine concern not warranting review, they may tell the Practitioner its substance, that no review was opened, and where the applicable standard and supporting material are found, without identifying the referrer. Such a notice imposes nothing. A referral returned under § 4.7 is answered through the CQC's own notices.
+**4.4.2 The answer to Management.** **Where Management referred a matter, or asks about one it knows is before the Committee, it receives only the answer to the question under § 4.3.3**: that no action affecting the Practitioner's practice is needed while the matter is before the Committee, or that a restriction has been imposed under Article IX, with notice under § 9.9. The first answer is not a finding that the care met the standard. It is given when screening is complete and again only if it changes.
 
-**4.5.2 The answer to Management.** **Where Management referred a matter, or asks about one it knows is before the Committee, it receives only the answer to the question under § 4.4.4**: that no action affecting the Practitioner's practice is needed while the matter is before the Committee, or that a restriction has been imposed under Article IX, with notice under § 9.9. The first answer is not a finding that the care met the standard. It is given when screening is complete and again only if it changes.
-
-**4.6** [Reserved.]
-
-**4.7 Referrals that arise from the audit, other than the CQC's own.** **Where a referral other than one under § 4.1(a) arises from information obtained through the CQC's audit, whoever makes it**, screening asks whether it rests on a concern about the standard of care or patient safety, rather than noncompliance with a CQC standard alone. The same facts may support both; what must be independent is the basis. **A referral resting only on noncompliance is closed under § 4.4(a) and returned to the CQC**, whatever stage the audit has reached. Noncompliance with a CQC standard alone reaches this Committee only through the Audit Referral Policy, and then as a referral and not a finding. **A person who believes a Practitioner's care raises a safety concern need only say so and say what it is.**
+**4.5 Referrals that arise from the audit, other than the CQC's own.** **Where a referral other than one under § 4.1(a) arises from information obtained through the CQC's audit, whoever makes it**, screening asks whether it rests on a concern about the standard of care or patient safety, rather than noncompliance with a CQC standard alone. The same facts may support both; what must be independent is the basis. **A referral resting only on noncompliance is closed under § 4.3(a) and returned to the CQC**, whatever stage the audit has reached. Noncompliance with a CQC standard alone reaches this Committee only through the Audit Referral Policy, and then as a referral and not a finding. **A person who believes a Practitioner's care raises a safety concern need only say so and say what it is.**
 
 ---
 
 ## Article V — Notice and the Practitioner's Participation
 
-**5.1 Notice on opening.** Within five business days of opening a review (or, where an agreed resolution was recommended and the Panel does not concur, of that decision), the Practitioner receives written notice stating: that a review has been opened; the general nature of the matter and the period and care at issue, in terms sufficient to permit a response; that the Panel also examines a sample of the Practitioner's other care under § 6.8; the possible outcomes, **including closure without an adverse finding**; the Practitioner's rights under this Article; the Coordinator as point of contact; and the expected timeline.
+**5.1 Notice on opening.** Within five business days of opening a review (or, where an agreed resolution was recommended and the Panel does not concur, of that decision), the Practitioner receives written notice stating: that a review has been opened; the general nature of the matter and the period and care at issue, in terms sufficient to permit a response; that the Panel also examines a sample of the Practitioner's other care under § 6.7; the possible outcomes, **including closure without an adverse finding**; the Practitioner's rights under this Article; the Coordinator as point of contact; and the expected timeline.
 
 **5.2 Response.** The Practitioner may submit a written response and any records or information within twenty calendar days of notice, extendable by the Chair for cause.
 
@@ -209,9 +201,9 @@
 
 **5.7 Agreed resolution.**
 
-**5.7.1 When it is available.** **An agreed resolution is available where the preliminary view is that the matter reflects a gap in knowledge or practice in a defined clinical area, rather than a concern about the Practitioner's care generally.** It is not available where (a) the matter involves death or serious harm; (b) it is a mandatory referral under § 4.3(a); (c) the concern reaches beyond the defined area; (d) a restriction under Article IX is in effect; or (e) the Practitioner had an agreed resolution on a related concern in the preceding two years.
+**5.7.1 When it is available.** **An agreed resolution is available where the preliminary view is that the matter reflects a gap in knowledge or practice in a defined clinical area, rather than a concern about the Practitioner's care generally.** It is not available where (a) the matter involves death or serious harm; (b) it is a mandatory referral under § 4.2(a); (c) the concern reaches beyond the defined area; (d) a restriction under Article IX is in effect; or (e) the Practitioner had an agreed resolution on a related concern in the preceding two years.
 
-**5.7.2 Who decides.** Those who screened the matter may recommend it on opening, with a proposed plan. **It is proposed to the Practitioner only where both Review Panel members concur**, after reading the record and the sample under § 6.8, within ten business days of opening; the Panel may amend the plan. The Panel may also propose one on its own reading at any later point. The Committee records each agreed resolution at its next meeting.
+**5.7.2 Who decides.** Those who screened the matter may recommend it on opening, with a proposed plan. **It is proposed to the Practitioner only where both Review Panel members concur**, after reading the record and the sample under § 6.7, within ten business days of opening; the Panel may amend the plan. The Panel may also propose one on its own reading at any later point. The Committee records each agreed resolution at its next meeting.
 
 **5.7.3 What it does.** **The Practitioner agrees to an educational plan, and no finding is made.** An agreed resolution is not a Quality Intervention, not a Professional Review Action, and not itself reportable; § 15.9 governs a resignation or surrender while it runs or while the examinations under § 5.7.6 are pending. The plan states the education, reading, coursework or case discussion, the date by which it is done, and who confirms completion. **Completion is confirmed as a fact; what was learned is not assessed.** The plan is not extended.
 
@@ -220,8 +212,6 @@
 **5.7.5 What follows.** **On completion the matter closes**, and the Practitioner is told so in writing. If the plan is not completed in its term, the review proceeds under Articles VI and VIII. Time under an agreed resolution does not count toward § 14.4.
 
 **5.7.6 Two examinations of the care that follows.** **A member of the Practitioner's discipline examines ten charts in the clinical area (or all, if fewer) from each of the first two full calendar quarters after completion**, against the standard of care, taking the next quarter with care where one has none and ending after four quarters. Where both meet the standard, the Practitioner is told nothing further follows. **An apparent departure is a new matter under § 4.1**, and § 5.7.1(e) applies to it. Whether an investigation remains open for reporting purposes is determined with counsel under § 15.9 on what the Committee is actually doing.
-
-**5.7.7** [Reserved.]
 
 ---
 
@@ -239,13 +229,11 @@
 
 **6.4 Specialty and setting.** Where the matter turns on care in a specific setting, at least one panelist has current practice experience in it. Post-acute and assisted living are distinct settings.
 
-**6.5** [Reserved.]
+**6.5 External reviewers.** Where neither the membership nor the Pool can supply a discipline-matched panelist, the Chair may engage an external reviewer of the same discipline under a written confidentiality undertaking, as a person assisting a professional review body for purposes of 42 U.S.C. § 11111(a)(1).
 
-**6.6 External reviewers.** Where neither the membership nor the Pool can supply a discipline-matched panelist, the Chair may engage an external reviewer of the same discipline under a written confidentiality undertaking, as a person assisting a professional review body for purposes of 42 U.S.C. § 11111(a)(1).
+**6.6 The Panel proposes; the Committee decides.** The Panel gathers the facts, assesses the matter under Article VIII, and **proposes** findings and a disposition. **The Committee adopts, modifies or rejects the proposal by vote under § 2.8, and its findings are those it adopts.** Panelists who are not members do not vote. Where the Committee departs from the proposal it records why, and the proposal is kept in the record.
 
-**6.7 The Panel proposes; the Committee decides.** The Panel gathers the facts, assesses the matter under Article VIII, and **proposes** findings and a disposition. **The Committee adopts, modifies or rejects the proposal by vote under § 2.8, and its findings are those it adopts.** Panelists who are not members do not vote. Where the Committee departs from the proposal it records why, and the proposal is kept in the record.
-
-**6.8 The sample.** **In every opened review the Panel also examines the Practitioner's care of five other recent patients in the same clinical area**, chosen by the Coordinator, to establish whether the concern is confined or recurs. The Panel may omit the sample where the matter concerns a single decision that does not depend on ordinary practice, and records why. **Where the Panel proposes a finding about care in the sample, it first identifies those charts to the Practitioner, who may respond in writing within ten business days.** No finding rests on care outside the referred matter and the sample; a different kind of departure found in the sample is a new matter under § 4.1.
+**6.7 The sample.** **In every opened review the Panel also examines the Practitioner's care of five other recent patients in the same clinical area**, chosen by the Coordinator, to establish whether the concern is confined or recurs. The Panel may omit the sample where the matter concerns a single decision that does not depend on ordinary practice, and records why. **Where the Panel proposes a finding about care in the sample, it first identifies those charts to the Practitioner, who may respond in writing within ten business days.** No finding rests on care outside the referred matter and the sample; a different kind of departure found in the sample is a new matter under § 4.1.
 
 ---
 
@@ -265,7 +253,7 @@
 
 ## Article VIII — Findings and Dispositions
 
-**8.1 Standard.** The Panel assesses whether the care met the standard reasonably expected of a Practitioner of that discipline in that setting, and states the basis; **the Committee decides under § 6.7.** Outcome alone does not establish a departure, and a departure may exist without an adverse outcome.
+**8.1 Standard.** The Panel assesses whether the care met the standard reasonably expected of a Practitioner of that discipline in that setting, and states the basis; **the Committee decides under § 6.6.** Outcome alone does not establish a departure, and a departure may exist without an adverse outcome.
 
 **8.1.1 The Committee's finding is its own.** It is not the CQC's individual finding, and the Committee is not bound by the CQC's view.
 
@@ -273,7 +261,7 @@
 
 **8.1.3 Systems conditions are considered in every review.** **The Panel assesses, and the Committee decides, whether a process, staffing, tooling, workflow or standard condition caused or contributed to the matter, and records the answer in every review.** A systems condition does not by itself excuse a departure. The finding and the condition each stand on their own; the condition is referred to the CQC under Article XI whether or not a finding is made, and the Committee states whether and how it bears on the disposition.
 
-**Dispositions.** Each disposition in §§ 8.2 to 8.5.1 is defined once, by what leads to it, what it does, who decides, and what follows. **The Committee decides each, under § 6.7.** Every disposition notice answers the five questions in § 13.4 and gives the teaching points under § 8.5.2.
+**Dispositions.** Each disposition in §§ 8.2 to 8.5.1 is defined once, by what leads to it, what it does, who decides, and what follows. **The Committee decides each, under § 6.6.** Every disposition notice answers the five questions in § 13.4 and gives the teaching points under § 8.5.2.
 
 **8.2 Quality Intervention (Tier One).** **Where the Committee finds that the care did not meet the standard and an educational response is warranted**, it imposes one or more of: (a) written feedback; (b) education, directed reading or coursework; (c) mentoring or a defined period of case discussion; or (d) retrospective focused review of defined categories of the Practitioner's later care. **It does not restrict authority to furnish care, is not a Professional Review Action, and is not reportable.** It states in writing at imposition its duration, exit criteria and monitor under § 8.6. It is extended at most once, and § 8.3 applies.
 
@@ -289,13 +277,13 @@
 
 **8.5.1 Adverse finding without intervention.** **Where the Committee finds the care did not meet the standard but that no intervention or action is warranted, it closes the matter with the finding recorded**, and tells the Practitioner so in terms distinguishable from § 8.5. Nothing is imposed, and the closure is not reportable.
 
-**8.5.2 Teaching points.** **With every disposition, with a notice under § 4.5.1, and with an agreed resolution, the Practitioner receives every teaching point the review identified**, labelled as such and stated after any finding. A teaching point is not a finding, requires nothing, counts toward nothing, does not by itself establish that the Practitioner was on notice of anything later, and goes to no one else.
+**8.5.2 Teaching points.** **With every disposition, with a notice under § 4.4.1, and with an agreed resolution, the Practitioner receives every teaching point the review identified**, labelled as such and stated after any finding. A teaching point is not a finding, requires nothing, counts toward nothing, does not by itself establish that the Practitioner was on notice of anything later, and goes to no one else.
 
 **8.6 Exit criteria and monitoring.**
 
 - (a) **No disposition of defined duration is imposed without written exit criteria and a named monitor**, recorded at the time.
 - (b) **The Coordinator administers**: whether what was required was done, and when, from the record and without contact with the Practitioner. **A clinical monitor oversees**: case discussion, focused review, and whether the exit criteria are met in substance.
-- (c) The clinical monitor is a member or Pool member named at the time, discipline-matched under §§ 6.3 and 6.4 where clinical judgment is involved, or an external reviewer under § 6.6. **No one holding Employment Authority, no collaborating or supervising physician of the Practitioner, and no one recused in the matter may be monitor.**
+- (c) The clinical monitor is a member or Pool member named at the time, discipline-matched under §§ 6.3 and 6.4 where clinical judgment is involved, or an external reviewer under § 6.5. **No one holding Employment Authority, no collaborating or supervising physician of the Practitioner, and no one recused in the matter may be monitor.**
 - (d) The supervisory or collaborative arrangement continues exactly as it would without the intervention.
 - (e) **The monitor reports facts and may give a reasoned recommendation; the Committee decides**, and the monitor reports to no one else.
 - (f) **On the exit date the Committee records whether the criteria were met, not met, or met in part.** Met closes the matter, with written notice. Not met is a ground to reconsider the disposition under § 8.4, not to extend as of course. One extension is allowed where the Committee records why a further period is likely to succeed.
@@ -323,7 +311,7 @@ A pending hearing does not suspend the thirty-day period under § 9.4.
 
 **9.6 Resignation during review.** Section 15.9 applies.
 
-**9.7 Where no review follows.** Where the underlying matter is referred under § 4.3(d) and no question about care remains, no review follows, and the Committee decides whether to ratify, modify or end the restriction on the two facts § 4.3(d)(2) permits it to establish, and not on any finding about care. Notice under § 5.1 issues and states that no review is open. The referral states that a restriction stands and when § 9.5 ends it. Where a question about care remains, the review proceeds on it.
+**9.7 Where no review follows.** Where the underlying matter is referred under § 4.2(c) and no question about care remains, no review follows, and the Committee decides whether to ratify, modify or end the restriction on the two facts § 4.2(c) permits it to establish, and not on any finding about care. Notice under § 5.1 issues and states that no review is open. The referral states that a restriction stands and when § 9.5 ends it. Where a question about care remains, the review proceeds on it.
 
 **9.8 Investigatory restriction.**
 
@@ -458,7 +446,7 @@ A CQC referral does not by itself require the Chair or a Department Chair to rec
 
 ## Article XIII — Records, Confidentiality, and Privilege
 
-**13.1 Custody and segregation.** The Coordinator keeps the Committee's records and each hearing panel's record. The following are kept separately, and documents do not move between them: (a) the governance record — this Charter, the Authorization, any designation under § 4.3(d), operating procedures, the concurrence under § 11.5 with a copy of the Audit Referral Policy, and the reports under §§ 15.10 and 15.11; (b) the case record of each matter, including minutes; (c) each hearing panel's record; (d) the CQC's open record; (e) the CQC's protected record; (f) employment and personnel records; and (g) any patient safety work product. **Custody is not access**, and **how a record is filed does not establish that it is privileged.**
+**13.1 Custody and segregation.** The Coordinator keeps the Committee's records and each hearing panel's record. The following are kept separately, and documents do not move between them: (a) the governance record — this Charter, the Authorization, any designation under § 4.2(c), operating procedures, the concurrence under § 11.5 with a copy of the Audit Referral Policy, and the reports under §§ 15.10 and 15.11; (b) the case record of each matter, including minutes; (c) each hearing panel's record; (d) the CQC's open record; (e) the CQC's protected record; (f) employment and personnel records; and (g) any patient safety work product. **Custody is not access**, and **how a record is filed does not establish that it is privileged.**
 
 **13.2 Case register.** The Coordinator keeps a register of every matter: identifier, source, the date of each step, disposition, and file location.
 
@@ -470,7 +458,7 @@ A CQC referral does not by itself require the Chair or a Department Chair to rec
 
 **13.5 Confidentiality undertaking.** Every member, panelist, external reviewer, and person assisting signs a written undertaking before receiving any Committee record.
 
-**13.6 Disclosure only as authorized.** Committee information is disclosed only within the review and governance process or as applicable law requires: to the Practitioner under §§ 10.2 and 13.4.1; to a hearing panel; to the CQC under Article XI; on referral under § 14.1; to Management under §§ 3.4, 4.5.2 and 9.9; in the reports under §§ 15.10 and 15.11; to counsel; on a recorded permissible-disclosure analysis under § 3.2(e); and as needed to implement an action the Committee has taken. **Repeating a finding outside the process is a breach of this Charter, and no protection should be assumed for it.** Authorization under this Charter does not itself establish privilege, and counsel evaluates any other disclosure, including one the law requires.
+**13.6 Disclosure only as authorized.** Committee information is disclosed only within the review and governance process or as applicable law requires: to the Practitioner under §§ 10.2 and 13.4.1; to a hearing panel; to the CQC under Article XI; on referral under § 14.1; to Management under §§ 3.4, 4.4.2 and 9.9; in the reports under §§ 15.10 and 15.11; to counsel; on a recorded permissible-disclosure analysis under § 3.2(e); and as needed to implement an action the Committee has taken. **Repeating a finding outside the process is a breach of this Charter, and no protection should be assumed for it.** Authorization under this Charter does not itself establish privilege, and counsel evaluates any other disclosure, including one the law requires.
 
 **13.7 Underlying facts are not protected.** Medical records, the knowledge of independent witnesses, and information otherwise available remain discoverable. **The Committee does not represent that a fact is protected because of this Charter.**
 
@@ -516,7 +504,7 @@ A CQC referral does not by itself require the Chair or a Department Chair to rec
 
 **15.9 Departures during review.** Where a Practitioner resigns, surrenders Clinical Authorization, accepts a restriction, or withdraws or does not renew an application, while under review, while a Proposed Action is pending, while the examinations under § 5.7.6 are pending, or in return for a review not being opened or completed, **the Committee determines with counsel whether a report is required** and records the basis. None of these extinguishes the obligation. Mandatory federal reporting concerns physicians; for an APC the question is decided with counsel under a rule applied the same way in every case, and state duties separately.
 
-**15.10 Quarterly report.** **The Chair meets quarterly with the Chief Medical Officer and the Chief Operating Officer and reports the Committee's work in aggregate**: matters by volume, category and disposition; referrals under § 4.3(d); closures under § 4.3(b); matters open beyond ninety days; reports filed; and systems conditions identified. The Chief Executive Officer receives the same report. **It identifies no Practitioner and describes no matter, and the meeting makes no decision about any Practitioner.**
+**15.10 Quarterly report.** **The Chair meets quarterly with the Chief Medical Officer and the Chief Operating Officer and reports the Committee's work in aggregate**: matters by volume, category and disposition; referrals under § 4.2(c); closures under § 4.2(b); matters open beyond ninety days; reports filed; and systems conditions identified. The Chief Executive Officer receives the same report. **It identifies no Practitioner and describes no matter, and the meeting makes no decision about any Practitioner.**
 
 **15.11 Exception notice.** The Chief Executive Officer is told promptly, outside the quarterly cycle, **of the fact** of: litigation filed or threatened arising from a Professional Review Activity; a report filed under this Article; a precautionary restriction in effect longer than thirty days; and any allegation that this Charter's process was not followed. **The notice is of the fact only**; anything more goes through counsel on a recorded permissible-disclosure analysis.
 
@@ -547,5 +535,5 @@ A CQC referral does not by itself require the Chair or a Department Chair to rec
 
 # Open items in this draft
 
-- **Values still to be decided:** the mandatory-referral list in § 4.3(a); the circumstances that trigger notice to counsel in § 15.11.1; the retention period in § 13.8; whether Data Bank queries under § 15.12 become standing practice. All four are for Jeff Wells, with Patrick on § 4.3(a).
+- **Values still to be decided:** the mandatory-referral list in § 4.2(a); the circumstances that trigger notice to counsel in § 15.11.1; the retention period in § 13.8; whether Data Bank queries under § 15.12 become standing practice. All four are for Jeff Wells, with Patrick on § 4.2(a).
 - **Change map.** The section-by-section record of what was condensed, moved, or removed in the December 2026 simplification is `Charters/simplification-change-map-2026-12.md`. The pre-simplification text, its open items (1–76) and earlier revisions are in `_archive/before-simplification-2026-12-06/Charters/prc-charter-draft.md`, and `prc-charter-revisions.md` keeps the revision history.

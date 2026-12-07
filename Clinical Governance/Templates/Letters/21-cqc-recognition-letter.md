@@ -1,6 +1,6 @@
 # 21 — CQC Recognition Letter
 
-*For a clinician whose chart shows exemplary care, found anywhere in the Committee's work: an audit cycle, a learning sample, a concern review, or a review report (CQC Charter § 5.12; audit procedure section 4). It may go to a clinician whose charts raised no concern at all, and it never depends on a corrective letter. The Chair decides and signs it. Be specific: name the decision and why it was good. If nothing specific can be said, do not send one. [Legend header and footer.]*
+*For a clinician whose chart shows exemplary care, found anywhere in the Committee's work: an audit cycle, a learning sample, a concern review, or a review report (CQC Charter § 5.11; audit procedure section 4). It may go to a clinician whose charts raised no concern at all, and it never depends on a corrective letter. The Chair decides and signs it. Be specific: name the decision and why it was good. If nothing specific can be said, do not send one. [Legend header and footer.]*
 
 ---
 

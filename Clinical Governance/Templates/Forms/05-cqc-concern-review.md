@@ -13,7 +13,7 @@
 
 ---
 
-**1. Systems condition?** ☐ No ☐ Yes: [the condition] → transmitted under CQC § 7.5 to [person or function] on [date], clinician not named. Response due under § 7.5.1: [date]
+**1. Systems condition?** ☐ No ☐ Yes: [the condition] → transmitted under CQC § 7.4 to [person or function] on [date], clinician not named. Response due under § 7.4.1: [date]
 
 **2. A standard or measure idea?** ☐ No ☐ Yes → Measure Register row added: [item], status `idea`, source [this concern, date]
 

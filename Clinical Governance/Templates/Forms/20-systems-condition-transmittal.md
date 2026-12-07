@@ -1,4 +1,4 @@
-# 20 — Systems Condition Transmittal (CQC §§ 7.5, 7.5.1)
+# 20 — Systems Condition Transmittal (CQC §§ 7.4, 7.4.1)
 
 *Open record. Names no clinician and carries nothing from a case. Sent from the committee mailbox. Not marked confidential.*
 

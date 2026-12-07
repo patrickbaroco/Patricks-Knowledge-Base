@@ -34,23 +34,23 @@ related:
 | Notice period before a standard counts | CQC § 5.7 | Documented dissemination | Sixty days, or longer if set at adoption | — | **Automatic**: earlier care cannot count |
 | Correction notice response (referral-capable observation) | CQC § 5.5 | Date of notice | Ten business days | Clinician | Disposition proceeds on the record |
 | Physician feedback on a physician's chart | Audit procedure § 4 | Cycle summary | Ten business days | Physician member | Report issues without it |
-| Follow-up window opens | CQC §§ 5.11.2, 4.3(g) | Review report or close-out | The period recorded for the standard at adoption; forty-five days if none | Coordinator diaries | — |
-| Follow-up window closes; look due | CQC §§ 5.11.2, 4.3(g) | Window opens | The window recorded for the standard; ninety days if none; look promptly after | Coordinator, analytics | Chair told; look runs late, never extended |
-| Concern review recorded | CQC § 7.9 | Receipt by the CQC | Fifteen business days | Chair or designee | Reported as overdue at the next meeting |
-| Present risk disclosed in a request for help | CQC § 7.7 | Disclosure | Ten business days for the clinician to act | Person helping | Referral to the PRC, telling the clinician |
-| Response to a systems transmittal | CQC § 7.5.1 | Transmittal | Thirty days | Process owner | Reported as unanswered; carried on every quarterly report |
-| Repeat-concern window | CQC § 7.9.4(b) | First concern | Twelve months | Reviewer | — |
-| Passed-chart sample | CQC § 5.10(b) | Each quarter | Quarterly | Chair's designee | Reported at the next meeting |
-| Policy extension after declined renewal | CQC § 7.8.2 | End of policy term | [Up to ninety days, by the CMO] | Responsible function | **Automatic**: lapses |
+| Follow-up window opens | CQC §§ 5.10.1, 4.3(g) | Review report or close-out | The period recorded for the standard at adoption; forty-five days if none | Coordinator diaries | — |
+| Follow-up window closes; look due | CQC §§ 5.10.1, 4.3(g) | Window opens | The window recorded for the standard; ninety days if none; look promptly after | Coordinator, analytics | Chair told; look runs late, never extended |
+| Concern review recorded | CQC § 7.8 | Receipt by the CQC | Fifteen business days | Chair or designee | Reported as overdue at the next meeting |
+| Present risk disclosed in a request for help | CQC § 7.6 | Disclosure | Ten business days for the clinician to act | Person helping | Referral to the PRC, telling the clinician |
+| Response to a systems transmittal | CQC § 7.4.1 | Transmittal | Thirty days | Process owner | Reported as unanswered; carried on every quarterly report |
+| Repeat-concern window | CQC § 7.8.2(b) | First concern | Twelve months | Reviewer | — |
+| Passed-chart sample | CQC § 5.9(b) | Each quarter | Quarterly | Chair's designee | Reported at the next meeting |
+| Policy extension after declined renewal | CQC § 7.7.2 | End of policy term | [Up to ninety days, by the CMO] | Responsible function | **Automatic**: lapses |
 
 ## Peer Review Committee
 
 | Step | Governing provision | Starts | Period | Owner | If missed |
 |---|---|---|---|---|---|
-| Screening | PRC §§ 4.4, 14.4 | Referral | Ten business days | Chair and Department Chair | Chair may extend for cause under § 14.4, recorded, with notice to the clinician |
+| Screening | PRC §§ 4.3, 14.4 | Referral | Ten business days | Chair and Department Chair | Chair may extend for cause under § 14.4, recorded, with notice to the clinician |
 | Notice of review | PRC § 5.1 | Decision to open | Five business days | Coordinator | Chair told the same day |
 | Clinician's response | PRC § 5.2 | Notice | Twenty calendar days | Clinician | Chair may extend for cause (§ 5.2); otherwise review proceeds on the record |
-| Response on sample charts | PRC § 6.8 | Charts identified | Ten business days | Clinician | Panel proposes on the record |
+| Response on sample charts | PRC § 6.7 | Charts identified | Ten business days | Clinician | Panel proposes on the record |
 | Panel proposal | PRC § 14.4 | Opening | Sixty calendar days | Review Panel | Chair may extend for cause under § 14.4, recorded, with notice to the clinician |
 | Committee decision on proposal | PRC § 14.4 | Proposal | Fifteen calendar days | Committee | Chair may extend for cause under § 14.4, recorded, with notice to the clinician |
 | Matter open beyond ninety days | PRC § 14.5 | Opening | Ninety days | Coordinator | Counted in the quarterly report |
@@ -62,7 +62,7 @@ related:
 | Decision on reconsideration | PRC § 8.2.2 | Receipt of request | Ten business days | Chair and one member | Chair told |
 | Intervention back to the Committee | PRC § 8.3 | Imposition | Six months, or end of the one extension | Coordinator | Placed on the next agenda |
 | Exit determination | PRC § 8.6(f) | Exit date | On the date | Committee | Placed on the next agenda |
-| Health referral safety check | PRC § 4.3(d)(2) | Referral | Thirty days, repeating | Coordinator, Committee | Chair told the same day |
+| Health referral safety check | PRC § 4.2(c) | Referral | Thirty days, repeating | Coordinator, Committee | Chair told the same day |
 | Precautionary restriction: notice to Management | PRC § 9.9 | Imposition | Same day | Chair | — |
 | Precautionary restriction: notice of review | PRC § 9.3 | Imposition | Twenty-four hours | Coordinator | Chair told at once |
 | Precautionary restriction: ratification | PRC §§ 9.2, 2.10 | Imposition | Three business days | Committee | **Automatic**: lapses |
@@ -89,7 +89,7 @@ related:
 
 | Item | Provision | When | Owner |
 |---|---|---|---|
-| Quarterly meeting and report to CMO and COO; same report to CEO | PRC § 15.10, CQC § 7.4 | Quarterly | Chair, Coordinator |
+| Quarterly meeting and report to CMO and COO; same report to CEO | PRC § 15.10, CQC § 7.3 | Quarterly | Chair, Coordinator |
 | Aggregate report PRC → CQC | PRC § 11.2 | Quarterly | Coordinator |
 | Exception notice to CEO | PRC § 15.11 | Promptly on the event | Chair |
 | Charter reviews | CQC § 10.3, PRC § 16.1 | Annually | Each committee |

@@ -3,7 +3,7 @@ project: AP/AA Cut
 status: active
 domain: professional
 started: 2026-09-21
-next_action: "Collect the remaining RDCOE Y/N replies (Freeburne KY/OH, Hendress IN, rest of NC) into a final target list; Rucci's state × ALF/SNF breakout."
+next_action: "Collect the remaining RVPO (formerly RDCOE) Y/N replies (Freeburne KY/OH, Hendress IN, rest of NC) into a final target list; Rucci's state × ALF/SNF breakout."
 todoist_label: prj-ap
 stakeholders: [Jacob Lindbert, Jennifer Rucci, Monica]
 related:
@@ -73,3 +73,4 @@ Monica raised the same low-census problem from the opposite direction in her PIM
 - 2026-09-28: Commendation and recognition written into the CQC Charter (§§ 5.5(d), 7.6) with the two-committee revision; [[cqc-commendation-proposal]] marked incorporated.
 - 2026-09-28: **CGSC held** ([[CGSC — Antipsychotic Use in Dementia, 2026-09-28]]). Framing accepted; discussion went to the denominator (Rucci: excluding psychotic disorders and restricting to dementia are different cuts) and the ALF/SNF gap (Dr. Williams asked why ALF is measured at all). Rucci: talk to Laura about the Ohio and Indiana GDR partnership. List screening, low-use buildings and Byrne's goal proposal not reached.
 - 2026-09-28: **Rucci 1:1 after the CGSC** ([[Jen Rucci — Clinical Quality Planning, 2026-09-28]]). Durham Ridge is a mental health facility with dementia charted to avoid IMD status under North Carolina's Medicaid ALF rules; *"there might be two patients in that facility that have dementia."* Rucci predicts NC SNFs should run lower than other states' because SPMI is diverted to ALF; her breakout can test it. Ask Lindbert where diagnoses are pulled from. Candidate individual rule: document the date and specific outcome of the last GDR (run past Byrne). The AP and AA 2026 company goals both missed.
+- 2026-12-07: Title change: RDCOE is now RVPO (Regional Vice President of Operations); ADCOE is now Area Director of Operations. Live text updated; dated entries keep the old title.

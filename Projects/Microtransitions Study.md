@@ -51,7 +51,7 @@ Patrick's own screen, not the study team's: **not a building in the middle of an
 
 ## Ownership
 
-- **Patrick:** name candidate facilities through the RDCOEs; hand the list to Canter. Beyond that, the medical director at each named facility makes the QAPI invitation.
+- **Patrick:** name candidate facilities through the RVPOs (Regional Vice Presidents of Operations, formerly RDCOEs); hand the list to Canter. Beyond that, the medical director at each named facility makes the QAPI invitation.
 - **Study team:** everything after the invitation — QAPI presentation (10-15 min), staff in-service (30 min), training materials, chart review, fidelity monitoring, weekly on-site support, results back to QAPI.
 - **Facility:** integrate the form into the sign-out workflow, and provide read-only EMR access.
 
@@ -63,9 +63,9 @@ Patrick's own screen, not the study team's: **not a building in the middle of an
 
 ## Nominations
 
-Facility-level list, with medical director and referring RDCOE. Assembled 2026-09-23 from the RDCOE replies; this is the working list for the medical-director emails (draft: `Microtransitions Study/medical-director-email.md`).
+Facility-level list, with medical director and referring RVPO. Assembled 2026-09-23 from the RDCOE (now RVPO) replies; this is the working list for the medical-director emails (draft: `Microtransitions Study/medical-director-email.md`).
 
-| Facility | State | Medical director | Referring RDCOE |
+| Facility | State | Medical director | Referring RVPO |
 |---|---|---|---|
 | Woodcrest | KY | Dr. Lisa Miller | Jason Freeburne (9/17) |
 | Maple Grove | KY | Dr. Lisa Miller | Jason Freeburne (9/17) |
@@ -80,7 +80,7 @@ Facility-level list, with medical director and referring RDCOE. Assembled 2026-0
 | Louisburg Health and Rehab | NC | not given | Steven Young (9/11) |
 | The Greens of Cabarrus | NC | not given | Steven Young (9/11) |
 
-Twelve named (King's Daughters possible), twelve needed. Hendress has two more ADCOEs still to report. Colvin floated Rocky Mount and Liberty Ridge as further Saber buildings (9/10) but did not nominate them. Shenandoah is a Saber building and waits on the 10/6 Saber call. Pre-clearance chain: **Istenes/Saber first, then each facility, then Canter.** Saber cleared at chain level 9/18 with conditions (see Log); its divisional nurses get input on which Saber facilities participate.
+Twelve named (King's Daughters possible), twelve needed. Hendress has two more Area Directors of Operations (formerly ADCOEs) still to report. Colvin floated Rocky Mount and Liberty Ridge as further Saber buildings (9/10) but did not nominate them. Shenandoah is a Saber building and waits on the 10/6 Saber call. Pre-clearance chain: **Istenes/Saber first, then each facility, then Canter.** Saber cleared at chain level 9/18 with conditions (see Log); its divisional nurses get input on which Saber facilities participate.
 
 ### Deferred: letters to four out-of-state medical directors (2026-10-21)
 
@@ -94,8 +94,8 @@ Not going out for now; the study starts at Kendal, BRC and KD instead. Todoist t
 
 ## Open questions
 
-- **Who exactly are the four RDCOEs?** Steve Colvin is confirmed (Reg Director Clinical Ops & Engagement, Virginia). The rest of the roster is not written down anywhere in the vault; the 2026-07-30 Kim Howell distribution list mixes ADCOEs, RDCOEs and state CMOs without distinguishing them.
-- **Do the regional CMOs get the same ask, or only the RDCOEs?** Facility assignment runs through the RDCOEs per reporting structure (Colvin, 2026-08-18), but the medical director relationship is the CMOs'.
+- **Who exactly are the four RVPOs (formerly RDCOEs)?** Steve Colvin is confirmed (Reg Director Clinical Ops & Engagement, Virginia). The rest of the roster is not written down anywhere in the vault; the 2026-07-30 Kim Howell distribution list mixes ADCOEs, RDCOEs and state CMOs without distinguishing them.
+- **Do the regional CMOs get the same ask, or only the RVPOs?** Facility assignment runs through the RVPOs per reporting structure (Colvin, 2026-08-18), but the medical director relationship is the CMOs'.
 - **Twelve facilities across how many regions?** Nothing has been said about geographic spread, and a single-region cluster would be easier to support but weaker as a sample.
 - **Does the pending IRB approval on the intervention component gate anything on our side?** Data collection can start; the copies-to-nursing step is what is unapproved. Worth being clear before a DON asks.
 - **Charlotte Jones is named in both the slides and the FAQ as the facility point of contact, at Baylor Scott & White.** Confirm whether she covers Eventus sites or whether that is carried over from another site's materials before those documents go to facilities.
@@ -126,3 +126,4 @@ Not going out for now; the study starts at Kendal, BRC and KD instead. Todoist t
 - 2026-10-19: Debrief booked for Wed 10/21 at 8am after Canter's third ask.
 - 2026-10-21: Debrief with Canter and Rucci held. **The study starts at Kendal, BRC and KD**, and Canter's team will join QAPI at KD next week. Patrick sends those emails Fri 10/23. The four out-of-state medical-director letters are deferred; details under Nominations.
 - 2026-10-23: **KD declined.** At 10:13am Patrick asked Adam Harrison and Carmen Morgan for 10–15 minutes at KD QAPI on Thu 10/29 for the BU team, with KD as one of the first three sites. Harrison answered at 10:24 that he would hear them without a commitment and had sent it up the chain; at 10:38 he wrote that he and Ashley Winkle could not add anything, however small, with open plans of correction on skin, baseline care plans, UDA, POC documentation and falls. Patrick replied at 4:44pm that he understood. Kendal and BRC not yet emailed as of 10/25; Canter not yet told.
+- 2026-12-07: Title change: RDCOE is now RVPO (Regional Vice President of Operations); ADCOE is now Area Director of Operations. Live text updated; dated entries keep the old title.

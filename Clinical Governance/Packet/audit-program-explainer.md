@@ -118,7 +118,7 @@ Findings about your **care** run on different rules, because the legal protectio
 
 **Your supervising physician** gets the same review guide the audit uses, and is expected to use it when reviewing your charts as part of ordinary supervision. That review is theirs, not the committee's: the committee doesn't choose which charts they read or see what they find. And if your supervising physician sits on the committee, they step out of any discussion about you.
 
-**Results are reported as totals.** Each audit's results go to the CMO and COO for the whole company and for each RDCOE territory, physicians and APCs together, and they decide how to share them. No clinician can be picked out: a territory too small to hide anyone isn't reported.
+**Results are reported as totals.** Each audit's results go to the CMO and COO for the whole company and for each regional (RVPO) territory, physicians and APCs together, and they decide how to share them. No clinician can be picked out: a territory too small to hide anyone isn't reported.
 
 **What supervisors do see:** everything administrative, exactly as now. Notice of any final action and what it means operationally. And systems findings — with no names on them — because a broken protocol is theirs to fix.
 

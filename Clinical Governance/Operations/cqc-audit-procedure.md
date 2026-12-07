@@ -20,11 +20,11 @@ This procedure carries the operating detail for the audit program: how a cycle r
 ## 1. Running a cycle
 
 1. **Plan.** The annual audit plan (Charter § 3.1(f)) names the measures for the year. For each cycle the Coordinator records in the audit register the measure, the standard, the selection threshold for the outlier stream, the random-stream sample size, the charts per outlier, the Leader or Leaders included under § 5.6.1, any learning sample under section 4, and the follow-up sample size.
-2. **Draw.** Analytics draws the random stream and the outlier stream on the terms of the Audit Referral Policy, adds the Leaders' charts, and draws any learning sample. Rates are corrected under Charter § 5.5(a)(7) before any threshold is applied. No reviewer chooses a Practitioner's charts.
+2. **Draw.** Analytics draws the random stream and the outlier stream on the terms of the Audit Referral Policy, adds the Leaders' charts, and draws any learning sample. Rates are corrected under Charter § 5.5(a)(6) before any threshold is applied. No reviewer chooses a Practitioner's charts.
 3. **Examine.** Examining clinicians read each chart against the standard and its review guide and record, for each: met or not met; for an observation, what was required, what was found, and whether the apparent departure is in the decision, its documentation, or both; what was done well, under section 4 ("none specifically identified" is an acceptable answer); any mark under section 3; any educational feedback under section 4; and any thin entry or divergence under section 7.
 4. **Cycle summary.** The Coordinator prepares the summary under Charter § 5.4.1.1 for the next Committee meeting. The Chair puts the safety question Practitioner by Practitioner, with marked charts included, and the minutes record it.
 5. **Review reports.** After the cycle summary, the Coordinator issues a review report to every Practitioner whose charts were examined, from the template (Letters: practitioner audit notice). Where Charter § 5.4.2 applies to an observation, the correction notice issues with it.
-6. **Report.** Cycle results go to analytics for the quarterly report and the territory results under Charter § 7.4.1.
+6. **Report.** Cycle results go to analytics for the quarterly report and the territory results under Charter § 7.3.1.
 
 ## 2. Corrections
 
@@ -46,7 +46,7 @@ A mark is not an observation and counts toward nothing. What may follow is a ref
 
 ## 4. Recognition and feedback
 
-**What was done well.** For every chart examined, the examining clinician answers "What was done well?" The answer names something specific: a clear connection between a decision and the resident's goals, a practical plan for nursing staff, a reduction well judged. "None specifically identified" is an acceptable answer, and nothing generic or obligatory is written. Specific strengths go in the review report with the chart and date (Charter § 5.12).
+**What was done well.** For every chart examined, the examining clinician answers "What was done well?" The answer names something specific: a clear connection between a decision and the resident's goals, a practical plan for nursing staff, a reduction well judged. "None specifically identified" is an acceptable answer, and nothing generic or obligatory is written. Specific strengths go in the review report with the chart and date (Charter § 5.11).
 
 **A recognition letter.** Where a chart shows exemplary care, the examining clinician or any member may propose a separate recognition letter. The Chair decides, and signs it on the Committee's behalf, using Letter 21. A recognition letter does not depend on any observation or corrective letter: it may go to a Practitioner whose charts raised no concern at all. It requires no response.
 
@@ -64,7 +64,7 @@ Feedback counts toward nothing, is not transmitted with a referral, and enters n
 
 ## 5. Support
 
-1. The review report and close-out notice carry the standard offer of support (Charter § 5.5(c)(5)): open material, and on request a discussion with a clinician in the area, a teaching session, or case discussion.
+1. The review report and close-out notice carry the standard offer of support (Charter § 5.5(c)(1)): open material, and on request a discussion with a clinician in the area, a teaching session, or case discussion.
 2. A request goes to the education function directly, or through the Chair or Coordinator, who pass it on and keep no record of it.
 3. The education function assigns a person who did not examine the Practitioner's charts or take part in any decision on them, and who holds no Employment Authority over the Practitioner. That person signs the confidentiality undertaking before receiving anything that identifies the Practitioner, and tells no one in their management line that the Practitioner was offered or received support.
 4. Support is not assigned, tracked to completion, or entered in any system that reports individual completion to Management or feeds a performance process. A Practitioner may take the same material as a general offering in a learning system, as anyone may, and nothing links that to the audit.
@@ -83,7 +83,7 @@ The Coordinator schedules the Leaders under Charter § 5.6.1 from the annual pla
 
 ## 8. Follow-up looks
 
-When a review report or close-out opens a follow-up look (Charter § 5.11.2), the Coordinator enters in the deadline schedule the window's opening date and closing date, using the periods recorded for that standard at adoption (Charter § 4.3(g)); where none is recorded, the window opens forty-five days after the report or close-out and closes ninety days later. The Coordinator also enters the date the look is due (promptly after the window closes). A look does not open where the Charter excludes it: an observation on that standard in the same report was referred, or the finding was validated from the report that opened a look already running (Charter § 5.11.2). Analytics draws the sample from care in the window. Corrections received before the look are applied first; where none of the original observations still stands, the look does not run and the Practitioner is told.
+When a review report or close-out opens a follow-up look (Charter § 5.10.1), the Coordinator enters in the deadline schedule the window's opening date and closing date, using the periods recorded for that standard at adoption (Charter § 4.3(g)); where none is recorded, the window opens forty-five days after the report or close-out and closes ninety days later. The Coordinator also enters the date the look is due (promptly after the window closes). A look does not open where the Charter excludes it: an observation on that standard in the same report was referred, or the finding was validated from the report that opened a look already running (Charter § 5.10.1). Analytics draws the sample from care in the window. Corrections received before the look are applied first; where none of the original observations still stands, the look does not run and the Practitioner is told.
 
 ## 9. Records
 
@@ -92,4 +92,4 @@ The audit register, the cycle summary, marks, what-was-done-well entries, recogn
 ## Change log
 
 - 0.1 (2026-12-06): first draft, carrying the operating detail moved out of CQC Charter §§ 5.4.1, 5.5 and 5.6.1 in the December 2026 simplification.
-- 0.2 (2026-12-06): section 4 rewritten as recognition and feedback ("What was done well?", recognition letters signed by the Chair, learning sample, privacy), following new Charter § 5.12; follow-up dates use the periods recorded for each standard; follow-up exclusions stated.
+- 0.2 (2026-12-06): section 4 rewritten as recognition and feedback ("What was done well?", recognition letters signed by the Chair, learning sample, privacy), following new Charter § 5.11; follow-up dates use the periods recorded for each standard; follow-up exclusions stated.

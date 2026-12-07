@@ -23,7 +23,7 @@ Minutes per reviewer, for a review that includes everything the Charter requires
 |---|---|---|
 | Read the referral and the screening record | 10 | 10 |
 | The referred care: visit notes, nursing notes, vital signs, orders, medication record, labs, transfer and hospital records for the episode | 45 | 40 |
-| The sample under § 6.8: five other recent changes in condition, chosen by the coordinator and split three and two, at about 12 minutes each | 36 | 24 |
+| The sample under § 6.7: five other recent changes in condition, chosen by the coordinator and split three and two, at about 12 minutes each | 36 | 24 |
 | The clinician's written response | 10 | 10 |
 | Systems assessment under § 8.1.3: after-hours call handling, facility notification, lab turnaround (the lead gets the facts through the coordinator) | 15 | 5 |
 | Supervisory or collaborative arrangement (Article VII) | 10 | — |
@@ -31,7 +31,7 @@ Minutes per reviewer, for a review that includes everything the Charter requires
 | Written proposal: findings, systems answer, recommended disposition | 45 | 15 |
 | **Total** | **201 min (3.4 h)** | **134 min (2.2 h)** |
 
-**A full review takes about 5.5 reviewer hours, not 1.7.** The October estimate allowed about 50 minutes per reviewer, which covers reading the referred care and little else. A review that omits the sample, because the matter concerns a single decision (§ 6.8), takes about 4.5 hours.
+**A full review takes about 5.5 reviewer hours, not 1.7.** The October estimate allowed about 50 minutes per reviewer, which covers reading the referred care and little else. A review that omits the sample, because the matter concerns a single decision (§ 6.7), takes about 4.5 hours.
 
 Presenting the proposal at the monthly meeting is counted in meeting time. An interview with the clinician, when one is held, adds about 30 minutes for each reviewer and is not counted here.
 

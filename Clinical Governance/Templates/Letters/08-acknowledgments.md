@@ -20,7 +20,7 @@ No one may take any action against you for raising a concern in good faith. If y
 
 ---
 
-## 08B — To Management, where it referred or asked (PRC § 4.5.2)
+## 08B — To Management, where it referred or asked (PRC § 4.4.2)
 
 *Given by the Chair when screening is complete, and again only if it changes. One of two statements, and nothing else.*
 

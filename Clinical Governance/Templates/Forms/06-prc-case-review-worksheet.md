@@ -30,7 +30,7 @@ Outcome alone does not establish a departure, and a departure can exist without 
 
 **Where the facts are uncertain**, say so, and say what would resolve it. Uncertainty is resolved by gathering more, or in the clinician's favour; it is not resolved by assumption.
 
-## 4. The sample (§ 6.8)
+## 4. The sample (§ 6.7)
 
 [Five] other recent patients in the same clinical area, chosen by the Coordinator.
 ☐ Omitted because the matter concerns a single decision that does not depend on usual practice: [why]
@@ -53,7 +53,7 @@ Every observation the clinician could learn from, however minor, kept separate f
 
 1. [ ]
 
-## 7. The Panel's proposal (§ 6.7)
+## 7. The Panel's proposal (§ 6.6)
 
 - ☐ No finding: care met the standard (§ 8.5)
 - ☐ Finding, no intervention (§ 8.5.1): [the finding]

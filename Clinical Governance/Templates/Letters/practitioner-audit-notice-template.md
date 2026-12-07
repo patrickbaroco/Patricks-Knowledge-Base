@@ -1,6 +1,6 @@
 # Clinician Letters — Review Report, Follow-up Notice, and Follow-up Result
 
-*Templates for the letters issued under §§ 5.4.1, 5.5(a)(5), 5.5(c) and 5.11 of the CQC Charter. Operating documents, not charter text. Draft, not adopted. Revised 2026-10-04 for the review report; the earlier single notice is in `_archive/practitioner-audit-notice-template-2026-10-04-before-two-step.md`.*
+*Templates for the letters issued under §§ 5.4.1, 5.5(a)(4), 5.5(c) and 5.10 of the CQC Charter. Operating documents, not charter text. Draft, not adopted. Revised 2026-10-04 for the review report; the earlier single notice is in `_archive/practitioner-audit-notice-template-2026-10-04-before-two-step.md`.*
 
 *Four letters. Almost every clinician will only ever receive the first. The second is the formal notice: it goes to a clinician whose follow-up look finds the same gap on a standard that can lead to a referral on repetition, and, with the first letter, where a standard can refer on a single occasion (§ 5.4.2(b)). The third closes a follow-up that was clear. The fourth reports the outcome of a formal notice. Each is signed by a clinician.*
 
@@ -8,7 +8,7 @@
 
 ## 1. Review report (§ 5.4.1)
 
-*Issued to every clinician whose charts were read in the cycle, whether or not anything was found. Bracketed sections drop out when empty. The version for a clinician whose charts all met the standard is the first section, the "What we read" table, any strengths ("Something done well", CQC § 5.12), any educational feedback ("A clinical note from a colleague", § 5.5(d)), the offer of help, and for APCs the sharing statement.*
+*Issued to every clinician whose charts were read in the cycle, whether or not anything was found. Bracketed sections drop out when empty. The version for a clinician whose charts all met the standard is the first section, the "What we read" table, any strengths ("Something done well", CQC § 5.11), any educational feedback ("A clinical note from a colleague", § 5.5(d)), the offer of help, and for APCs the sharing statement.*
 
 **CLINICAL QUALITY FEEDBACK: [STANDARD]**
 
@@ -39,9 +39,9 @@ What will correct an item: it wasn't your resident or your decision; the residen
 
 **Help, if you want it.** Everyone who receives this report gets the same offer: [a half-hour conversation with a clinician who works in this area about any of these residents, a short teaching session, or a case discussion]. Reply to ask. We do not record who asks, and it plays no part in anything that follows. You can also ask for help with any part of your practice, documentation included, at any time, with or without a review. [**For APCs:** You may share this report with your supervising physician, or ask them for help without sharing it. The attached one-page request names only the topic and includes the review guide.]
 
-[**Next** — include only where a follow-up look will run (§ 5.11.4):] We will read a small sample of your charts on this standard covering care from [date] to [date]. Nothing before [date] is included; that time is yours to use the offer above and make any change. If the sample is clear, that ends it and we will tell you so. If the same gap appears, you will receive a notice with ten business days to show us where the review is wrong, including anything in this report, and a repeated gap after that can be referred to the Peer Review Committee.
+[**Next** — include only where a follow-up look will run (§ 5.10.3):] We will read a small sample of your charts on this standard covering care from [date] to [date]. Nothing before [date] is included; that time is yours to use the offer above and make any change. If the sample is clear, that ends it and we will tell you so. If the same gap appears, you will receive a notice with ten business days to show us where the review is wrong, including anything in this report, and a repeated gap after that can be referred to the Peer Review Committee.
 
-[**No follow-up** — use where the cycle was a systems condition under § 5.9:] Many clinicians' charts did not yet meet this standard, which tells us the teaching or the tools need work before anyone's individual charts are looked at again. No follow-up of your charts will come from this report.
+[**No follow-up** — use where the cycle was a systems condition under § 5.8:] Many clinicians' charts did not yet meet this standard, which tells us the teaching or the tools need work before anyone's individual charts are looked at again. No follow-up of your charts will come from this report.
 
 [Name, credentials], for the Clinical Quality Committee
 Questions: [Coordinator, contact]
@@ -58,7 +58,7 @@ Questions: [Coordinator, contact]
 
 ---
 
-## 2. Formal notice (§§ 5.4.2, 5.5(a)(5))
+## 2. Formal notice (§§ 5.4.2, 5.5(a)(4))
 
 *The formal check. Written below for the follow-up case (§ 5.4.2(a)), where it lists the new items and the items from the earlier report together. For a single-occasion case (§ 5.4.2(b)) it is enclosed with the review report: drop the first paragraph and the references to an earlier report.*
 
@@ -92,7 +92,7 @@ Questions: [Coordinator, contact]. You are welcome to call before you respond.
 
 ---
 
-## 3. Follow-up result: clear (§ 5.11.3)
+## 3. Follow-up result: clear (§ 5.10.2)
 
 **CLINICAL QUALITY FOLLOW-UP: [STANDARD]**
 
@@ -100,9 +100,9 @@ Questions: [Coordinator, contact]. You are welcome to call before you respond.
 
 We read [n] of your charts on [standard] covering care from [date] to [date], as the report of [month] said we would. They meet the standard. That ends the follow-up, and nothing further comes from the earlier report.
 
-[Variant, look did not run (§ 5.11.2): Every item in the report of [month] has been corrected, so the follow-up look it described will not take place. Nothing further comes from that report.]
+[Variant, look did not run (§ 5.10.1): Every item in the report of [month] has been corrected, so the follow-up look it described will not take place. Nothing further comes from that report.]
 
-[Variant, nothing to examine (§ 5.11.5): None of your residents in [date] to [date] fell within this standard, so there was nothing to read. The follow-up is closed, and nothing further comes from the report of [month].]
+[Variant, nothing to examine (§ 5.10.4): None of your residents in [date] to [date] fell within this standard, so there was nothing to read. The follow-up is closed, and nothing further comes from the report of [month].]
 
 [Your note on [resident, date] is an example of what the standard is for: [what it showed].]
 

@@ -1,4 +1,4 @@
-# 11 — Outcome Letters (PRC Article VIII, § 4.5.1)
+# 11 — Outcome Letters (PRC Article VIII, § 4.4.1)
 
 *Signed by the Chair after the Committee's decision and the Chair's certification under § 2.1.1. A finding, if any, comes first; teaching points follow under their own heading (§ 8.5.2). [Legend header and footer on each.]*
 
@@ -80,7 +80,7 @@ I would like to talk with you about this, and I hope you will call me at [number
 
 ---
 
-## 11D — A concern was raised and no review was opened (§ 4.5.1)
+## 11D — A concern was raised and no review was opened (§ 4.4.1)
 
 *Optional. Used only where screening concluded the concern was genuine but did not warrant review. Never used for an unsupported, mistaken or bad-faith referral.*
 

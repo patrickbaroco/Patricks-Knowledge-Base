@@ -202,7 +202,7 @@ The Chair or designated member reads the concern and the charts in Athena and wr
 | Open matters | Everything not closed, by stage |
 | Due in 14 days | Every clock falling due |
 | Overdue | Every clock missed, for Patrick the same day |
-| Health diary | PRC § 4.3(d)(2) entries and their next 30-day date |
+| Health diary | PRC § 4.2(c) entries and their next 30-day date |
 | Open over [90] days | For the quarterly report (PRC § 15.10) |
 | This quarter | Everything received, dispositioned or closed in the quarter, grouped by source and disposition |
 
@@ -210,7 +210,7 @@ The Chair or designated member reads the concern and the charts in Athena and wr
 
 **One report covers both committees, on a fixed template, counted from the log.** It is the governance record and goes in General, so every committee member can see what leadership sees. The CEO receives the same report.
 
-**What it reports** is set by PRC § 15.10 and CQC § 7.4: volume and dispositions, health referrals as a number, matters open past [90] days, reports to outside bodies, systems conditions transmitted and whether they were acted on, CQC standards adopted, education delivered, audit cycles and follow-up looks.
+**What it reports** is set by PRC § 15.10 and CQC § 7.3: volume and dispositions, health referrals as a number, matters open past [90] days, reports to outside bodies, systems conditions transmitted and whether they were acted on, CQC standards adopted, education delivered, audit cycles and follow-up looks.
 
 **What keeps it from identifying anyone.** PRC figures are reported for Eventus as a whole, never by state, territory, discipline or service line, because the PRC's volume is small enough that any breakdown could point to a person. Any CQC figure below [five] is shown as "fewer than five." No case numbers appear.
 
@@ -221,7 +221,7 @@ The Chair or designated member reads the concern and the charts in Athena and wr
 **Measure results have two layers, kept in two places.**
 
 - **What each clinician's charts showed** (individual review reports, observations, findings) is protected, and lives in CQC Protected.
-- **What the enterprise and each territory scored on a measure** (CQC § 7.4.1) is open record, and lives on the ordinary Clinical Excellence site, with the small-number suppression the charter sets ([thirty] charts, [ten] clinicians, [forty] percent).
+- **What the enterprise and each territory scored on a measure** (CQC § 7.3.1) is open record, and lives on the ordinary Clinical Excellence site, with the small-number suppression the charter sets ([thirty] charts, [ten] clinicians, [forty] percent).
 
 The analytics function produces the figures from chart data; the per-clinician files it sends come to CQC Protected, and only the rolled-up result is posted to the open site. The vault keeps the measure's spec and data-review notes (`Measures/`), which hold no clinician-level data.
 

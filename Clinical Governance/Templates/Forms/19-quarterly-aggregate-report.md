@@ -1,6 +1,6 @@
 # 19 — Quarterly Report to the CMO and COO
 
-*Report of the Clinical Quality Committee and the Peer Review Committee under CQC § 7.4 and PRC § 15.10. Concerns and PRC figures are counted from the case log; standards and policies from the standards register and minutes; audit figures from the audit register; education from the education function's record; measure movement from analytics. Draft for counsel's approval as the standing-route template in Referral Routing Procedure § 7.6(2).*
+*Report of the Clinical Quality Committee and the Peer Review Committee under CQC § 7.3 and PRC § 15.10. Concerns and PRC figures are counted from the case log; standards and policies from the standards register and minutes; audit figures from the audit register; education from the education function's record; measure movement from analytics. Draft for counsel's approval as the standing-route template in Referral Routing Procedure § 7.6(2).*
 
 **This report identifies no clinician and describes no matter.** PRC figures are for Eventus as a whole and are never broken down by state, territory, discipline or service line. Any CQC figure below [five] is shown as "fewer than five." No case numbers appear.
 
@@ -30,7 +30,7 @@
 | No action | | |
 | Returned to the CQC as systems matters | | |
 | Administrative, to Management | | |
-| Referred to the health pathway (§ 4.4(e)) | | |
+| Referred to the health pathway (§ 4.3(e)) | | |
 | Reviews opened | | |
 | Closed with no finding | | |
 | Adverse finding without intervention (§ 8.5.1) | | |
@@ -54,14 +54,14 @@
 | Follow-up looks conducted, and outcome in aggregate | | |
 | Concern reviews completed | | |
 | Offers of help made | | |
-| Referrals or follow-up looks withheld (§ 5.9 or at the review report), and what was done instead | | |
+| Referrals or follow-up looks withheld (§ 5.8 or at the review report), and what was done instead | | |
 | Referral determinations under Policy § 6.6 | | |
 | Clinical policies approved / declined / lapsed | | |
 | Annual audit plan adopted (§ 3.1(f)) | | |
 
 **Whether interventions moved their measures** (analytics): [one line per measure].
 
-Audit results for the enterprise and by territory are reported separately, as open record (CQC § 7.4.1).
+Audit results for the enterprise and by territory are reported separately, as open record (CQC § 7.3.1).
 
 ## 4. Systems conditions
 
@@ -69,7 +69,7 @@ Audit results for the enterprise and by territory are reported separately, as op
 |---|---|---|---|---|---|
 | | | | [thirty days] | [received date / none] | [resolved / in progress, by (date) / declined in writing / **open: unanswered**] |
 
-**Open items carry forward.** Every condition unanswered, or answered but not yet resolved, is listed on each report until the owner reports it resolved or states in writing that it will not act (CQC § 7.5.1).
+**Open items carry forward.** Every condition unanswered, or answered but not yet resolved, is listed on each report until the owner reports it resolved or states in writing that it will not act (CQC § 7.4.1).
 
 ## 5. Education delivered
 

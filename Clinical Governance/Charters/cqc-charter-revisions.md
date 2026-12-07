@@ -457,45 +457,8 @@ Pre-revision copy: `_archive/cqc-charter-draft-2026-11-19-before-stewardship.md`
 Pre-revision copy: `_archive/cqc-charter-draft-2026-12-06-before-concerns-received.md`.
 
 
-## 2026-12-06 — Random and outlier audits; Criterion C retired (Patrick)
+## 2026-12-07 — renumbered (simplified v7)
 
-Patrick's direction: the Committee audits by a random sample and by outlier selection, not by reviewing every chart in a measure's population, and Criterion C (pattern against a comparison group) is retired from the Audit Referral Policy. Criteria A and B are unchanged. The Policy was redrafted the same day (v0.2); these edits conform the Charter.
+**The [Reserved.] slots are gone** (§§ 5.5(a)(3), 5.8, 5.11.1, 7.3, 7.9.1, 7.9.2), at Patrick's direction. § 5.5(a)(4) to (8) became (a)(3) to (7); §§ 5.9 to 5.12 became §§ 5.8 to 5.11 (follow-up is § 5.10, with §§ 5.10.1 to 5.10.5; recognition is § 5.11); §§ 7.4 to 7.9 became §§ 7.3 to 7.8 (executive report § 7.3, operations § 7.4, clinical policies § 7.7, concerns received § 7.8 with §§ 7.8.1 and 7.8.2). No wording changed. Old-to-new map: `Packet/Leadership Packet - simplified v7 (2026-12-07)/Internal - not for circulation/`. Entries above this one use the old numbers.
 
-- **§ 5.6(f) (new).** An audit cycle reads a sample. Charts are drawn in a random stream (at random from the whole population) and an outlier stream (at random from the charts of each Practitioner whose rate passes a selection threshold); no reviewer chooses which charts are read; both are selection under (a).
-- **§ 5.6(c), (d).** Comparison groups are used for selection thresholds and reporting. (d) now states that no referral rests on a comparison, in place of the adequacy rule for pattern criteria.
-- **§ 5.4.1(a).** The review report states how the Practitioner's charts were drawn, and no threshold (Policy § 4.5, confirmed by Patrick 2026-12-06).
-- **§ 5.4.1(a)–(c), § 5.4.2.** The "Pattern" case, § 5.4.2(c), is removed; the step runs in two cases.
-- **§ 5.5(a)(7).** Recomputation now governs selection and reporting; the pattern-criterion sentence is replaced.
-- **§ 5.6.1.** Leaders' charts are read alongside the two streams; "swept" wording removed; the closing rationale no longer cites § 5.6(d).
-- **§ 5.9.** The test at the review report is taken on the random stream, by chart, and applies to both streams' reports; the § 5.4.2(c) clause is removed.
-- **§§ 5.11.1, 5.11.2.** "Swept" and "sweep" replaced with "audited".
-- **Not yet conformed:** the CQC member guide, the measure register's Criterion C entries, and `Packet/clinician-path.html`. To follow once Patrick approves the redraft.
-
-Pre-revision copies: `_archive/cqc-charter-draft-2026-12-06-before-outlier-random.md`, `_archive/audit-referral-policy-draft-2026-12-06-before-outlier-random.md`.
-
-## 2026-12-06 — Documentation standards state their purpose; responses are acknowledged (Patrick, items 4 and 5 of the second outside review)
-
-- **§ 4.7(g) (new).** Every documentation standard states its purpose: the clinical reasoning behind the decision, and what the next clinician needs to know. It is met where the reasoning and plan are present in any wording; model sentences are examples, kept short; an observation resting on wording is withdrawn under § 5.5(a); a documentation miss is not by itself a finding about the care.
-- **§ 4.5.1.** The review guide states the purpose and marks examples as examples.
-- **§ 5.4.1(b), § 5.5(a)(4)(ii), § 5.5(c)(1).** A response is acknowledged, and the close-out states what it established, even where the observation stands. No notice implies that a documentation departure reflects the quality of care, or states that care was appropriate, since the correction step does not assess it.
-- **§ 7.9.3.** The concern-review account states what the clinician's explanation established, and says care was appropriate only where the review assessed that question.
-- **Conformed:** review report, formal notice and outcome letters (`practitioner-audit-notice-template.md`), Letter 13, the letters guide, the measure register, the two EQuIP specs.
-
-Pre-revision copy: `_archive/cqc-charter-draft-2026-12-06-before-items-4-5.md`.
-
-## 2026-12-06 — Repeated concerns (Patrick, item 9 of the second outside review)
-
-- **§ 7.9.4(b).** A second concern within [twelve] months from a different source refers to the PRC only where it concerns a separate episode of care or brings information that does not derive from the first. Two people describing the same event are one concern. Conformed: referral routing procedure § 4, the packet page on how concerns reach the committees. The PRC Charter has no repeat-concern rule and needed nothing.
-
-## 2026-12-06 — Systems conditions: owner, copy and open items (Patrick, item 10 of the second outside review)
-
-- **§ 7.5.** A transmittal goes to the operational leader who owns the process (ordinarily the RCMO, a department head or the leader of the responsible function), copied to the COO.
-- **§ 7.5.1.** Each condition unanswered or not yet resolved is listed by condition and owner on every quarterly report as an open item, until resolved or declined in writing. The [thirty]-day written response is unchanged.
-- **Conformed:** Template 19, the sample quarterly report, new Form 20 (systems condition transmittal). The PRC refers systems findings to the CQC under its Article XI, so the PRC Charter needed nothing.
-
-Pre-revision copy: `_archive/cqc-charter-draft-2026-12-06-before-item-10.md`.
-
-
-# Revision of 2026-12-06: simplification before circulation
-
-Patrick, on outside review. The CQC Charter was shortened under the test that a provision stays only if it protects a meaningful right, changes a decision, or helps someone do the work. Section numbers are kept, with [Reserved.] where a section's content moved. Operating detail moved to procedures adopted by vote. Every section's fate, and every substantive change, is in `simplification-change-map-2026-12.md`; open values are in `simplification-open-decisions-2026-12.md`. Pre-simplification text: `_archive/before-simplification-2026-12-06/`.
+**Same day:** § 5.5(c)(5) and (c)(6) are now (c)(1) and (c)(2); the five close-out questions stay an unnumbered list. Citations conformed.

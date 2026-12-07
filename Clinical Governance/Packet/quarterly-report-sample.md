@@ -8,7 +8,7 @@ source: "[[19-quarterly-aggregate-report]]"
 
 # Quarterly Report to the CMO and COO
 
-*A blank copy of the report the Chair brings to the quarterly meeting with the CMO and COO. The CEO receives the same report. Its contents are those the two charters require (CQC Charter § 7.4, PRC Charter § 15.10).*
+*A blank copy of the report the Chair brings to the quarterly meeting with the CMO and COO. The CEO receives the same report. Its contents are those the two charters require (CQC Charter § 7.3, PRC Charter § 15.10).*
 
 **This report identifies no clinician and describes no matter.** Peer Review figures are for Eventus as a whole and are never broken down by state, territory, discipline or service line. Any Clinical Quality Committee figure below five is shown as "fewer than five." No case numbers appear.
 

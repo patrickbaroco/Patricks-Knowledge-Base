@@ -210,7 +210,7 @@ The charters were written with this role in mind, and they protect you in four w
 
 - **File names.** Jeff's email allows patient names in file names. This draft uses case numbers only and keeps clinician names and resident identifiers in the restricted case key, which matches the project's rule and the earlier suggestion to you. If you'd rather follow Jeff's allowance, sections 2 and 7 change.
 - **Legend.** Shown as the generic multistate wording (Template 00, in Templates/Forms), pending Jeff's approval.
-- **Sorting checklist, templates, case numbers.** Conformed to `referral-routing-procedure.md` and `Templates/Forms`, `Templates/Letters` from the parallel routing thread: four always-PRC routes override "when in doubt, CQC"; health concerns go to PRC screening (PRC § 4.3(d)); the referrer hears only receipt and screening (PRC § 4.5); X numbers for items passed elsewhere.
+- **Sorting checklist, templates, case numbers.** Conformed to `referral-routing-procedure.md` and `Templates/Forms`, `Templates/Letters` from the parallel routing thread: four always-PRC routes override "when in doubt, CQC"; health concerns go to PRC screening (PRC § 4.2(c)); the referrer hears only receipt and screening (PRC § 4.4); X numbers for items passed elsewhere.
 - **Retention** is the PRC charter's bracketed [seven] years.
 - **Formal role.** The charters name the post "Executive Coordinator of Clinical Excellence." Whether Lindsey holds it formally, and how it fits Ben's CSS operations work, is not addressed here.
-- **Charter sources:** PRC §§ 2.7–2.7.5, 2.9, 2.11, 4.1, 4.3, 4.5, 13.1–13.2, 13.5–13.6, 15.8; CQC § 2.7.
+- **Charter sources:** PRC §§ 2.7–2.7.5, 2.9, 2.11, 4.1, 4.2, 4.4, 13.1–13.2, 13.5–13.6, 15.8; CQC § 2.7.
