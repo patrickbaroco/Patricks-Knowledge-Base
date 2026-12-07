@@ -101,7 +101,7 @@ The routing procedure (§ 8) sets out how people reach the committees. Your part
 - **One committee mailbox.** All letters and replies go through a shared, encrypted committee mailbox that only you, your backup and I can open, never from your own mailbox. Subject lines carry the case number only.
 - **How to reach us.** "How to Reach the Committee Securely" (Template 18) goes with every letter to a clinician and to everyone who raises a concern.
 - **Documents from clinicians.** For each case where a clinician needs to send documents, you create a private folder on the Teams site that only that clinician can see. Anything that arrives you move into the case file the same day, confirm receipt with Template 17A, and close the folder when the case closes.
-- **Charts are pointed to, not copied.** People identify a chart by resident and date of service, and the reader opens it in Athena. No chart text, screenshots or exports in emails or forms.
+- **Charts are pointed to in emails and letters.** People identify a chart by resident and date of service, and the reader opens it in Athena. When a review needs part of a chart, it's saved in the case folder on the Teams site, never in email. Nothing from the committees ever goes into the chart.
 - **Meetings.** Teams meetings about cases run from the committee account with chat and recording off. The one exception is a hearing, which is recorded. Nothing about a case goes by text message, Teams chat or personal email.
 
 ---

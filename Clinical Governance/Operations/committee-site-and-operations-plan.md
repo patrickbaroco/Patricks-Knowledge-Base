@@ -100,7 +100,7 @@ A recused member is removed from that folder's access list on the day the recusa
 
 | Jeff's point | How the site meets it |
 |---|---|
-| 1. Never mix with personnel, credentialing or medical records | Separate site with its own member list; nothing linked or copied to HR, credentialing or Athena; charts referenced by resident and date, never copied (procedure § 8.3) |
+| 1. Never mix with personnel, credentialing or medical records | Separate site with its own member list; nothing goes from the site into HR, credentialing or Athena; chart excerpts a review needs are saved in the case folder, and correspondence refers to charts by resident and date (procedure § 8.3) |
 | 2. One dedicated repository: private Teams site, no guests, sensitivity labels, audit logging, encrypted, separate from HR and the EHR | One Team, hidden, guest access off, sharing limited to people inside Eventus. A site label locks those settings so they can't be loosened by accident. Files are encrypted at rest by Microsoft, and the file label adds encryption tied to the committee's member list. Audit logging on |
 | 2. File names may include the patient's name | We use case numbers only, and names live in the case key (Template 00, procedure § 7.2). This is stricter than Jeff allows; it needs his agreement, not his permission |
 | 3. Need-to-know access; disable printing, downloading, forwarding | Room and folder access lists (section 3); file label that blocks print, save-as, copy and forward; a site setting that allows viewing in the browser only (section 6 on licensing) |
@@ -151,7 +151,7 @@ The Chair or designated member reads the concern and the charts in Athena and wr
 
 - **Invites come from the committee mailbox's calendar** and say only "CQC meeting" or "PRC meeting." No agenda in the invite.
 - **The meeting is held in the committee's own room** (a channel meeting in PRC Cases or CQC Protected), so only room members can join.
-- **Meeting options:** chat off, recording off, lobby on, only organizers present. If Eventus has Teams Premium, a "Committee Meeting" label also adds a watermark and blocks copying.
+- **Meeting options:** chat off, recording off, lobby on for anyone not invited. Everyone in the meeting can speak, use their camera and share their screen. If Eventus has Teams Premium, a "Committee Meeting" label also adds a watermark and blocks copying.
 - **Documents are shown from the site,** not attached to the invite or sent beforehand. Members open the agenda (Template 07) from the room.
 - **A recused member** is admitted only for the items they are not recused from. Lindsey notes the times they leave and return.
 - **Minutes** are drafted by Lindsey in the room on Template 07 within [five] business days, certified by Patrick, and filed. A decision on a matter is also saved as an extract into that case's 05 Decision folder.
@@ -255,7 +255,7 @@ The analytics function produces the figures from chart data; the per-clinician f
 ## Open items
 
 - 2026-12-05: Drafted for Patrick from Jeff Wells's 12/4 email, the routing procedure (§§ 7–8), Lindsey's duties and Templates 00, 02, 07 and 14. Microsoft features checked against Microsoft's documentation as of December 2026.
-- Which Microsoft 365 licenses Eventus holds (section 6). IT to answer.
+- 2026-12-07: The IT request now asks for outcomes only, and licensing and workarounds are left to IT (Patrick). Section 6 stays as background on where IT may need a workaround.
 - Whether Jeff agrees that case numbers replace patient names in file names (section 4).
 - Bracketed periods: minutes within [five] business days; reminders [three] business days before a date; quarterly small-number threshold [five]; others from the charters.
 - Where the CQC's open record lives: an existing Clinical Excellence site, or a new one.
