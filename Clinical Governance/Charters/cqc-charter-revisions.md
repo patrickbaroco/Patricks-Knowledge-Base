@@ -466,3 +466,7 @@ Pre-revision copy: `_archive/cqc-charter-draft-2026-12-06-before-concerns-receiv
 ## 2026-12-07 — clinical training (§ 7.9)
 
 **New § 7.9 Clinical training**, at Patrick's direction: the Committee approves the clinical content of the Entity's clinical training and decides which clinical training is scheduled on the clinical education calendar and when; the responsible function (today the learning and training team) keeps the calendar and runs registration, logistics, delivery and the learning platform. Conformed: § 2.6(c) (education keeps the calendar), § 3.1(j). Also reflected in decision 2 on the decision sheet, How It Works, and the CQC member guide. Added at the end of Article VII so no section renumbers.
+
+## 2026-12-08 — clinical training scope (§ 7.9), after Ben Wanamaker's review
+
+**§ 7.9 now reaches only formal clinical training on the enterprise education calendar**, at Patrick's direction. Ben asked whether on-the-job teaching would need committee approval. Added: the section reaches only formal training on that calendar; clinical teaching in the course of practice, including on-the-job instruction, mentoring, precepting and in-services, is not scheduled by the Committee and does not need its approval (worded so that such teaching is still clinical training, at Patrick's direction). "Clinical education calendar" became "enterprise education calendar" in §§ 2.6(c), 3.1(j) and 7.9. Conformed: decision 2 on the decision sheet, How It Works (B1), the CQC member guide. No section renumbers.

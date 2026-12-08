@@ -48,7 +48,7 @@
 
 - (a) **Analytics.** Tracks organization-wide performance, reports it on the cadence the Committee sets, and reports whether interventions moved the measures they targeted.
 - (b) **Enterprise priorities.** Persons the Entity designates bring its enterprise clinical priorities, including those of any accountable care arrangement and of clinical operations. **The annual audit plan under § 3.1(f) states a response to each priority**: a standard that carries it, a standard already in effect that does, or why none does.
-- (c) **Education.** Delivers the education agenda, keeps the education material, delivers support under § 5.5(c)(1) and help under § 7.6, conducts inquiries into shared practice under § 7.5, and keeps the clinical education calendar under § 7.9.
+- (c) **Education.** Delivers the education agenda, keeps the education material, delivers support under § 5.5(c)(1) and help under § 7.6, conducts inquiries into shared practice under § 7.5, and keeps the enterprise education calendar under § 7.9.
 
 **2.7 Coordinator.** The Executive Coordinator of Clinical Excellence ("the Coordinator") serves the Committee, keeps its records, the standards register and the audit register, administers dissemination, and keeps the deadline schedule. **Sections 2.7.1 through 2.7.5 and 2.9 of the PRC Charter apply in full**, read as references to this Committee.
 
@@ -67,7 +67,7 @@
 - (g) recognizes good care by individual Practitioners under § 5.11, and facilities and teams under § 7.5;
 - (h) approves the clinical content of the Entity's clinical policies under § 7.7;
 - (i) reviews concerns about care that reach it outside the audit, under § 7.8; and
-- (j) approves the clinical content of clinical training and decides what is scheduled on the clinical education calendar, under § 7.9.
+- (j) approves the clinical content of clinical training and decides what formal clinical training is scheduled on the enterprise education calendar, under § 7.9.
 
 **3.2 Ownership and execution.** The Chair owns the audit program and may not delegate that ownership. Members, the analytics function and the Coordinator share its execution.
 
@@ -316,7 +316,7 @@ An observation corrected before the look is conducted does not stand, and where 
 
 The reviewer takes no further part in the matter at the PRC. **A concern its sender addressed to the PRC goes to the PRC**, and nothing in this section limits §§ 6.6 or 6.7. The concern, the review and any account sent are in the protected record.
 
-**7.9 Clinical training.** **The Committee approves the clinical content of the Entity's clinical training, and decides which clinical training is scheduled on the clinical education calendar and when.** The responsible function keeps the calendar and runs registration, logistics, delivery and the learning platform.
+**7.9 Clinical training.** **The Committee approves the clinical content of the Entity's clinical training, and decides which formal clinical training is scheduled on the enterprise education calendar and when.** The responsible function keeps the calendar and runs registration, logistics, delivery and the learning platform. This section reaches only formal training on that calendar. Clinical teaching in the course of practice, including on-the-job instruction, mentoring, precepting and in-services, is not scheduled by the Committee and does not need its approval.
 
 ---
 

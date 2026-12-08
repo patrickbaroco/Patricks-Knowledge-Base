@@ -23,6 +23,7 @@ def charter(f):
     t=re.sub(r'\n---\s*$','',t).rstrip()+'\n'
     t=t.replace('**[ENTITY LEGAL NAME]**','**Eventus WholeHealth**')
     t=re.sub(r'^\*Draft v0\.1.*\*\n','',t,flags=re.M)
+    t=t.replace('remain to be decided and are listed at the end.','remain to be decided; the decision sheet lists them.')
     t=re.sub(r'^\*Simplified 2026-11-16: the reasons for the rules are in the PRC member guide\. ','*',t,flags=re.M)
     t=t.replace('*Bracketed values are drafting defaults; see "Open items in this draft" at the end.*','*Bracketed values are drafting defaults, confirmed at adoption.*')
     assert 'Open items' not in t and 'Not adopted' not in t, f

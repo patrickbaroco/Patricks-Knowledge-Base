@@ -14,7 +14,7 @@ The Clinical Quality Committee sets the standards of care the group measures its
 
 The Committee has no authority over any individual clinician. Most of what its audits find leads to education or to fixing a system problem. When a finding meets a criterion set out in advance in the Audit Referral Policy, the Committee refers it to the Peer Review Committee, and its involvement in that matter ends. Anyone who reads a chart, in an audit or otherwise, may send a concern about patient safety or the standard of care straight to the Peer Review Committee, whether or not the chart meets an audit standard.
 
-It also looks for good care as well as gaps, and tells clinicians specifically what they did well. It approves the clinical content of Eventus's clinical policies and clinical training, and decides when clinical training is scheduled. The owning functions keep drafting, custody and delivery.
+It also looks for good care as well as gaps, and tells clinicians specifically what they did well. It approves the clinical content of Eventus's clinical policies and clinical training, and decides which formal clinical training the enterprise education calendar offers and when. Everyday teaching, such as on-the-job instruction, mentoring and in-services, is not scheduled by the Committee and does not need its approval. The owning functions keep drafting, custody and delivery.
 
 ## The Peer Review Committee
 
@@ -58,4 +58,4 @@ The CEO launches the structure by signing a one-page authorization. The authoriz
 5. It commits Eventus to defend and indemnify committee members for their good-faith service, and confirms that insurance covers them.
 6. It sets the reporting described above and requires the CEO's approval for any later change to the charters.
 
-Leadership's approval is the decision to proceed; the CEO's signature is the formal adoption. The Chair then appoints the members, and each committee adopts its operating procedures by vote; no procedure can reduce a right the charters give. The Clinical Governance Steering Committee dissolves into the Clinical Quality Committee at that Committee's first meeting, and the current informal peer review process ends when the Peer Review Committee takes its first case.
+Leadership's approval is the decision to proceed; the CEO's signature is the formal adoption. The Chair then appoints the members, and each committee adopts its operating procedures by vote; no procedure can reduce a right the charters give. The Clinical Governance Steering Committee dissolves into the Clinical Quality Committee at that Committee's first meeting, and the current informal peer review process ends when the Peer Review Committee takes its first case. The Clinical Quality Committee is proposed to start January 1, 2027, and the Peer Review Committee February 1.

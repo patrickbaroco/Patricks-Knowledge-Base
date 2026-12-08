@@ -2,7 +2,7 @@
 title: Committee Time and Cost (leadership packet)
 type: packet
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 source: "[[committee-time-and-cost]]"
 ---
 
@@ -20,9 +20,9 @@ source: "[[committee-time-and-cost]]"
 |---|---|---|---|
 | **Paid committee time** | Members paid for committee work: 7 Clinical Quality Committee seats and 7 Peer Review Committee seats | 56–76 | $55,000–79,000 |
 | **Salaried time** | The three chairs, and the psychiatrists on both committees, within their salaried roles | 50–64 | No added cost |
-| **Supporting functions** | Coordinator and alternate, counsel, analytics, IT, education, outside reviewers | Not estimated here | Funded separately |
+| **Supporting functions** | Coordinator and alternate, counsel, analytics, IT, education, outside reviewers | Not estimated here | See "Supporting functions" below |
 
-**A planning allowance of one full admin day a month for each paid member comes to about $107,000 a year.** It is a budgeting allowance, not a measure of capacity: how many reviews it absorbs depends on how cases fall by discipline, on conflicts, and on follow-up demand. It covers members' committee time only. Follow-up chart examinations, monitoring, and the supporting functions listed below are funded separately.
+**A planning allowance of one full admin day a month for each paid member comes to about $107,000 a year.** It is a budgeting allowance, not a measure of capacity: how many reviews it absorbs depends on how cases fall by discipline, on conflicts, and on follow-up demand. It covers members' committee time only. Follow-up chart examinations, monitoring, and the supporting functions listed below are not included.
 
 Physician time is costed at $50,000 a year per weekly day, about $120 an hour. APC time is estimated at $26,500 a year per weekly day, about $64 an hour, from the national median nurse practitioner salary (BLS, May 2025). Eventus compensation figures should replace that estimate.
 
@@ -90,7 +90,7 @@ About 50 to 64 hours a month falls within salaried roles, at no added cost:
 
 ## Supporting functions
 
-**These are not in the figures above.** Each is funded and staffed separately.
+**These are not in the figures above.** Analytics, OCH and the training team support the committees as shared services, prioritized within existing resources, with no separate committee budget.
 - **The committee coordinator and alternate.** The role needs protected time, proposed at 0.4 to 0.5 FTE for the coordinator, with the alternate's time as needed. Hours are measured over the first quarter and reported with the first quarterly report.
 - **Counsel** to the Peer Review Committee.
 - **Analytics**, to produce the clinician-level rates the audit selects from and the quarterly results.

@@ -1,7 +1,7 @@
 ---
 title: Clinical Governance — Index
 type: index
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # Clinical Governance — where things are
@@ -16,7 +16,7 @@ updated: 2026-12-06
 | `Guides/` | The CQC and PRC member guides |
 | `Counsel/` | The privilege memo for Jeff Wells |
 | `Measures/` | The Measure Register, measure specs and data reviews |
-| `Packet/` | What circulates; start with `packet-start-here.md`. The December 2026 leadership packet (charters, CEO path, confidentiality, coordinator, how concerns reach the committees) starts at `leadership-packet-start-here.md`; the coordinator nomination memo sits beside it; its PDFs are in `Packet/Leadership Packet 2026-12/` and in Dropbox `/Clinical Chair/Packet` |
+| `Packet/` | What circulates; start with `packet-start-here.md`. The December 2026 leadership packet (charters, CEO path, confidentiality, coordinator, how concerns reach the committees) starts at `leadership-packet-start-here.md`; the coordinator nomination memo sits beside it; its PDFs are in the dated `Packet/Leadership Packet - <version> (<date>)/` folders, current `simplified v8 (2026-12-08)` (Ben's feedback), and in Dropbox `/Clinical Chair/Packet` |
 | `Reference/` | The peer review and PSO primers |
 | `_archive/` | Superseded documents, under their own names |
 | `_build/` | Scripts that build the Word and PDF exports (`leadership-packet/` builds the December 2026 packet) |

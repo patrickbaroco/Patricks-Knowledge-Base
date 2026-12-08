@@ -2,7 +2,7 @@
 title: Leadership Packet — Decisions and Reading Order (December 2026)
 type: packet
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-08
 audience: Ben Wanamaker, Cary Trainor, Jen Rucci, Jeff Wells
 ---
 
@@ -16,9 +16,9 @@ audience: Ben Wanamaker, Cary Trainor, Jen Rucci, Jeff Wells
 
 **1. Approve the two committees and their authority.** The Clinical Quality Committee sets standards, teaches and audits, and has no authority over any individual. The Peer Review Committee decides, for Eventus, matters of an individual clinician's competence or conduct, including any restriction and any Data Bank report; its signed decisions are Eventus's action. A restriction comes only after written notice and the chance of a hearing, with two exceptions, each imposed by the Chair and two members and resting on no finding: imminent danger to a patient (it lapses in three business days unless ratified, and ends at forty-five days unless a final decision has been made or a hearing is pending or may still be requested), and up to fourteen days while the facts are gathered in an open review (never extended or repeated on the same facts). Approval is the decision to proceed; the CEO's signature on the Authorization adopts both charters, and the CEO may withdraw the authority. *Ben, with Cary and Jen.*
 
-**2. Approve or revise the Clinical Quality Committee's authority over clinical policy and training (CQC Charter §§ 7.7, 7.9).** No clinical policy is adopted, renewed or revised in its clinical content, and no clinical training is scheduled, without the Committee's approval. A policy it does not renew lapses unless [the CMO] extends it for up to [ninety] days. The owning functions keep custody and delivery; administrative policies are outside it. *Ben, Cary, Jen.*
+**2. Approve or revise the Clinical Quality Committee's authority over clinical policy and training (CQC Charter §§ 7.7, 7.9).** The Committee approves the clinical content of clinical policies, and of formal clinical training on the enterprise education calendar, and decides which clinical training the calendar offers and when. Everyday teaching, such as on-the-job instruction, mentoring and in-services, is not scheduled by the Committee and does not need its approval. A policy it does not renew lapses unless [the CMO] extends it for up to [ninety] days. The owning functions keep custody and delivery; administrative policies are outside it. *Ben, Cary, Jen.*
 
-**3. Assign a committee coordinator and an alternate, with protected time.** The role runs intake, records, meetings, deadlines, access and the quarterly report for both committees: 0.4 to 0.5 FTE proposed, reviewed after the first quarter. Analytics and education support are also needed. *Cary, Jen.*
+**3. Assign a committee coordinator and an alternate, with protected time.** The role runs intake, records, meetings, deadlines, access and the quarterly report for both committees: 0.4 to 0.5 FTE proposed, reviewed after the first quarter. Analytics, OCH and the training team support the committees as shared services, with no separate committee budget. *Cary, Jen.*
 
 **4. Ask counsel to settle the legal and confidentiality questions.** The legend, case-number naming, the quarterly report template, the standing handoffs, the restriction and hearing letters, the written confirmation of the Peer Review Committee's formation, the wording on legal protection for committee records, and four bracketed values: what must always come to peer review (PRC § 4.2(a)), when counsel is brought in (§ 15.11.1), routine Data Bank queries (§ 15.12) and records retention. *Jeff, with the Chair.*
 

@@ -10,7 +10,7 @@ I authorize the following on behalf of Eventus WholeHealth ("Eventus"), effectiv
 
 2. **Authority.** The Peer Review Committee decides, on behalf of Eventus, matters concerning the professional competence or conduct of an individual clinician. That includes any action affecting what that clinician may do, and what is reported to the National Practitioner Data Bank and to licensing boards. Its decisions in those matters, signed by the Chair of Clinical Excellence, are the actions of Eventus. The Committee has no authority over staffing, employment, operations or company policy. I take no part in individual cases, and I may withdraw this authority at any time in writing.
 
-3. **Chair and members.** The Chair of Clinical Excellence chairs both committees and appoints their members. No one who holds authority over the employment, compensation or assignment of clinicians sits on the Peer Review Committee or reviews a case.
+3. **Chair and members.** The Chair of Clinical Excellence chairs both committees and appoints their members, who include physicians and advanced practice clinicians. No one who holds authority over the employment, compensation or assignment of clinicians sits on the Peer Review Committee or reviews a case.
 
 4. **Health and fitness.** Questions of a clinician's health, impairment or fitness to practice are referred to Human Resources.
 

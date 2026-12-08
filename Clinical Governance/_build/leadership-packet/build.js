@@ -12,7 +12,7 @@ const css=fs.readFileSync('style.css','utf8');
  for(const f of files){
   const n=f.slice(0,-3), title=fs.readFileSync('md/'+n+'.title','utf8');
   const body=execFileSync('pandoc',['-f','markdown-smart+pipe_tables','-t','html5','md/'+f],{maxBuffer:1e8}).toString().replace(/<colgroup>[\s\S]*?<\/colgroup>/g,'');
-  const html=`<!doctype html><html><head><meta charset="utf-8"><style>${fonts}\n${css}${n.startsWith("02")?"@page{margin:0.6in 0.8in 0.7in} body{font-size:9.8pt;line-height:1.42} h1{font-size:19pt} td{padding:3pt 6pt}":""}</style></head><body>${body}</body></html>`;
+  const html=`<!doctype html><html><head><meta charset="utf-8"><style>${fonts}\n${css}${(n.startsWith("00")||n.startsWith("01"))?"body{line-height:1.44}":""}${n.startsWith("02")?"@page{margin:0.6in 0.8in 0.7in} body{font-size:9.8pt;line-height:1.42} h1{font-size:19pt} td{padding:3pt 6pt}":""}</style></head><body>${body}</body></html>`;
   await pg.setContent(html,{waitUntil:'load'}); await pg.evaluate(()=>document.fonts.ready);
   const esc=title.replace(/&/g,'&amp;').replace(/</g,'&lt;');
   await pg.pdf({path:'out/'+n+'.pdf',format:'Letter',printBackground:true,preferCSSPageSize:true,displayHeaderFooter:true,headerTemplate:'<div></div>',
