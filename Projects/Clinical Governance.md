@@ -16,7 +16,7 @@ related:
   - "[[ACO Clinical Alignment — Sandra Jurani, 2026-09-03]]"
   - "[[Cary Trainor Connect — Clinical Governance, 2026-09-03]]"
   - "[[Ben Wanamaker Read-In — Clinical Governance, 2026-09-21]]"
-last_touched: 2026-12-08
+last_touched: 2026-12-10
 ---
 
 ## Context
@@ -377,3 +377,4 @@ The intellectual groundwork is already done and is substantial: [[medical-peer-r
 - 2026-12-08 (Clinical Chair session): One-page Summary of Changes for v8 written to send alongside the revised attachments: `Packet/leadership-packet-changes-2026-12-08.md`, PDF as `0 - Summary of Changes.pdf` in v8 `To send/` (vault and Dropbox).
 - 2026-12-08 (Clinical Chair session): v8 wording softened (Patrick): decision 2 and How It Works now say the CQC approves the clinical content of formal clinical training on the enterprise education calendar and decides what it offers, and everyday teaching (on-the-job instruction, mentoring, in-services) is not scheduled by the Committee and does not need its approval (Patrick). Shared-services line now reads "Analytics, OCH and the training team support the committees as shared services" (decision 3, Time and Cost, Summary of Changes). Charter § 7.9 unchanged. v8 PDFs replaced in place (same day).
 - 2026-12-08 (Clinical Chair session): CQC § 7.9 last sentence reworded (Patrick: everyday teaching is still clinical training): "This section reaches only formal training on that calendar. Clinical teaching in the course of practice ... is not scheduled by the Committee and does not need its approval." Attachment 4, individual 12 and the Summary of Changes rebuilt in v8.
+- 2026-12-10: Training Summit with Will Sampson. Patrick reports Ben has given an informal thumbs-up on everything (no wet signature yet). Patrick told Will that Matt (behavioral health), Sandy, someone from training and someone from OCH would sit at the CQC table for education planning. **Check against the charter:** education and OCH have been drafted as non-member functions that attend the CQC, and the seat plan is clinicians only, so either they attend as non-members for the education item or the seat plan changes. Detail in [[Clinical Education Overhaul]].

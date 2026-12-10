@@ -5,13 +5,13 @@ aliases:
 status: active
 domain: professional
 started: 2026-09-21
-next_action: "Plan the Q3 2027 unpaid rollout of the diabetes measure: education runway and at least 60 days' notice before Q3, and settle chart count and allowance. Signature Standards continue for Q1 and Q2 2027."
+next_action: "By early next week, ask Barb Pereira and Monica whether the Wed 12/16 seminar should be diabetes or hypertension, and tell Will Sampson so he can announce it. Then: plan the Q3 2027 unpaid rollout of the diabetes measure: education runway and at least 60 days' notice before Q3, and settle chart count and allowance. Signature Standards continue for Q1 and Q2 2027."
 todoist_label: prj-equip
 stakeholders: [Jennifer Rucci, Jaime, Will Sampson]
 related:
   - "[[Clinical Quality Framework]]"
   - "[[Clinical Governance]]"
-last_touched: 2026-12-06
+last_touched: 2026-12-10
 ---
 
 ## Context
@@ -54,3 +54,4 @@ Her 2026-09-15 questions run to the design rather than the principle: the number
 - 2026-10-20: Kelly Anderson, *Connect on EQuIP Signature Standards Measure*. She likes the diabetes quality measure as the replacement for the signature-standards audits. Taken to Josh Gilpatrick 10/22.
 - 2026-10-22: *Psychiatrist Team Mtg*, 2:00. Went well; started brainstorming quality standards for psych in EQuIP. *Discuss 2027 Changes to Signature Standards* with Kelly Anderson and Josh Gilpatrick, 4:00. Went great; Josh thinks there are plenty of patients for the insulin measure. Same morning, Grumet's thread on ACP added to the signature-standards audit without notice.
 - 2026-12-06: Patrick sets the rollout: Signature Standards continue as the EQuIP clinical quality component for Q1 and Q2 2027. In Q3 2027 the new diabetes measure (corrective insulin and diabetes overtreatment) rolls out with no money attached, while physicians audit the Signature Standards. From Q4 2027 the new measure is the paid component. Next action rewritten. Measure register and both specs updated.
+- 2026-12-10: Training Summit with Will Sampson (Wispr Flow, "Coordinating Clinical Education"). The quality-program talk Will had slotted for Patrick at the Wed 12/16 seminar is no longer timely, given the 12/6 rollout schedule (Signature Standards through Q2, measure in Q3 unpaid, paid Q4). Patrick offered diabetes or hypertension instead and will confirm with Barb Pereira and Monica which, then tell Will. Use "corrective insulin," not "sliding scale," in all teaching. Patrick's model for education: comprehensive source material (the diabetes handbook) turned into talks and handouts on demand.
