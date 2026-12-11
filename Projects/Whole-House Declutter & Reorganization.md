@@ -3,7 +3,7 @@ project: Whole-House Declutter & Reorganization
 status: shelved
 domain: personal
 started: 2026-08-08
-next_action: "Shelved 2026-09-08 — tracked, not worked. Revive trigger: work eases (the 9/2 condition). On restart, RESUME Week 1 — the pantry shelves and floor/bulk storage are partially done, not untouched — then keep the Wed 8:00pm anchor. Both Todoist tasks kept, deliberately undated."
+next_action: "Shelved 2026-09-08 — tracked, not worked. Revive trigger: work eases (the 9/2 condition). On restart, RESUME Week 1 — the pantry shelves and floor/bulk storage are partially done, not untouched — then keep the Wed 8:00pm anchor. Both Todoist tasks archived (completed) in the 2026-12-11 reset; restore by ID from _Archive/2026-12 governance/Todoist snapshot 2026-12-11.md on revival."
 todoist_label: "prj-declutter"
 stakeholders: [Allison]
 related: ["Whole-House Declutter - Room Checklist", "Whole-House Declutter - Paper Retention Reference", "Whole-House Declutter - Decision Rules Cheat Sheet", "Whole-House Declutter - Schedule"]

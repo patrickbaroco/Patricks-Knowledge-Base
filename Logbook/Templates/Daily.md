@@ -3,16 +3,6 @@
 **Where**
 
 
-**Today's focus**
-
-
-**Tasks**
-_Completed_
-- 
-
-_Left open_
-- 
-
 **Work**
 
 
@@ -27,11 +17,3 @@ _Left open_
 
 **Inbox**
 - 
-
-**Outcome**
-
-
-**Tomorrow's top 3**
-1. 
-2. 
-3. 

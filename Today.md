@@ -3,11 +3,11 @@ type: dashboard
 cssclasses:
   - today-dash
 about: >-
-  Daily dashboard. Opens on startup (Homepage plugin). Order: header and capture bar, top 3, schedule and brief,
-  tasks due today and the next three days, projects, overdue, forecasts and fishing, news, For Claude.
+  Daily dashboard. Opens on startup (Homepage plugin). Order: header and capture bar, today's plan (the authoritative daily plan, rewritten by the 2026-12-11 planner),
+  tasks due today and the next three days, overdue, forecasts and fishing, news, For Claude.
   The news section reads Logbook/News Brief.md, rewritten each morning by its own Claude task.
   The capture bar appends to today's daily note (creating it from Logbook/Templates/Daily if needed) or to
-  Logbook/For Claude. Top 3 is the Todoist label @top3, applied at the end-of-day review.
+  Logbook/For Claude. The @top3 section and the project staleness section were removed 2026-12-11 (originals archived).
   The brief is rewritten each morning by Claude into Logbook/Today Brief.md.
   Todoist blocks are live through the Todoist Sync plugin. Do not hand-edit the query blocks.
 ---
@@ -128,56 +128,7 @@ input.addEventListener("keydown", (e) => {
 });
 ```
 
-## Today's top 3
-
-```todoist
-name: "Top 3"
-filter: "@top3"
-autorefresh: 300
-sorting:
-  - priority
-show:
-  - due
-  - project
-view:
-  noTasksMessage: "No @top3 tasks. They're tagged at the end-of-day review."
-```
-
-```dataviewjs
-// The written record of the top 3 lives in the previous daily note; carried Inbox comes from there too.
-const iso = dv.date("today").toFormat("yyyy-MM-dd");
-const prior = dv.pages('"Logbook/Daily"')
-  .where(p => /^\d{4}-\d{2}-\d{2}/.test(p.file.name) && p.file.name.slice(0, 10) < iso)
-  .sort(p => p.file.name, "desc");
-
-const section = (text, heading) => {
-  const re = new RegExp(`\\*\\*${heading}\\*\\*[ \\t]*\\n([\\s\\S]*?)(?=\\n\\*\\*[^*\\n]+\\*\\*[ \\t]*\\n|$)`);
-  const m = text.match(re);
-  return m ? m[1] : "";
-};
-const isPlaceholder = (t) => !t || /^_.*_$/.test(t) || /^(nothing( logged)?|none)\.?$/i.test(t);
-
-if (prior.length) {
-  const src = prior[0];
-  const text = await dv.io.load(src.file.path);
-  const top = section(text, "Tomorrow[’']s top 3").split("\n")
-    .map(l => l.match(/^\s*\d+\.\s+(.+)$/)).filter(Boolean).map(m => m[1].trim()).filter(t => !isPlaceholder(t));
-  const inbox = section(text, "Inbox").split("\n")
-    .map(l => l.match(/^\s*-\s+(.+)$/)).filter(Boolean).map(m => m[1].trim()).filter(t => !isPlaceholder(t));
-
-  const out = [];
-  if (top.length) {
-    out.push(`> [!note]- As written in ${src.file.name}\n` + top.map((t, i) => `> ${i + 1}. ${t}`).join("\n"));
-  }
-  if (inbox.length) {
-    out.push(`> [!inbox]- Carried Inbox (${inbox.length})\n` + inbox.map(t => `> - ${t}`).join("\n"));
-  }
-  if (out.length) dv.paragraph(out.join("\n\n"));
-  dv.paragraph(`<small>${top.length ? "Written" : "No top 3 written"} in [[${src.file.path}|${src.file.name}]]. Change the three by moving the @top3 label in Todoist.</small>`);
-}
-```
-
-## Schedule and brief
+## Today's plan
 
 ```dataviewjs
 // ---------- Today's brief: the day drawn as terrain, then what needs you ----------
@@ -316,7 +267,7 @@ if (!file) {
       c.createEl("p", { text: String(a.text ?? "") });
     }
 
-    for (const name of ["Needs attention", "Resolved", "For Claude"]) {
+    for (const name of ["Plan", "Decisions", "Needs attention", "Resolved", "For Claude"]) {
       const v = parts[name];
       if (!v || (name === "Resolved" && /^nothing/i.test(v))) continue;
       dv.el("p", name, { cls: "bd-h" });
@@ -359,71 +310,6 @@ show:
   - project
 view:
   noTasksMessage: "Nothing scheduled in the next three days."
-```
-
-## Projects
-
-```dataviewjs
-// One list: each active project's next_action with its quiet flag, gated projects after.
-// Merges the former "Next by project" and "Project pulse" (2026-10-05). Same rules:
-// cadence: untracked is never flagged; gated_until suppresses flags until the gate date,
-// then the quiet clock starts from it; activity = latest mtime of the note and its `related` notes.
-const compact = (s) => {
-  s = String(s ?? "").trim();
-  const abbrev = /(?:\b(?:Dr|Mr|Mrs|Ms|St|vs|No|e\.g|i\.e|approx))$/;
-  const re = /[.!?](\*{0,2})(?=\s|$)/g;
-  let m, cut = s.length;
-  while ((m = re.exec(s)) !== null) {
-    if (m.index < 25 || abbrev.test(s.slice(0, m.index))) continue;
-    cut = m.index + 1 + m[1].length;
-    break;
-  }
-  if (cut > 200) cut = s.lastIndexOf(" ", 200);
-  let out = s.slice(0, cut).replace(/[\s,;:—·]+$/, "");
-  if (((out.match(/\*\*/g) || []).length) % 2) out += "**";
-  if (((out.match(/`/g) || []).length) % 2) out += "`";
-  return out + (cut < s.length ? " …" : "");
-};
-
-const todayD = dv.date("today");
-const nowMs = dv.date("now").valueOf();
-const all = dv.pages('"Projects"').where(p => !p.file.name.startsWith("_"));
-const active = all.where(p => p.status === "active");
-const waiting = all.where(p => p.status === "waiting" || p.status === "blocked").length;
-
-const rows = [], gated = [];
-let untracked = 0;
-for (const p of active) {
-  if (p.cadence === "untracked") { untracked++; continue; }
-  const gate = p.gated_until ? dv.date(p.gated_until) : null;
-  if (gate && gate.valueOf() >= todayD.valueOf()) { gated.push({ p, gate }); continue; }
-  const mt = [p.file.mtime];
-  if (gate) mt.push(gate);
-  if (p.related) {
-    for (const r of (Array.isArray(p.related) ? p.related : [p.related])) {
-      const name = (r && r.path) ? r.path : String(r).replace(/\[\[|\]\]/g, "").split("|")[0];
-      const rp = dv.page(name);
-      if (rp && rp.file) mt.push(rp.file.mtime);
-    }
-  }
-  const last = mt.reduce((a, b) => (a.valueOf() > b.valueOf() ? a : b));
-  const days = Math.floor((nowMs - last.valueOf()) / 86400000);
-  rows.push({ p, days, flag: days >= 7 ? "🔴" : days >= 4 ? "🟡" : "🟢" });
-}
-
-const quiet = rows.filter(r => r.days >= 4).sort((a, b) => b.days - a.days);
-const moving = rows.filter(r => r.days < 4).sort((a, b) => a.p.file.name.localeCompare(b.p.file.name));
-const next = (p) => compact(p.next_action) || "*no next action*";
-
-dv.paragraph(`🟢 ${moving.length} moving · 🟡/🔴 ${quiet.length} quiet · 🚦 ${gated.length} gated · ⏳ ${waiting} waiting · ⏸️ ${untracked} untracked`);
-const lines = [
-  ...quiet.map(r => `- ${r.flag} ${r.p.file.link} · ${r.days}d quiet · ${next(r.p)}`),
-  ...moving.map(r => `- ${r.flag} ${r.p.file.link} · ${next(r.p)}`),
-  ...gated.sort((a, b) => a.gate.valueOf() - b.gate.valueOf())
-    .map(({ p, gate }) => `- 🚦 ${p.file.link} · until ${gate.toFormat("ccc MMM d")}${p.gate ? " · " + compact(p.gate) : ""}`),
-];
-dv.paragraph(lines.length ? lines.join("\n") : "*No active projects.*");
-dv.paragraph("<small>File activity only. Home MOC's per-project exceptions (e.g. Insulin reviewed weekly with no task) still apply; the full check is in [[Projects/_Projects Dashboard|Projects Dashboard]].</small>");
 ```
 
 ## Overdue
