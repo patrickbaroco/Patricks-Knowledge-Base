@@ -267,7 +267,7 @@ if (!file) {
       c.createEl("p", { text: String(a.text ?? "") });
     }
 
-    for (const name of ["Plan", "Decisions", "Needs attention", "Resolved", "For Claude"]) {
+    for (const name of ["Objective", "Plan", "Decisions", "Not today", "Needs attention", "Resolved", "Worth talking about", "For Claude"]) {
       const v = parts[name];
       if (!v || (name === "Resolved" && /^nothing/i.test(v))) continue;
       dv.el("p", name, { cls: "bd-h" });

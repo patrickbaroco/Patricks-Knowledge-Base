@@ -21,11 +21,31 @@ Paused tasks are never deleted automatically. The sunset review lists them once 
 | Daily logbook task snapshot | trig_01MXGipEKHqjh3eMHYf8wj8f | 8:00pm daily | Wrote Todoist completions into the daily note, creating empty notes | Created empty daily notes; Todoist history is queryable | Sunday Handoff reads Todoist activity directly |
 | Logbook backfill check | trig_01VXqHrVNJLd8X83AqiRiqQh | Thu and Sun 6:00pm (UTC cron `0 22 * * 0,4`) | Hunted for empty dailies and asked Patrick to backfill | Existed to collect backfill debt; last run abandoned | Nothing; missed days create no backlog |
 | Week Ahead handoff watcher | trig_01HbVgFUrXi2b1UGSQfQyJhz | 6:00am daily | Reconciled a provisional Week Ahead once a late Handoff landed | The Handoff is now written unattended before the Week Ahead | Sunday Week Ahead task |
-| RLR episode handbook scan | trig_01QDKx8VzptrYNCQY4k5iUxt | Mon 3:00am | Weekly report of RLR pearls that map to Handbook chapters | A weekly report nobody was asked to act on | Friday intellectual session reads recent RLR episodes directly, optionally |
 
 ## Status on 2026-12-11
 
 - Paused by Claude: Evening check-in, Daily logbook task snapshot, Logbook backfill check, Week Ahead handoff watcher.
-- Needs Patrick: Heartbeat and Morning brief (HTML) belong to the morning-brief Check-ins channel and can only be switched off at claude.ai/messages, Settings, Notifications (on a computer). The RLR scan is bound to its own session; switch it off from its row in the app's scheduled tasks.
+- Paused by Patrick: Heartbeat and Morning brief (HTML), by turning Check-ins off at claude.ai/messages, Settings, Notifications. Turn Check-ins back on to restore both.
+- Kept by Patrick's decision: the RLR episode handbook scan (trig_01QDKx8VzptrYNCQY4k5iUxt).
 
 The RLR episode notes, the Curbsiders notes and the LTC Handbook itself are untouched.
+
+## Replaced on 2026-12-11 (old task paused with its prompt intact; new task created beside it)
+
+To roll back one of these: pause the new task and re-enable the old one.
+
+| Old task (paused) | Old ID | New task | New ID |
+|---|---|---|---|
+| Obsidian morning brief | trig_01S8dzfDDkavxs99Hohwcyai | Daily planner (morning plan) | trig_015oYay5YjX3A6Yw5GkiCCyV |
+| Car brief and voice sync | trig_01NSqLawAjnCB7H7RC7inRYS | Car plan and voice sync | trig_01CFRHjS5HJNJ1sxkgZZMiPc |
+| Week Ahead — Sunday evening | trig_01EHAWrSYifCKtWahfJBcLea | Sunday Handoff and Week Ahead | trig_01KM72dtEW6wxje6gYgUFUXZ |
+| Apple Card receipts and subscription watch | trig_011YhF2K34UhvJqd4QAETxvy | Apple Card watch (renewals and unusual charges) | trig_01FrKmGVKACSw9ryj7Jxp4sU |
+| Daily Gmail triage | trig_01S57uPaRfmC2ZkUpRQ4YYts | Gmail triage (morning and midday) | trig_01KeLw8tS14VE6AEP7MMVxm1 |
+
+Untouched and still running: Daily spending + cash check, Household allowance app refresh, Sunday finance review, Logbook email intake, RLR episode handbook scan, South River daily forecast, Mossy Creek Monday and Tuesday runs. Morning news brief and Weekly recipe review were edited in place (below).
+
+## Edited in place on 2026-12-11 (small changes; old wording kept here)
+
+- Weekly recipe review (trig_01PJAuLaDLHwexCjfvrPeKHL): removed "Ask which ones he saved — his picks are the calibration signal for tuning future runs." Calibration is now written only if Patrick volunteers his picks.
+- Morning news brief (trig_01X6S6C73ERkpurAsZHadBai): added a seventh beat, "Worth a look" (up to 2 lighter, less obvious items, 7-day window); the note's cap rose from about 750 to about 850 words. Removing that beat restores the old behavior.
+- Sunday Handoff and Week Ahead: gained a monthly sunset check that proposes at most one pause as a Monday decision and never changes a task itself.
