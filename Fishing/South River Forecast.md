@@ -2,11 +2,11 @@
 type: river-forecast
 topic: fishing
 river: South River (Shenandoah basin; Greenville to Waynesboro to Port Republic)
-forecast_date: 2026-12-11
-generated: 2026-12-11T05:48
+forecast_date: 2026-12-12
+generated: 2026-12-12T05:50
 primary_gauge: WAYV2 (USGS 01626000, South River near Waynesboro)
-flow_cfs: 125
-stage_ft: 2.91
+flow_cfs: 109
+stage_ft: 2.84
 mossy_creek_note: "[[Fishing/Forecasts/2026-12-07]]"
 about: >-
   Rewritten every morning by a Claude scheduled task and read by Today.md. Combines the NOAA river gauges,
@@ -24,43 +24,43 @@ Rewritten each morning. The Now, Today, Tomorrow and Weekend headings are read b
 
 ## Now
 
-The Waynesboro gauge (WAYV2) read 125 cfs and 2.91 ft at 5:15am, down from 140 cfs yesterday and 151 cfs on Wednesday, and a little above the 118 cfs it read at this hour a week ago. Dooms and Harriston are still falling, to 168 and 220 cfs, and the river is running right on the NWS forecast, which holds it near 2.9 ft and 123 cfs through Friday evening before it eases to 2.8 ft and 100 cfs from early Saturday. The water should be low and clear, and after nights in the 20s and highs around 50° it will be cold, so trout will be sluggish early and most active from late morning into mid-afternoon.
+The Waynesboro gauge (WAYV2) read 109 cfs and 2.84 ft at 4:15am, down from 125 cfs yesterday and a little below the 121 cfs it read a week ago, and Dooms and Harriston keep easing, to 145 and 195 cfs. The NWS forecast holds the river near 2.8 ft and 100 cfs through Sunday night before Monday's rain begins to lift it. The water should be low and very clear, and after nights in the 20s and highs near 50° it will be cold, so trout will be slow early and most active from late morning into mid-afternoon.
 
 ## Today
 
-Friday is mostly cloudy and breezy with a high of 51°, a west-northwest wind around 13 mph gusting to 30 mph, and no rain expected. The wind will make casting and light presentations hard, so look for sheltered stretches of the Waynesboro catch-and-release section and drift a weighted nymph rig, such as a small Pheasant Tail or Copper John under a bright attractor, through the deeper runs in the middle of the day.
+Saturday is sunny to partly cloudy with a high of 50°, a light south-southwest wind and no rain. With low, clear water under bright sun, fish the catch-and-release water in Waynesboro with long leaders and fine tippet, drifting small nymphs such as a Pheasant Tail or Copper John through the deeper, shaded runs during the warmest hours.
 
 ## Tomorrow
 
-Saturday is sunny to partly cloudy at 50° with a light south-southwest wind after a clear night near 25°. The river should be near 100 cfs and very clear under bright sun, so the fish will be wary: use long leaders and fine tippet, fish small nymphs in the deeper, shaded runs and pools, and plan on the warmest part of the day, from late morning through mid-afternoon.
+Sunday reaches 55° with a mix of clouds and sun and a light south wind, and rain holds off until late at night. The river should still be near 100 cfs and clear, and the extra cloud and warmth make the afternoon the better window of the weekend, with a chance of a few blue-winged olives on the slower pools; a bright attractor nymph under an indicator remains the dependable rig.
 
 ## Weekend
 
-Saturday, December 12, is sunny to partly cloudy at 50°, and Sunday, December 13, reaches 55° with a mix of clouds and sun and a light south wind, with rain holding off until late Sunday night. The river should stay low and clear both days, near 100 cfs on the NWS forecast, so Saturday calls for a careful approach with small flies, and Sunday afternoon, the warmest and cloudier of the two, is the better window ahead of the rain and the more likely time for a few blue-winged olives.
+Next Saturday, December 19, is sunny at 47° after a night in the upper 20s, and Sunday, December 20, turns cloudy with light afternoon rain, about 0.1 in, and more, about 0.35 in, that night. If Monday's storm brings a moderate rise, the river should be falling and clearing by Saturday, which looks like the better of the two days; Sunday afternoon is fishable but could start to color up late.
 
 ## Next rain
 
-The next meaningful rain starts late Sunday night, December 13, with about 0.23 in, followed by about 1.14 in on Monday, December 14, when AccuWeather notes possible flooding in low-lying and poorly drained areas, and about 0.16 in with evening thunderstorms Monday night, roughly 1.5 in in all. The ground is still damp from the late-November storm and last weekend's rain, so expect a real rise and muddy water Monday and into Tuesday; the NWS forecast ends Sunday morning and does not yet cover the storm, so the size of the rise is uncertain. Wednesday, December 16, dry and sunny at 47°, is the first day likely to fish, by afternoon if the rise is modest; Thursday, December 17, brings only a passing shower and a light rain and snow mix that night, so Friday and Saturday, December 18 and 19, both dry and mostly sunny in the mid-40s, look like the best days as the water falls and clears.
+The next meaningful rain starts late Sunday night with about 0.18 in and continues through Monday, December 14, with about 0.95 in by day, when AccuWeather notes possible flooding in low-lying and poorly drained areas, and about 0.16 in with evening thunderstorms Monday night, roughly 1.3 in in all. The NWS forecast shows only the start of it, a rise to 3.0 ft and 148 cfs by 7am Monday, so the size of the full rise is uncertain, but with the ground still damp from recent storms expect higher, muddy water Monday and into Tuesday. Wednesday, December 16, sunny and cooler at 45°, is the first day likely to fish as the water drops; Thursday brings only a passing afternoon shower, so Friday and Saturday, December 18 and 19, both dry and mostly sunny in the upper 40s, look like the best days as the river falls and clears.
 
 ## Gauges
 
 | Gauge | Location | Stage | Flow | Reading (ET) |
 |---|---|---|---|---|
-| BCSV2 | Back Creek at Sherando (tributary) | 3.70 ft | n/a | Dec 11, 5:15am |
-| WAYV2 | South River near Waynesboro, Lyndhurst Rd (USGS 01626000) | 2.91 ft | 125 cfs | Dec 11, 5:15am |
-| SRLV2 | South River at Lyndhurst Rd, Waynesboro | 2.95 ft | n/a | Dec 11, 5:00am |
-| DOOV2 | South River near Dooms (USGS 01626850) | 2.62 ft | 168 cfs | Dec 11, 4:45am |
-| HARV2 | South River at Harriston (USGS 01627500) | 2.62 ft | 220 cfs | Dec 11, 4:45am |
+| BCSV2 | Back Creek at Sherando (tributary) | 3.64 ft | n/a | Dec 12, 5:15am |
+| WAYV2 | South River near Waynesboro, Lyndhurst Rd (USGS 01626000) | 2.84 ft | 109 cfs | Dec 12, 4:15am |
+| SRLV2 | South River at Lyndhurst Rd, Waynesboro | 2.84 ft | n/a | Dec 12, 5:15am |
+| DOOV2 | South River near Dooms (USGS 01626850) | 2.52 ft | 145 cfs | Dec 12, 4:45am |
+| HARV2 | South River at Harriston (USGS 01627500) | 2.55 ft | 195 cfs | Dec 12, 4:45am |
 
-NWS forecast for WAYV2: issued Dec 10 at 8:58am, running from 1pm Dec 10 to 7am Dec 13; its high is 2.9 ft and 123 cfs, held from the start through 7pm Friday, after which it eases to 2.8 ft and 100 cfs from 1am Saturday and ends there at 7am Sunday. The river is running on this forecast this morning.
+NWS forecast for WAYV2: issued Dec 11 at 9:25am, running from 1pm Dec 11 to 7am Dec 14; it holds 2.8 ft and 100 cfs from 1am Saturday through 1am Monday, then ends at its peak of 3.0 ft and 148 cfs at 7am Monday as the rain arrives.
 
 ## Regional (Mossy Creek)
 
-- From the week of Dec 7 note (blog post only); the next post is due Monday, December 14. Last Sunday night's rain added a half inch to an inch across the valley after the Thanksgiving nor'easter's 3 to 5 inches, and rivers statewide were at or above normal, with the high ones expected to fall through the week.
-- Stocking: no South River stocking listed in the last two weeks. DWR's list, read this morning with entries through December 10, shows Back Creek (National Forest water) in Augusta County on December 4 with rainbow, brown and brook trout, the South River tributary at Sherando, and nothing for Waynesboro; the Mossy Creek post has no stocking news.
-- Valley water, Monday afternoon: North River near Burketown 357 cfs, Middle River near Grottoes 423 cfs, South Fork Shenandoah near Luray 827 cfs and North Fork at Cootes Store 170 cfs. The shop pointed to later this week for the bigger rivers, with musky best once they settle to slightly off-color water; Monday's rain will likely push them back up.
-- For trout: delayed harvest and stocked water should fish well to bright subsurface flies and attractor patterns, and stocked fish may have spread into newly wetted edges. Brook trout are on nymphs such as small Pheasant Tails, Copper Johns and a size 16 blue Psycho Prince, with dries on warmer afternoons.
-- Spring creeks are decent: browns have finished spawning, Mossy Creek is off color with its vegetation died back and fishing to small streamers and nymphs, and blue-winged olives are possible on warm, overcast afternoons.
+- From the week of Dec 7 note (blog post only); the next post is due Monday, December 14. Rain on Sunday night, December 6, added a half inch to an inch across the valley after the Thanksgiving nor'easter's 3 to 5 inches, and rivers statewide were at or above normal, with the high ones expected to fall through the week.
+- Stocking: no South River stocking listed in the last two weeks. DWR's list, with entries through December 10, shows Back Creek (National Forest water) in Augusta County on December 4 with rainbow, brown and brook trout, and nothing for Waynesboro; the Mossy Creek post has no stocking news.
+- Valley water, Monday afternoon: North River near Burketown 357 cfs, Middle River near Grottoes 423 cfs, South Fork Shenandoah near Luray 827 cfs and North Fork at Cootes Store 170 cfs. The shop pointed to later in the week for the bigger rivers, with musky best in slightly off-color water; Monday's storm will likely push them back up.
+- For trout: delayed harvest and stocked water should fish well to bright subsurface flies and attractor patterns. Brook trout are on nymphs such as small Pheasant Tails, Copper Johns and a size 16 blue Psycho Prince, with dries on warmer afternoons.
+- Spring creeks are decent: browns have finished spawning, Mossy Creek is fishing to small streamers and nymphs, and blue-winged olives are possible on warm, overcast afternoons.
 
 ## Water and rules
 
@@ -75,7 +75,6 @@ NWS forecast for WAYV2: issued Dec 10 at 8:58am, running from 1pm Dec 10 to 7am 
 
 | Date | WAYV2 cfs | WAYV2 ft | DOOV2 cfs | HARV2 cfs | Rain (Waynesboro, forecast) |
 |---|---|---|---|---|---|
-| 2026-11-21 | 22 | 2.32 | 41 | 57 | 0.00 in |
 | 2026-11-22 | 24 | 2.34 | 44 | 57 | 0.06 in |
 | 2026-11-23 | 23 | 2.33 | 44 | 59 | 0.00 in |
 | 2026-11-24 | 23 | 2.33 | 41 | 57 | 0.00 in |
@@ -96,7 +95,8 @@ NWS forecast for WAYV2: issued Dec 10 at 8:58am, running from 1pm Dec 10 to 7am 
 | 2026-12-09 | 151 | 3.01 | 202 | 258 | 0.00 in |
 | 2026-12-10 | 140 | 2.97 | 182 | 234 | 0.08 in |
 | 2026-12-11 | 125 | 2.91 | 168 | 220 | 0.00 in |
+| 2026-12-12 | 109 | 2.84 | 145 | 195 | 0.00 in |
 
 ## Sources
 
-[NOAA NWPS WAYV2](https://water.noaa.gov/gauges/WAYV2) · [DOOV2](https://water.noaa.gov/gauges/DOOV2) · [HARV2](https://water.noaa.gov/gauges/HARV2) · AccuWeather Waynesboro (336235) · [DWR stocking](https://dwr.virginia.gov/fishing/trout-stocking-schedule/) · [DWR South River](https://dwr.virginia.gov/waterbody/south-river/) · [[Fishing/Forecasts/2026-12-07|Mossy Creek, week of Dec 7]]. The regional gauge list, the individual gauge pages and the WAYV2 forecast fetched the usual way again returned stale stored copies from November 29 and 30, so this morning's readings, the WAYV2 forecast and the WAYV2 observation record were read live from the same NOAA API in the browser; all five gauges are current, and USGS's own instantaneous values match for WAYV2, DOOV2 and HARV2. The week-ago figure (118 cfs, 2.88 ft at 5:15am Dec 4) comes from that observation record. The Mossy Creek note is current but was written from the blog post only. No live water temperature is available; the temperature language is estimated from air temperatures.
+[NOAA NWPS WAYV2](https://water.noaa.gov/gauges/WAYV2) · [DOOV2](https://water.noaa.gov/gauges/DOOV2) · [HARV2](https://water.noaa.gov/gauges/HARV2) · AccuWeather Waynesboro (336235) · [DWR stocking](https://dwr.virginia.gov/fishing/trout-stocking-schedule/) · [DWR South River](https://dwr.virginia.gov/waterbody/south-river/) · [[Fishing/Forecasts/2026-12-07|Mossy Creek, week of Dec 7]]. The regional gauge list and WAYV2 forecast fetched the usual way again returned stale stored copies from November 29, so this morning's readings and the WAYV2 forecast were read live from the same NOAA API in the browser; all five gauges are current. The DWR stocking list came from a copy stored yesterday morning, with entries through December 10. The week-ago figure (121 cfs) comes from the flow log. The Mossy Creek note is from the blog post only and is nearly a week old; a new post is due Monday. No live water temperature is available; the temperature language is estimated from air temperatures.
