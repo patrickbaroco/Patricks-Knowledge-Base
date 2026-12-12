@@ -7,9 +7,11 @@ rating: PG-13
 rotten_tomatoes: 93
 runtime_minutes: 134
 family_friendly: true
-watched: false
-date_watched:
-my_rating:
+watched: true
+date_watched: 2026-12-11
+my_rating: 5
 ---
 
 The true story of the 2009 hijacking of a US cargo ship by Somali pirates and the captain who offered himself up to protect his crew.
+
+Directed by [[Paul Greengrass]].
