@@ -14,6 +14,7 @@ about: >-
 
 Add requests as unchecked tasks under this line, e.g. `- [ ] Summarise the three newest papers on antipsychotic deprescribing in LTC`.
 
-- [ ] move the meal plan task to Thursdays per our new routine
 
 ## Done
+- [x] move the meal plan task to Thursdays per our new routine ✅ 2026-12-12
+  - Changed "Plan meals for the week" from every Sunday at 6pm to every Thursday at 6pm; next due Thursday 17 December.

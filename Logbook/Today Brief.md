@@ -48,7 +48,7 @@ about: >-
 The South River is low and very clear near 109 cfs, and [[Fishing/South River Forecast|the river note]] makes Sunday afternoon, 55° under some cloud with a chance of blue-winged olives, the better window of the weekend; Monday's rain should muddy it until about Wednesday.
 
 **For Claude**
-No open requests.
+*9:20am.* Changed "Plan meals for the week" from every Sunday to every Thursday at 6pm; the next one is Thursday 17 December.
 
 **Schedule**
 - Nothing on the calendar today or tomorrow.
