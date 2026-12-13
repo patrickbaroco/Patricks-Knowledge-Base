@@ -5,7 +5,7 @@ status: active
 domain: personal
 topic: gardening
 started: 2026-07-01
-next_action: "Keep the gully seedbed moist until the fescue emerges (expected ~Oct 26 – Nov 2; dry forecast through Oct 27). Then orchard guards Nov 1 and drainfield dormant seeding early-to-mid November. Front deferred to 2027."
+next_action: "All fall seeding done. Winter: decide April cover for the drainfield (see 2026-12-13 log), confirm orchard guards, order gully infill trees + deer tubes, Feb frost-seed clover (orchard alley; optional gully top-up). Front deferred to 2027."
 todoist_label: prj-meadow
 stakeholders: []
 keeps_bees: true
@@ -13,9 +13,9 @@ related:
   - "[[Meadow Timeline]]"
   - "[[Materials Quantities for Meadow Project]]"
   - "[[Gardening MOC]]"
-last_touched: 2026-10-18
-gated_until: 2026-11-01
-gate: "October cluster closed: drainfield Application 2 done 10/4 and 10/8, gully seeded 10/12. Next: orchard guards 2026-11-01, then dormant seeding 2026-11-07."
+last_touched: 2026-12-13
+gated_until: 2027-02-01
+gate: "Fall seeding closed 2026-12-13: drainfield dormant-seeded, gully overseeded. Next cluster: February frost-seeding."
 ---
 
 ## Context
@@ -130,3 +130,6 @@ force a weak meadow onto two shaded zones, treat them as what they already are: 
 - 2026-10-08: **Sprayed the remaining green areas in the drainfield and gully; all the grass is knocked down.** Isaias this weekend rules out seeding the gully by its Oct 10 last date; the medium-term forecast makes Monday afternoon 10/12 or Tuesday morning 10/13 reasonable instead.
 
 - 2026-10-12: **Gully seeded** with the 50/50 Chewings + creeping red fescue blend, the day after Isaias's remnants cleared and one day inside the 10/13 deadline. (Todoist task checked off 10/16; the backfilled 10/12 daily first recorded it as not done and was corrected 10/18.) At ~1,400 ft with mid-October soil cooling and nights in the mid-30s to low 40s, expect emergence at the slow end of the range: **first green ~Oct 26 – Nov 2**, Chewings ahead of the creeping red. The forecast is dry through at least Oct 27, so the seedbed needs daily light watering until emergence; seed that starts to germinate and then dries out is lost. Any seed that does not germinate before the soil drops below ~50°F should hold over and come up in spring as a dormant seeding.
+
+- 2026-12-13: **Fall seeding closed.** **Drainfield dormant-seeded** with Ernst Virginia Gentleman's Mix plus **2 lb of an Albert Lea native wildflower (forb-only) mix**: partridge pea 25%, purple coneflower 15%, Illinois bundleflower 12%, sand coreopsis 8%, purple prairie clover 8%, ox-eye sunflower 5%, long-headed coneflower 4%, common milkweed 3%, pale purple coneflower 2.5%, and smaller shares of swamp milkweed, Canada milk vetch, Maximilian sunflower, black-eyed Susan, golden Alexanders, smooth blue and New England aster, white prairie clover, marsh blazingstar, yellow coneflower, anise hyssop, evening primrose and foxglove beardtongue. That roughly doubles the forb seed: about 7–8 lb/ac of forbs on top of the ~4–5 lb/ac in the Ernst mix, taking the stand from ~24% to nearly half forbs by weight. Expect much heavier June–August bee forage and some 2027 bloom from partridge pea, Susans and coreopsis; the year-one establishment mows still take priority. **April is still uncovered** — nothing new blooms before May. Watch **Maximilian sunflower** (rhizomatous Great Plains species, 8–10 ft) and pull any patches from 2028; several Plains species (long-headed and pale purple coneflower, bundleflower, prairie clovers) may fade over time, and swamp milkweed is unlikely to do much on dry ground. Todoist seeding task closed.
+  **Gully overseeded with 20 lb of Albert Lea Bee Lawn Grass Mix** (lot L179-25-BL10: ~31.4% each creeping red, LS3000 Chewings and hard fescue; 1.85% each self-heal and white Dutch clover) over the 10/12 fescue seeding — ~2 lb/1,000 sq ft, ~6 lb/1,000 sq ft cumulative. Clover delivered is only ~0.37 lb against the ~2 lb planned; frost-seed another 1–2 lb in Feb if the clover layer matters. **Drainfield and gully will be mowed only twice a year** going forward — for the drainfield that starts in 2028, after the 3–4 year-one establishment mows in 2027.
