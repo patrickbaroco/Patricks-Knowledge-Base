@@ -1,26 +1,35 @@
 ---
 type: brief
-brief_date: 2026-12-13
-generated: "2026-12-13T06:10"
+brief_date: 2026-12-14
+generated: "2026-12-14T06:20"
 plan_status: provisional
-headline: "Patrick, today is the last dry day before an inch of rain, so seed the drainfield this morning and fish the South River this afternoon."
-discretionary_hours: 0
+headline: "Patrick, it's a full, rainy Monday: rounds all morning, a one-page inbox outline before 2:30, and your committee names finished by five."
+discretionary_hours: 2.5
 voice_applied: []
-day_start: "07:00"
+day_start: "06:30"
 acts:
-  - label: "7 – 11 AM"
-    until: "11:00"
-    text: "A near-freezing start at 33° that climbs to 50° by eleven, with dry ground for seeding the drainfield."
+  - label: "6:30 AM – 1 PM"
+    until: "13:00"
+    text: "The exercise hour, then rounds through the morning in steady rain."
     motif: "dawn"
-  - label: "11 AM – 4 PM"
-    until: "16:00"
-    text: "The mildest hours of the week, 54 to 57° under intermittent cloud, and the last clear water on the South River."
-    motif: "sun"
-  - label: "4 PM onward"
+  - label: "1 – 3:45 PM"
+    until: "15:45"
+    text: "Notes and a short admin batch, the inbox outline, then the inbox discussion and your 1:1 with Jen."
+    motif: "ridge"
+  - label: "3:45 – 9 PM"
     until: "21:00"
-    text: "Clouds close in after the 4:57 sunset and rain arrives late tonight."
+    text: "Committee names into the shared file, then an open hour and an evening with nothing owed."
     motif: "birds"
-events: []
+events:
+  - {start: "07:00", end: "08:00", weight: 2, title: "Exercise hour"}
+  - {start: "09:00", end: "13:00", weight: 3, title: "Rounds (assumed)"}
+  - {start: "13:00", end: "13:05", weight: 0, title: "Capture"}
+  - {start: "13:05", end: "13:45", weight: 1, title: "Notes and admin batch"}
+  - {start: "13:45", end: "14:30", weight: 2, title: "Focus: inbox outline"}
+  - {start: "14:30", end: "15:00", weight: 1, title: "Inbox Mgmt Policy Discussion"}
+  - {start: "15:00", end: "15:45", weight: 2, title: "1:1 Jen Rucci"}
+  - {start: "15:45", end: "16:45", weight: 2, title: "Objective: committee names"}
+  - {start: "16:45", end: "16:50", weight: 0, title: "Capture"}
 about: >-
   Today's plan, written provisionally every morning by Claude (Daily planner scheduled task) and rendered in
   Today.md, the authoritative daily plan. Refined by the car conversation or any replanning (plan_status becomes
@@ -29,28 +38,60 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Intervals of clouds and sun, a high of 57° and no rain by day; cloudy tonight with rain late (70%, about a tenth of an inch), low 45°.
+**Fishersville.** Rain all day, about 0.7 in with possible flooding in low spots, a high of 56° and a 100% chance; showers in places tonight, low 53°.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Today is partly sunny with a high near 43°; rain moves in mainly after 11pm (90%, a quarter to half an inch), with the temperature rising to 45° by dawn and south gusts to 36 mph. The week brings about another inch of rain Monday, a turn to snow Tuesday afternoon, snow likely Tuesday night and again Thursday night, and highs in the 20s Wednesday through Friday. No NWS hazards are posted.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A Wind Advisory runs until 4pm today, with rain (a half to three quarters of an inch), fog, a high near 51° and southeast gusts to 44 mph; tonight is cloudy, low 36°, with rain likely after 4am. Tuesday turns from rain to snow as the temperature falls to 30° by 5pm, Tuesday night brings 1 to 3 inches of new snow with gusts to 37 mph, and the weekend is mostly sunny, 31° Saturday and 39° Sunday.
 
-**Freezing and snow, 7 days:** Snowshoe: Tuesday night 20°, Wednesday 24°, Wednesday night 19°, Thursday 31°, Thursday night 23°, Friday 28°, Friday night 20°, Saturday 32°. Fishersville: Tuesday night 32°, Wednesday night 20°, Thursday night 31°, Friday night 26°, Saturday night 23°. Snow at Snowshoe: Tuesday 1 to 4pm rain and snow, then snow (60%, little or no accumulation), Tuesday night (70%, likely), Thursday after 1pm (30%), Thursday night (60%, likely), Friday (30%); NWS gives no amounts beyond Tuesday's. Fishersville: a little snow Thursday evening (60%, about 0.2 in).
+**Freezing and snow, 7 days:** Snowshoe: Tuesday evening 30°, Tuesday night 20°, Wednesday 24°, Wednesday night 19°, Thursday night 24°, Friday 28°, Friday night 21°, Saturday 31°, Saturday night 23°. Fishersville: Tuesday night 31°, Wednesday night 20°, Thursday night 30°, Friday night 26°, Saturday night 26°, Sunday night 29°, Monday night 32°. Snow at Snowshoe: Tuesday afternoon (little or no accumulation), Tuesday night (70%, 1 to 3 in), Wednesday morning (30%), Thursday night (50%). Fishersville: a 25% chance of a little snow or ice Tuesday night, no accumulation.
 
 ## Today
 
+**Objective**
+**Put the quality and peer review committee names into the shared file.**
+They are due tomorrow, and HR's addendums before Christmas wait on them; test the open seats with Jen at 3:00 first.
+
+**Plan**
+About 2.5 hours of discretionary time; 1 held open. A heavy day; with no screenshot this week I've assumed rounds 9:00 to 1:00, as on recent Mondays.
+- 7:00–8:00 · Exercise hour
+- 9:00–1:00 · Rounds (assumed; tell me if today is lighter)
+- 1:00–1:05 · Capture: anything from rounds worth keeping
+- 1:05–1:45 · Notes and admin batch: confirm the hypertension topic with Will, the hospice recerts and CTIs
+- 1:45–2:30 · Focus: a one-page inbox expectations outline from what 11/30 agreed
+- 2:30–3:00 · Inbox Mgmt Policy Discussion
+- 3:00–3:45 · 1:1 Jen Rucci
+- 3:45–4:45 · Objective: committee names into the shared file
+- 4:45–4:50 · Capture: the inbox decisions and Jen's asks
+- 4:50–5:50 · Open
+
+No walk today: rain runs from dawn past dark.
+
+**Decisions**
+1. Make the committee launch and the inbox expectations policy this week's two priorities, with Friday morning protected? *Recommend:* yes, because both have dates this week.
+2. Let the LTC RFI deadline pass Friday and shelve [[LTC Reform RFI]]? *Recommend:* yes, because nothing has moved since 25 October.
+3. Sign [Allison's 401(k) election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86) with your Forms 8606 Tuesday evening? *Recommend:* yes, one sitting for both before 31 December.
+4. Take the Expert Institute call Tuesday at 4:00? *Recommend:* decide today, because it needs a fee schedule first.
+
+**Not today**
+- The LTC RFI, pending decision 2.
+- The November Apple Card import, a home task.
+- The psych template review setup, better on Thursday's lighter afternoon.
+
 **Needs attention**
-1. **[Dormant seed the drainfield](https://app.todoist.com/app/task/6hcFvgqXm8HXCg7P)** [Due yesterday in Todoist](https://app.todoist.com/app/task/6hcFvgqXm8HXCg7P): today is the last dry day, and about an inch of rain from late tonight through Monday would settle the seed into the soil.
-2. **[Pull the 2011–2014 Forms 5498 and mail the late/amended Forms 8606](https://app.todoist.com/app/task/6j8JwP3gJcWmqjRQ)** [In Todoist](https://app.todoist.com/app/task/6j8JwP3gJcWmqjRQ), due Tuesday: pulling the Vanguard forms, printing and signing all fit at home today, which leaves only the certified mailing for a workday.
-3. **[Sign Allison's solo 401(k) deferral election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86)** [In Todoist](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86), p1: the written election and the Roth addendum must be signed by 31 December, and this weekend and next are the sittings left with Allison at the table.
-4. **[Renew the Virginia medical license](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1881064891433111859)** [The Board of Medicine's notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1881064891433111859) gives an expiry of 31 December and no renewal confirmation has reached Gmail; [the birth-injury program assessment](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1878525303874604140) ($300, due 1 December) fits the same sitting.
-5. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [MDVIP's second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) came Friday, and [the Shakespeare Center's monthly donation](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1883473396578803029) also failed; both are a few minutes once the card is at hand.
+1. **[Answer the Expert Institute call invitation](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884289766403289060)** [The invitation](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884289766403289060) is for tomorrow at 4:00, and [the fee schedule request](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884136176551261799) has no reply in Gmail.
+2. **[Renew the Virginia medical license](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1883439237216505779)** [Certiphi's notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1883439237216505779) gives an expiry of 31 December, and no renewal confirmation has reached Gmail.
+3. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) came Friday; the American Shakespeare Center donation failed on the same card.
+
+**Resolved**
+1. **[Dormant seed the drainfield](https://app.todoist.com/app/task/6hcFvgqXm8HXCg7P)** Done Sunday, just ahead of today's inch of rain.
 
 **Worth talking about**
-The South River is low and very clear at 100 cfs, and [[Fishing/South River Forecast|the river note]] makes today the last clear-water day before Monday's rain pushes it toward 775 cfs: the catch-and-release water in Waynesboro, small nymphs in the deeper runs from late morning to mid-afternoon, and a chance of blue-winged olives under the afternoon cloud. Next weekend, 19 and 20 December, should be fishable again as the river clears.
+Of 400 video-recorded floor events in memory care, only 38% were falls ([JAMDA](https://doi.org/10.1016/j.jamda.2026.106591)); it bears on how audits count unwitnessed falls.
 
 **For Claude**
 No open requests.
 
 **Schedule**
-- Nothing on the calendar today.
+- 2:30–3:00 · Inbox Mgmt Policy Discussion
+- 3:00–3:45 · 1:1 Jen Rucci
 
-<small>Written 6:10am from the voice inbox (no waiting entries), Google Calendar, Gmail, Todoist, the W48 Handoff, AccuWeather (Fishersville), NWS Snowshoe (updated 6:04am) and the South River note.</small>
+<small>Written 6:20am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, the W50 Handoff, this week's Week Ahead, the daily notes of 10 and 11 December, AccuWeather (Fishersville), NWS Snowshoe (updated 4:49am), the South River note and the News Brief; no current calendar screenshot; work schedule may be incomplete.</small>
