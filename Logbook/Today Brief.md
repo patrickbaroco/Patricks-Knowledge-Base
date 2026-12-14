@@ -2,7 +2,7 @@
 type: brief
 brief_date: 2026-12-14
 generated: "2026-12-14T06:20"
-plan_status: provisional
+plan_status: confirmed
 headline: "Patrick, it's a full, rainy Monday: rounds all morning, a one-page inbox outline before 2:30, and your committee names finished by five."
 discretionary_hours: 2.5
 voice_applied: []
@@ -30,6 +30,7 @@ events:
   - {start: "15:00", end: "15:45", weight: 2, title: "1:1 Jen Rucci"}
   - {start: "15:45", end: "16:45", weight: 2, title: "Objective: committee names"}
   - {start: "16:45", end: "16:50", weight: 0, title: "Capture"}
+  - {start: "16:50", end: "17:20", weight: 1, title: "License renewal and Birth Injury Fund"}
 about: >-
   Today's plan, written provisionally every morning by Claude (Daily planner scheduled task) and rendered in
   Today.md, the authoritative daily plan. Refined by the car conversation or any replanning (plan_status becomes
@@ -51,7 +52,7 @@ about: >-
 They are due tomorrow, and HR's addendums before Christmas wait on them; test the open seats with Jen at 3:00 first.
 
 **Plan**
-About 2.5 hours of discretionary time; 1 held open. A heavy day; with no screenshot this week I've assumed rounds 9:00 to 1:00, as on recent Mondays.
+About 2 hours of discretionary time; half an hour held open. A heavy day; with no screenshot this week I've assumed rounds 9:00 to 1:00, as on recent Mondays.
 - 7:00–8:00 · Exercise hour
 - 9:00–1:00 · Rounds (assumed; tell me if today is lighter)
 - 1:00–1:05 · Capture: anything from rounds worth keeping
@@ -61,18 +62,20 @@ About 2.5 hours of discretionary time; 1 held open. A heavy day; with no screens
 - 3:00–3:45 · 1:1 Jen Rucci
 - 3:45–4:45 · Objective: committee names into the shared file
 - 4:45–4:50 · Capture: the inbox decisions and Jen's asks
-- 4:50–5:50 · Open
+- 4:50–5:20 · License renewal and Birth Injury Fund
+- 5:20–5:50 · Open
 
 No walk today: rain runs from dawn past dark.
 
 **Decisions**
-1. Make the committee launch and the inbox expectations policy this week's two priorities, with Friday morning protected? *Recommend:* yes, because both have dates this week.
-2. Let the LTC RFI deadline pass Friday and shelve [[LTC Reform RFI]]? *Recommend:* yes, because nothing has moved since 25 October.
-3. Sign [Allison's 401(k) election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86) with your Forms 8606 Tuesday evening? *Recommend:* yes, one sitting for both before 31 December.
-4. Take the Expert Institute call Tuesday at 4:00? *Recommend:* decide today, because it needs a fee schedule first.
+1. Make the committee launch and the inbox expectations policy this week's two priorities, with Friday morning protected? *Recommend:* yes, because both have dates this week. → Held until after today's inbox meeting, which may settle it.
+2. Let the LTC RFI deadline pass Friday and shelve [[LTC Reform RFI]]? *Recommend:* yes, because nothing has moved since 25 October. → Yes, shelved.
+3. Sign [Allison's 401(k) election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86) with your Forms 8606 Tuesday evening? *Recommend:* yes, one sitting for both before 31 December. → Yes, Tuesday evening.
+4. Take the Expert Institute call Tuesday at 4:00? *Recommend:* decide today, because it needs a fee schedule first. → Keep it; an introductory call, so no fee schedule yet.
+5. Renew the Virginia license and pay the Birth Injury Fund assessment today? → Yes, at 4:50, after the committee names.
 
 **Not today**
-- The LTC RFI, pending decision 2.
+- The LTC RFI, shelved.
 - The November Apple Card import, a home task.
 - The psych template review setup, better on Thursday's lighter afternoon.
 
