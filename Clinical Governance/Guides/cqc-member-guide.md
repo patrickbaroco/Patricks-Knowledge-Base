@@ -271,7 +271,7 @@ That is what this section is for. Where a review report records an observation s
 
 **A referral is not a finding by peer review** (§ 6.4). It establishes that this Committee made an individual finding and that a criterion was met. Peer review screens every referral, works on its own record, and is not bound by anything this Committee thought.
 
-**The Committee's involvement ends there** (§ 6.5). It takes no part in the review and hears nothing about the outcome beyond a de-identified summary.
+**The Committee's involvement ends there** (§ 6.5). It takes no part in the review and hears nothing about the outcome beyond a de-identified summary. That limits the Committee, not you: if you also sit on the Peer Review Committee, you may explain the referral there and vote on it, though you do not screen it, review it on a panel, or hear it (Peer Review Committee Charter § 12.1.1).
 
 ### The separate route, which matters (§ 6.7)
 

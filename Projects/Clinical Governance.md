@@ -5,7 +5,7 @@ aliases:
 status: active
 domain: professional
 started: 2026-08-18
-next_action: "Reply to Ben on his packet feedback with the revised attachments in `Clinical Governance/Packet/Leadership Packet - simplified v8 (2026-12-08)/To send/` (1, 2, 3, 4 and 6 changed; 5 and the nomination memo did not). Tell him the coordinator is the role proposed for Lindsey, that indemnification is Jeff Wells's call and the budget reconciliation Jen Rucci's. Review the training wording in decision 2 and CQC § 7.9 first (drafted for you). Decisions by Dec 18. Carried: Audit Referral Policy v0.2 review; Jeff approvals (legend, naming, templates, Template 19, Letter 16); IT request; Lindsey reviews her duties; Sandeep's primary care charter feedback; Aly McNeill reply; reply-all on *proposal for BH Committee*."
+next_action: "Reply to Ben on his packet feedback with the revised attachments in `Clinical Governance/Packet/Leadership Packet - simplified v8 (2026-12-08)/To send/` (1, 2, 3, 4 and 6 changed; 5 and the nomination memo did not). Tell him the coordinator is the role proposed for Lindsey, that indemnification is Jeff Wells's call and the budget reconciliation Jen Rucci's. Review the training wording in decision 2 and CQC § 7.9 first (drafted for you). Decisions by Dec 18. Carried: send Jeff Wells the PRC § 12.1.1 wording (members on both committees vote on CQC referrals) and hold packet v9 until he clears it; Audit Referral Policy v0.2 review; Jeff approvals (legend, naming, templates, Template 19, Letter 16); IT request; Lindsey reviews her duties; Sandeep's primary care charter feedback; Aly McNeill reply; reply-all on *proposal for BH Committee*."
 todoist_label: prj-peer
 stakeholders: [Ben Wanamaker, Jeff Wells, Sandeep, Cary, Rucci, Surah Grumet, Sandra Jurani]
 related:
@@ -16,7 +16,7 @@ related:
   - "[[ACO Clinical Alignment — Sandra Jurani, 2026-09-03]]"
   - "[[Cary Trainor Connect — Clinical Governance, 2026-09-03]]"
   - "[[Ben Wanamaker Read-In — Clinical Governance, 2026-09-21]]"
-last_touched: 2026-12-10
+last_touched: 2026-12-14
 ---
 
 ## Context
@@ -97,6 +97,7 @@ The intellectual groundwork is already done and is substantial: [[medical-peer-r
 - 2026-12-06: **PRC has ten members**: 3 primary care physicians, 2 primary care APCs, 3 psychiatrists, 2 psychiatric APCs; psychiatry covers its own recusals with no Reviewer Pool (supersedes the eight-member line above).
 - 2026-12-06: Documentation standards state their purpose (reasoning plus what the next clinician needs) and are met in any wording (CQC § 4.7(g)); letters say what a clinician's explanation established and never equate a documentation gap with poor care.
 - 2026-12-06: A clinician may ask in writing to reconsider a required Quality Intervention (factual error, disproportionate burden, impractical plan); Chair plus one non-panel member decide on paper, final (PRC § 8.2.2).
+- 2026-12-14: **A CQC member who took part in a referral may vote on it at the PRC** (Patrick). They may explain the referral record, and do not screen it, sit on its Review Panel, or sit on or advise a hearing panel. They recuse only if they raised the concern themselves, witnessed the care, or have another § 12.1 conflict. Reason: clinicians on both committees, such as Steve Schneider, are too few to lose from every CQC referral. HCQIA's independence rule reaches the hearing panel, not the PRC vote. PRC § 12.1.1 (new); wording with Jeff Wells.
 
 ## Deliverables
 
@@ -378,3 +379,4 @@ The intellectual groundwork is already done and is substantial: [[medical-peer-r
 - 2026-12-08 (Clinical Chair session): v8 wording softened (Patrick): decision 2 and How It Works now say the CQC approves the clinical content of formal clinical training on the enterprise education calendar and decides what it offers, and everyday teaching (on-the-job instruction, mentoring, in-services) is not scheduled by the Committee and does not need its approval (Patrick). Shared-services line now reads "Analytics, OCH and the training team support the committees as shared services" (decision 3, Time and Cost, Summary of Changes). Charter § 7.9 unchanged. v8 PDFs replaced in place (same day).
 - 2026-12-08 (Clinical Chair session): CQC § 7.9 last sentence reworded (Patrick: everyday teaching is still clinical training): "This section reaches only formal training on that calendar. Clinical teaching in the course of practice ... is not scheduled by the Committee and does not need its approval." Attachment 4, individual 12 and the Summary of Changes rebuilt in v8.
 - 2026-12-10: Training Summit with Will Sampson. Patrick reports Ben has given an informal thumbs-up on everything (no wet signature yet). Patrick told Will that Matt (behavioral health), Sandy, someone from training and someone from OCH would sit at the CQC table for education planning. **Check against the charter:** education and OCH have been drafted as non-member functions that attend the CQC, and the seat plan is clinicians only, so either they attend as non-members for the education item or the seat plan changes. Detail in [[Clinical Education Overhaul]].
+- 2026-12-14 (Clinical Chair session): **Members on both committees may vote at the PRC on CQC referrals.** PRC §§ 4.3.1, 6.2, 10.3(b), 12.1 and new 12.1.1; CQC §§ 6.5 and 7.8.2; both member guides; Routing Procedure § 5.2; Forms 01, 03, 05; new counsel question in the privilege memo; both revision records and both charters' Open items flag the wording for Jeff. Packet `simplified v9 (2026-12-14)` built from v8 with attachments 4 and 5 and a new Summary of Changes (`Packet/leadership-packet-changes-2026-12-14.md`) replaced; hold until Jeff reviews. Screening substitution kept: a Department Chair or the Chair who worked the referral on the CQC side still does not screen it.

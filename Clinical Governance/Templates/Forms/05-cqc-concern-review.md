@@ -24,7 +24,7 @@
 
 **4. A question only peer review can answer?** (Routing Procedure § 5.1)
 ☐ No
-☐ Yes: ☐ 3.1–3.3 trigger ☐ standard-of-care question ☐ repeat concern from a different source (separate episode, or information not from the first report) ☐ beyond one clinical area → PRC referral (Template 01 part C) on [date]; reviewer recuses at the PRC
+☐ Yes: ☐ 3.1–3.3 trigger ☐ standard-of-care question ☐ repeat concern from a different source (separate episode, or information not from the first report) ☐ beyond one clinical area → PRC referral (Template 01 part C) on [date]; if the reviewer is a PRC member, they may vote there but do not screen, panel or hear it (PRC § 12.1.1)
 
 **Outcome:** ☐ Closed, no letter (unsupported or mistaken) ☐ Closed, letter to clinician (Template 13) ☐ Referred to PRC as [PRC number]
 

@@ -169,7 +169,7 @@
 - (d) **Open a review** — under Articles V and VI, with or without a recommendation of an agreed resolution under § 5.7; or
 - (e) **Practitioner Health** — referred under § 4.2(c), and the Committee retains nothing.
 
-**4.3.1 Substitution.** A member of the Practitioner's discipline designated by the Chair screens instead of the Department Chair where the Department Chair took part in the CQC's decision to make the referral, is recused or holds Employment Authority, or cannot screen within the period. Where care crosses service lines, the Chair may add the other Department Chair.
+**4.3.1 Substitution.** A member of the Practitioner's discipline designated by the Chair screens instead of the Department Chair where the Department Chair took part for the CQC in the work that produced the referral (§ 12.1.1), is recused or holds Employment Authority, or cannot screen within the period. Where the Chair took part in that work, the Vice-Chair screens in the Chair's place. Where care crosses service lines, the Chair may add the other Department Chair.
 
 **4.3.2 Where those screening do not agree**, a member of the Practitioner's discipline who has taken no other part decides on the referral and the reasons each screener recorded.
 
@@ -219,7 +219,7 @@
 
 **6.1 Constitution.** For each opened review the Chair constitutes a Review Panel of two clinicians from the standing membership, or three where the matter warrants it and the reason is recorded. The Reviewer Pool is used only where § 6.3 or § 6.4 cannot otherwise be met.
 
-**6.2 Eligibility.** No panelist may be subject to a recusal trigger under Article XII, hold Employment Authority, or be in direct economic competition with the Practitioner.
+**6.2 Eligibility.** No panelist may be subject to a recusal trigger under Article XII, have taken part for the CQC in the work that produced the referral (§ 12.1.1), hold Employment Authority, or be in direct economic competition with the Practitioner.
 
 **6.3 Discipline matching.** Panel composition follows the Practitioner's discipline:
 
@@ -347,7 +347,7 @@ A pending hearing does not suspend the thirty-day period under § 9.4.
 **10.3 The hearing panel.** A hearing is requested in writing to the Coordinator, with no statement of grounds required. **Within fifteen days the Chair constitutes a hearing panel of at least three licensed clinicians**, each of whom:
 
 - (a) is not a member of this Committee;
-- (b) took no part in the review, the audit that produced it, or the decision to propose the action;
+- (b) took no part in the review, the CQC's work that produced the referral (§ 12.1.1), or the decision to propose the action;
 - (c) holds no Employment Authority;
 - (d) is subject to no recusal trigger under § 12.1; and
 - (e) is not in direct economic competition with the Practitioner;
@@ -432,9 +432,11 @@ and who together provide discipline-matched representation: an APC's care is hea
 
 ## Article XII — Recusal
 
-**12.1 Automatic and non-waivable.** The Chair, a member, a panelist, or a screening Department Chair recuses from any matter in which they: made the referral; gave an opinion on the care from which the referral arose; witnessed the care or events; took part in the patient's care; hold, or held in the preceding five years, a supervisory relationship with the Practitioner; took or are likely to take part in an employment decision about the Practitioner; are the Practitioner's collaborating or supervising physician; hold a personal, familial or financial relationship a reasonable person would regard as bearing on impartiality; are in direct economic competition with the Practitioner; were clinical monitor of an intervention, or are named to perform a restriction, concerning the Practitioner; reviewed the care at counsel's request; are the subject of the matter; **or stand in any other relationship or circumstance a reasonable person would regard as bearing on impartiality.**
+**12.1 Automatic and non-waivable.** The Chair, a member, a panelist, or a screening Department Chair recuses from any matter in which they: raised the concern, or referred it, on their own account; gave an opinion on the care from which the referral arose; witnessed the care or events; took part in the patient's care; hold, or held in the preceding five years, a supervisory relationship with the Practitioner; took or are likely to take part in an employment decision about the Practitioner; are the Practitioner's collaborating or supervising physician; hold a personal, familial or financial relationship a reasonable person would regard as bearing on impartiality; are in direct economic competition with the Practitioner; were clinical monitor of an intervention, or are named to perform a restriction, concerning the Practitioner; reviewed the care at counsel's request; are the subject of the matter; **or stand in any other relationship or circumstance a reasonable person would regard as bearing on impartiality.**
 
-A CQC referral does not by itself require the Chair or a Department Chair to recuse where that person took no part in the CQC's decision to refer. Sitting on both committees, or having read the chart where no referral arose from it, is not by itself a ground.
+**12.1.1 Work done for the CQC.** **Taking part for the CQC in the work that produced a referral is not by itself a ground of recusal.** That work is examining the charts in its audit, deciding a correction or disposition, conducting a concern review under § 7.8 of the CQC Charter, or joining in its decision to refer. It is done for the Entity, and is not a referral on one's own account or an opinion under § 12.1. A member who did that work may explain the referral record under § 11.3 to the Committee, and deliberates and votes as any other member unless another ground in § 12.1 applies. **That member does not screen the matter (§ 4.3.1), serve on its Review Panel (§ 6.2), or sit on or advise a hearing panel in it (§ 10.3(b)),** and discloses nothing of the CQC's deliberations. A member who raised the concern on their own account, or who witnessed the care or events, recuses under § 12.1.
+
+Sitting on both committees, or having read the chart where no referral arose from it, is not by itself a ground.
 
 **12.2 Effect.** The recused person receives no case materials, leaves before deliberation, and returns when the matter concludes. The minutes record the departure and return.
 
@@ -535,5 +537,6 @@ A CQC referral does not by itself require the Chair or a Department Chair to rec
 
 # Open items in this draft
 
+- **For Jeff Wells (2026-12-14):** § 12.1.1 and the changes to §§ 4.3.1, 6.2, 10.3(b) and 12.1 that go with it. A member who took part for the CQC in a referral may now vote on it here, and is kept off screening, the Review Panel and any hearing panel. Counsel to confirm this wording sits within the HCQIA hearing standard (42 U.S.C. § 11112(b)(3)(A)(iii)) and each state's committee statute, and whether a CQC clinician who examined the charts should be treated differently from one who only joined in the decision to refer.
 - **Values still to be decided:** the mandatory-referral list in § 4.2(a); the circumstances that trigger notice to counsel in § 15.11.1; the retention period in § 13.8; whether Data Bank queries under § 15.12 become standing practice. All four are for Jeff Wells, with Patrick on § 4.2(a).
 - **Change map.** The section-by-section record of what was condensed, moved, or removed in the December 2026 simplification is `Charters/simplification-change-map-2026-12.md`. The pre-simplification text, its open items (1–76) and earlier revisions are in `_archive/before-simplification-2026-12-06/Charters/prc-charter-draft.md`, and `prc-charter-revisions.md` keeps the revision history.

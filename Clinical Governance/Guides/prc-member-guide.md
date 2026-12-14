@@ -146,9 +146,9 @@ Four things to hold onto:
 
 The Chair and the Department Chair for the clinician's service line (primary care or psychiatry) screen every referral within ten business days. **Screening decides the route, not the merits** (§ 4.3). No finding adverse to anyone is made at screening, and nothing is imposed there.
 
-**The Department Chair screens for this Committee and is not a member of it** (§ 2.5.1). They do not vote, sign the same confidentiality undertaking as members, and are bound by the same recusal rules. Nothing they learn at screening goes back to the department. Screening this way means every member comes to an opened review without having seen the referral.
+**The Department Chair screens for this Committee and is not a member of it** (§ 2.5.1). They do not vote, sign the same confidentiality undertaking as members, and are bound by the same recusal rules. Nothing they learn at screening goes back to the department. Screening this way means the members who vote come to an opened review without having screened it.
 
-**A member of the clinician's discipline screens instead** where the Department Chair took part in the Quality Committee's decision on an audit referral, since both Department Chairs sit on the Quality Committee; and where the Department Chair is recused, unavailable, or holds employment authority (§ 4.3.1). **Where care crosses service lines**, the Chair may add the other Department Chair; a primary care clinician's antipsychotic prescribing is the usual example (§ 4.3.1). **Where the screeners disagree**, a member of the clinician's discipline who took no other part decides (§ 4.3.2).
+**A member of the clinician's discipline screens instead** where the Department Chair took part in the Quality Committee's work that produced the referral, since both Department Chairs sit on the Quality Committee (the Vice-Chair screens in the Chair's place on the same ground); and where the Department Chair is recused, unavailable, or holds employment authority (§ 4.3.1). **Where care crosses service lines**, the Chair may add the other Department Chair; a primary care clinician's antipsychotic prescribing is the usual example (§ 4.3.1). **Where the screeners disagree**, a member of the clinician's discipline who took no other part decides (§ 4.3.2).
 
 | Disposition | Meaning | Where it goes |
 |---|---|---|
@@ -438,6 +438,8 @@ Second, where notice of a proposed action restricting Clinical Authorization wen
 
 **Why a former monitor is disqualified.** Someone who has spent months in case discussion with a clinician, or reading their charts, has formed views that are not on the record of the next matter. The departures that produce interventions do recur, so the next matter is a real prospect. The cost is one panelist per subsequent matter, which the Pool absorbs.
 
+**Serving on both committees** (§ 12.1.1). Some clinicians sit on both committees, and experienced reviewers are scarce, so a member's Quality Committee work does not by itself take them out of a case here. If you examined the charts in the Quality Committee's audit, reviewed the concern for it, or joined in its decision to refer, you may explain the referral record to this Committee, and you deliberate and vote like any other member. You do not screen the matter, sit on its Review Panel, or sit on or advise a hearing panel, and you say nothing about the Quality Committee's discussion. That work was done for the organization. **It is different if you raised the concern yourself, or saw the care or events**: then you recuse. Sitting on both committees, or having read a chart that produced no referral, is not a conflict.
+
 **Recusal means exclusion, not just abstention** (§ 12.2). The recused person does not receive the materials, leaves before deliberation, and does not return until the matter concludes. The minutes record the departure and the return. **Where the Chair is recused, the Vice-Chair does everything the Chair would have done in that matter, and the Chair receives no materials in it** (§ 12.3).
 
 ---
@@ -606,7 +608,7 @@ Article X is written to meet the notice and hearing standards of federal law, so
 
 The ordinary periods run for the clinician's benefit, and many clinicians will not want them. A clinician who believes a proposed action is unwarranted usually wants it resolved, and a process that made them wait four months for a vindication they expect would punish by delay. The accelerated calendar lets them choose otherwise (§ 10.2.1).
 
-A CQC member who had no part in the audit comes to a hearing as fresh as any other clinician. PRC members cannot sit, because the PRC takes the final action and the hearing panel is the independent step between its proposal and its decision. The same reason limits the Committee's review of the panel's recommendation (§§ 10.3, 10.7(b)).
+A CQC member who had no part in the audit or the referral comes to a hearing as fresh as any other clinician. PRC members cannot sit, because the PRC takes the final action and the hearing panel is the independent step between its proposal and its decision. The same reason limits the Committee's review of the panel's recommendation (§§ 10.3, 10.7(b)).
 
 Where no proctor without Employment Authority is competent to act, one with it may be named, because a rule that could not be satisfied would leave the restriction unenforceable (§ 10.8(b)).
 

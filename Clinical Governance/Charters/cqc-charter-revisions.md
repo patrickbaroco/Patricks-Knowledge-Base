@@ -470,3 +470,12 @@ Pre-revision copy: `_archive/cqc-charter-draft-2026-12-06-before-concerns-receiv
 ## 2026-12-08 — clinical training scope (§ 7.9), after Ben Wanamaker's review
 
 **§ 7.9 now reaches only formal clinical training on the enterprise education calendar**, at Patrick's direction. Ben asked whether on-the-job teaching would need committee approval. Added: the section reaches only formal training on that calendar; clinical teaching in the course of practice, including on-the-job instruction, mentoring, precepting and in-services, is not scheduled by the Committee and does not need its approval (worded so that such teaching is still clinical training, at Patrick's direction). "Clinical education calendar" became "enterprise education calendar" in §§ 2.6(c), 3.1(j) and 7.9. Conformed: decision 2 on the decision sheet, How It Works (B1), the CQC member guide. No section renumbers.
+
+## 2026-12-14 — members who also sit on the PRC
+
+Conforming to PRC § 12.1.1 (new), at Patrick's direction. A member who took part in this Committee's work on a referral may now explain it and vote on it at the PRC, and does not screen it, review it on a panel, or sit on a hearing panel. Reasons are in `prc-charter-revisions.md` under 2026-12-14.
+
+- **§ 6.5.** New last sentence: the end of the Committee's involvement limits the Committee, not a member who also serves on the PRC.
+- **§ 7.8.2.** "The reviewer takes no further part in the matter at the PRC" is replaced. The reviewer refers for the Committee, not on their own account, and a reviewer who also serves on the PRC takes part there as PRC § 12.1.1 provides.
+- **§ 1.3** ("takes no further part in it") is unchanged: it speaks of the Committee.
+- **For Jeff Wells.** Listed in Open items.

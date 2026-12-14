@@ -81,7 +81,7 @@ An administrative matter comes back to the PRC where it has a nexus to patient w
 - (c) the same concern about the same clinician coming in again within twelve months from a different source, where the second concerns a separate episode of care or brings information that does not come from the first report. Two people describing the same event count as one concern, and the second report is added to the first;
 - (d) a concern that extends beyond one clinical area, or bears on the clinician's care generally.
 
-**5.2 The referral is made by the person who reviewed the concern, under PRC § 4.1(b), on the PRC Referral form (Template 01, part C).** It states what the concern is and why it reached this point. That person then recuses from the matter at the PRC (PRC § 12.1: gave an opinion on the care from which the referral arose).
+**5.2 The referral is made by the person who reviewed the concern, under PRC § 4.1(b), on the PRC Referral form (Template 01, part C).** It states what the concern is and why it reached this point. That person refers for the CQC, not on their own account. If they also serve on the PRC, they may explain the referral there and vote on it, and do not screen it, sit on its Review Panel, or sit on or advise a hearing panel (PRC § 12.1.1). They recuse only on another ground in PRC § 12.1, such as having raised the concern themselves or witnessed the care.
 
 **5.3 Audit findings are different.** A finding from the CQC's audit reaches the PRC only through the Audit Referral Policy (CQC Article VI, PRC § 4.5). Nothing in this procedure is a second route for audit findings. A concern that arrives with no audit origin and is reviewed under section 4 is not audit information.
 
@@ -166,6 +166,8 @@ Summarised here so the routing can be read in one place; the Charter governs.
 ---
 
 ## Open items in this draft
+
+- 2026-12-14: **§ 5.2 revised** (Patrick): the person who reviewed the concern no longer recuses at the PRC. If they serve on the PRC they may explain the referral and vote, and do not screen, panel or hear it (PRC § 12.1.1). Wording with Jeff Wells.
 
 - 2026-12-05: Drafted from the 12/4 meeting and counsel's follow-up email. Routing default "when in doubt, CQC" as decided by Patrick.
 - 2026-12-06: **CQC § 7.8 *Concerns received* added** (Patrick), giving section 4 its charter basis.

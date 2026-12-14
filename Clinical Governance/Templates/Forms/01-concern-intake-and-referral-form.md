@@ -60,6 +60,6 @@ Apply in order; stop at the first that fits (Referral Routing Procedure § 3).
 
 **Charts read:** [list by resident identifier and date of service]
 
-*The person making this referral recuses from the matter at the PRC (PRC § 12.1).*
+*The person making this referral refers for the CQC. If they serve on the PRC, they may explain the referral and vote, and do not screen it, sit on its Review Panel, or sit on a hearing panel (PRC § 12.1.1).*
 
 *[Legend footer]*

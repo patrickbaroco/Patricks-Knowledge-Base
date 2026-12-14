@@ -259,7 +259,7 @@ An observation corrected before the look is conducted does not stand, and where 
 
 **6.4 A referral is not a PRC finding.** It establishes only that an individual finding was made and a criterion met. The PRC screens it and decides on its own record.
 
-**6.5 The Committee's involvement ends at referral.** A referral the PRC returns for want of the record § 6.3 requires is completed and sent again. Otherwise the Committee takes no part in the review and receives no report of its outcome beyond the aggregate under § 7.2.
+**6.5 The Committee's involvement ends at referral.** A referral the PRC returns for want of the record § 6.3 requires is completed and sent again. Otherwise the Committee takes no part in the review and receives no report of its outcome beyond the aggregate under § 7.2. This limits the Committee, not a member who also serves on the PRC, who takes part there as § 12.1.1 of the PRC Charter provides.
 
 **6.6 Other routes.** Any Practitioner or employee may refer a matter directly to the PRC under § 4.1 of its Charter. A referral from the Committee carries no special weight.
 
@@ -314,7 +314,7 @@ An observation corrected before the look is conducted does not stand, and where 
 - (c) a concern reaching beyond one clinical area or bearing on the Practitioner's care generally; or
 - (d) a matter § 4.2 of the PRC Charter requires to be referred.
 
-The reviewer takes no further part in the matter at the PRC. **A concern its sender addressed to the PRC goes to the PRC**, and nothing in this section limits §§ 6.6 or 6.7. The concern, the review and any account sent are in the protected record.
+The reviewer refers for the Committee and not on their own account. A reviewer who also serves on the PRC takes part there as § 12.1.1 of the PRC Charter provides: they may explain the referral and vote on it, and do not screen it or serve on its Review Panel or any hearing panel. **A concern its sender addressed to the PRC goes to the PRC**, and nothing in this section limits §§ 6.6 or 6.7. The concern, the review and any account sent are in the protected record.
 
 **7.9 Clinical training.** **The Committee approves the clinical content of the Entity's clinical training, and decides which formal clinical training is scheduled on the enterprise education calendar and when.** The responsible function keeps the calendar and runs registration, logistics, delivery and the learning platform. This section reaches only formal training on that calendar. Clinical teaching in the course of practice, including on-the-job instruction, mentoring, precepting and in-services, is not scheduled by the Committee and does not need its approval.
 
@@ -391,5 +391,6 @@ The reviewer takes no further part in the matter at the PRC. **A concern its sen
 
 # Open items in this draft
 
+- **For Jeff Wells (2026-12-14):** the new sentences in §§ 6.5 and 7.8.2, which let a member who also serves on the PRC vote there on a matter this Committee referred (PRC § 12.1.1).
 - **Values still to be decided:** who may extend a clinical policy the Committee declines to renew, and for how long (§ 7.7.2, drafted as the Chief Medical Officer for up to ninety days); who decides where a policy's character is disputed (§ 7.7.6); the retention period (§ 8.6, counsel).
 - **Change map.** The section-by-section record of what was condensed, moved to the audit procedure, or removed in the December 2026 simplification is `Charters/simplification-change-map-2026-12.md`. The full pre-simplification text, its open items and its earlier revisions are in `_archive/before-simplification-2026-12-06/Charters/cqc-charter-draft.md`, and `cqc-charter-revisions.md` keeps the revision history.

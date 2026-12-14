@@ -1,7 +1,7 @@
 ---
 title: Clinical Governance — Index
 type: index
-updated: 2026-12-10
+updated: 2026-12-14
 ---
 
 # Clinical Governance — where things are
@@ -17,7 +17,7 @@ updated: 2026-12-10
 | `Counsel/` | The privilege memo for Jeff Wells |
 | `Education/` | The Eventus education plan (draft 2026-12-10), coordinated by the CQC under § 7.9 and run by Learning and Development. Home goal note: `Projects/Clinical Education Overhaul.md` |
 | `Measures/` | The Measure Register, measure specs and data reviews |
-| `Packet/` | What circulates; start with `packet-start-here.md`. The December 2026 leadership packet (charters, CEO path, confidentiality, coordinator, how concerns reach the committees) starts at `leadership-packet-start-here.md`; the coordinator nomination memo sits beside it; its PDFs are in the dated `Packet/Leadership Packet - <version> (<date>)/` folders, current `simplified v8 (2026-12-08)` (Ben's feedback), and in Dropbox `/Clinical Chair/Packet` |
+| `Packet/` | What circulates; start with `packet-start-here.md`. The December 2026 leadership packet (charters, CEO path, confidentiality, coordinator, how concerns reach the committees) starts at `leadership-packet-start-here.md`; the coordinator nomination memo sits beside it; its PDFs are in the dated `Packet/Leadership Packet - <version> (<date>)/` folders, current `simplified v8 (2026-12-08)` (Ben's feedback; `simplified v9 (2026-12-14)` replaces the two charters for the both-committees voting change and is held until Jeff Wells reviews it), and in Dropbox `/Clinical Chair/Packet` |
 | `Reference/` | The peer review and PSO primers |
 | `_archive/` | Superseded documents, under their own names |
 | `_build/` | Scripts that build the Word and PDF exports (`leadership-packet/` builds the December 2026 packet) |

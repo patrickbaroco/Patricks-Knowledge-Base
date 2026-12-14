@@ -8,7 +8,7 @@ Complete this before you receive any case material. If any box is ticked, stop a
 
 In this matter, I:
 
-- ☐ made the referral
+- ☐ raised the concern, or referred it, on my own account (not for the CQC)
 - ☐ gave an opinion on the care from which the referral arose
 - ☐ am a witness to the care or events at issue
 - ☐ took part in the care of the resident(s) at issue
@@ -22,7 +22,9 @@ In this matter, I:
 - ☐ am the subject of the matter
 - ☐ am in any other relationship or circumstance a reasonable person would see as bearing on my impartiality: [ ]
 
-**Not by itself a conflict:** having read the chart or discussed the case where no referral came from it; sitting on both committees; a CQC referral, where you took no part in the decision to make it; having served on the Review Panel (for the Committee vote).
+**Work done for the CQC** (PRC § 12.1.1). In this matter I examined the charts in the CQC's audit, reviewed the concern for the CQC, or joined in the CQC's decision to refer: ☐ Yes ☐ No. *If yes, this is not a conflict for the Committee vote, and you may explain the referral record. You may not screen the matter, sit on its Review Panel, or sit on or advise a hearing panel in it.*
+
+**Not by itself a conflict:** having read the chart or discussed the case where no referral came from it; sitting on both committees; work done for the CQC on the referral (for the Committee vote only, as above); having served on the Review Panel (for the Committee vote).
 
 ☐ None of the above applies. I will tell the Chair at once if that changes.
 

@@ -702,3 +702,15 @@ Patrick, after the benchmark against comparable charters (`Reference/benchmark-a
 **The six [Reserved.] slots are gone** (§§ 4.2, 4.3(c), 4.4.2, 4.6, 5.7.7, 6.5), at Patrick's direction. Article IV now runs § 4.1 Referral, § 4.2 Mandatory referral (with (a), (b), (c) health, (c)(2) the safety question), § 4.3 Screening (§§ 4.3.1 to 4.3.3), § 4.4 Every referral is recorded (§§ 4.4.1, 4.4.2), § 4.5 Referrals that arise from the audit. Article VI: § 6.5 External reviewers, § 6.6 The Panel proposes, § 6.7 The sample. No wording changed. Old-to-new map: `Packet/Leadership Packet - simplified v7 (2026-12-07)/Internal - not for circulation/`. Entries above this one use the old numbers.
 
 **Same day:** § 4.2(c)(2), which had no (c)(1), is now an unnumbered paragraph of § 4.2(c) ("The safety question stays open"); citations read § 4.2(c).
+
+## 2026-12-14 — members who sit on both committees
+
+**Patrick's decision.** A member who took part for the CQC in the work that produced a referral may vote on it here. Some clinicians, a strong psychiatrist in particular, will sit on both committees, and experienced reviewers are too scarce to lose from every case the CQC refers. Federal law does not require the old bar: HCQIA's independence rule (42 U.S.C. § 11112(b)(3)(A)(iii)) reaches the hearing panel, which in this Charter already excludes PRC members and anyone who took part in the review.
+
+- **§ 12.1.** "Made the referral" is now "raised the concern, or referred it, on their own account." A complainant still recuses; a member who referred for the CQC does not on that ground alone.
+- **§ 12.1.1 (new; replaces the second paragraph of § 12.1).** CQC work on a referral (examining the charts, deciding a correction or disposition, a concern review under CQC § 7.8, joining the decision to refer) is not by itself a ground of recusal, and is not an "opinion" under § 12.1. The member may explain the referral record under § 11.3 and votes as any other member. The member does not screen, serve on the Review Panel, or sit on or advise a hearing panel, and discloses nothing of the CQC's deliberations. A member who raised the concern on their own account or witnessed the care recuses. The sentence on sitting on both committees is kept.
+- **§ 4.3.1.** The Department Chair substitution now reaches any CQC work that produced the referral, not only the decision to refer. New: where the Chair did that work, the Vice-Chair screens.
+- **§ 6.2.** A member who did CQC work on the referral is not eligible for its Review Panel.
+- **§ 10.3(b).** Reworded to name the CQC's work that produced the referral, in place of "the audit that produced it," so it also covers a concern review.
+- **Conformed:** CQC §§ 6.5 and 7.8.2; PRC and CQC member guides; Referral Routing Procedure § 5.2; Forms 01, 03 and 05; counsel memo (new question in Part 3, item 2).
+- **For Jeff Wells.** Listed in Open items. Open question for him: whether a CQC clinician who examined the charts should be treated differently from one who only joined in the decision to refer.
