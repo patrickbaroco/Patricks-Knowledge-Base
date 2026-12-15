@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "url": "https://hospicenews.com/2026/11/30/hospice-ma-remains-active-moratorium-complicates-smaller-deals/",
-   "title": "Hospice M&A remains active; moratorium complicates smaller deals",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43100232/",
-   "title": "Denosumab cognitive/functional outcomes, PROUD trial (JAGS)",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43110586/",
-   "title": "Antiviral ordering for nursing home residents with SARS-CoV-2 (JAMDA)",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43111319/",
-   "title": "CDSS-OPTIMED deprescribing alerts in limited life expectancy (JAGS)",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43104714/",
-   "title": "Prognosis communication and return to acute care in dementia (JAGS)",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://cbs12.com/news/nation-world/congress-returns-to-work-just-days-before-a-potential-government-shutdown-pentagon-trump-chuck-schumer-mike-johnson-chris-van-hollen",
-   "title": "Congress returns days before potential shutdown",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://www.yahoo.com/news/politics/articles/live-updates-congress-returns-lame-135935037.html",
-   "title": "Live updates: Congress returns for lame-duck sprint",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://www.29news.com/2026/11/30/james-madison-secures-90-86-victory-over-william-mary/",
-   "title": "JMU beats William & Mary 90-86",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://wire.report/article/orioles-introduce-freddy-peralta-following-five-year-deal-2026-11-30",
-   "title": "Orioles introduce Freddy Peralta",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://www.mlb.com/news/freddy-peralta-orioles-contract",
-   "title": "Freddy Peralta contract with Orioles: 5 years, $125 million",
-   "date": "2026-11-30"
-  },
-  {
-   "url": "https://history.state.gov/milestones/1776-1783/treaty",
-   "title": "Preliminary Articles of Peace, Nov 30 1782",
-   "date": "2026-11-30"
-  },
-  {
    "url": "https://statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure",
    "title": "STAT: Medicare Advantage faces regulatory tidal wave",
    "date": "2026-12-01"
@@ -824,6 +769,126 @@
    "url": "https://www.smithsonianmag.com/blogs/air-space-museum/2026/12/11/the-national-air-and-space-museum-has-95000-pages-of-letters-to-and-from-sci-fi-author-arthur-c-clarke-now-they-need-your-help-to-transcribe-them/",
    "title": "NASM Arthur C. Clarke letters transcription project",
    "date": "2026-12-14"
+  },
+  {
+   "url": "https://www.yahoo.com/news/politics/articles/house-lawmakers-pass-bipartisan-end-044334507.html",
+   "title": "House passes Health Care Extenders and Improvement Act 358-6",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://docs.house.gov/billsthisweek/20261214/HEALTH-PKGE-EOY_01_xml.pdf",
+   "title": "H.R. 11321 bill text: PFS +2.365%/1.864% for 2027",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://www.hfma.org/payment-reimbursement-and-managed-care/2027-healthcare-extenders-medicare-payments/",
+   "title": "HFMA: 2027 extenders, MA prior auth, 3% APM bonus for 2029",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://www.supremecourt.gov/orders/courtorders/121426zor_h3cj.pdf",
+   "title": "SCOTUS Dec 14 order list: no action on Sligo Creek v. HHS",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://doi.org/10.7326/ANNALS-26-02302",
+   "title": "ACP supports no cancer screening performance measures (Annals)",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://doi.org/10.1001/jamainternmed.2026.6614",
+   "title": "Hyperkalemia ED RCT insulin-dextrose plus salbutamol (JAMA IM)",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://doi.org/10.1016/S0140-6736%2826%2902412-8",
+   "title": "PEITHO-3 reduced-dose alteplase intermediate-risk PE (Lancet)",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://doi.org/10.1111/jgs.70839",
+   "title": "Prognostic tool and hospice referral in NH residents with ADRD (JAGS)",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html",
+   "title": "AP: US-Vietnam trade deal signed at G20; India interim",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://wsvn.com/news/politics/trump-signs-india-vietnam-trade-deals/",
+   "title": "G20 day 1: Vietnam, India deals; Putin video address",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://whtc.com/2026/12/14/us-senate-advances-farm-bill-toward-passage/",
+   "title": "Reuters: Senate advances farm bill 83-6",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+   "title": "SCOTUS declines Ten Commandments classroom cases",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://apnorc.org/projects/2027-the-publics-priorities-and-expectations",
+   "title": "AP-NORC Dec 4-7: 2027 expectations",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://www.yahoo.com/news/politics/articles/trump-approval-rating-sinks-record-200641769.html",
+   "title": "AP-NORC Dec 4-7: Trump approval 30%",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://rocktownnow.com/news/218812-virginia-department-of-health-reports-measles-case-in-harrisonburg/",
+   "title": "VDH measles exposures Harrisonburg, Sentara RMH ED",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://wtop.com/virginia/2026/12/measles-exposures-reported-in-warrenton-virginia-cases-continue-to-climb/",
+   "title": "WTOP: Virginia measles 241 cases, most since 1980",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://augustafreepress.com/news/spanberger-takes-actions-in-response-to-the-albemarle-county-schools-fiascoes/",
+   "title": "Spanberger school background-check audit, task force",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://rocktownnow.com/news/218812-rockingham-county-board-of-supervisors-limits-district-1-supervisor-communication-with-other-officials/",
+   "title": "Rockingham supervisors limit Dewey Ritchie's access",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://docsteach.org/document/virginias-ratification-of-the-bill-of-rights/",
+   "title": "Dec 15 1791 Virginia ratifies Bill of Rights",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://doi.org/10.1136/bmj-2026-101536",
+   "title": "Spinal Tap drummer curse cohort (BMJ Christmas)",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://www.wfae.org/energy-environment/2026-12-14/an-old-dam-comes-down-and-200-miles-of-streams-and-river-are-reconnected-along-catawba-river",
+   "title": "Old Fort Finishing Dam removed, Catawba River",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://828newsnow.com/news/228822-old-fort-dam-removal-reconnects-212-miles-of-river-habitat/",
+   "title": "Old Fort dam removal, 212 miles, species",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://www.ama-assn.org/practice-management/medicare-medicaid/medicare-physician-payment-schedule",
+   "title": "AMA: 2027 Medicare conversion factors",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://pbs.org/newshour/nation/end-of-year-poll-shows-what-americans-want-from-government-in-2027",
+   "title": "AP-NORC end-of-year poll: priorities and 2027 outlook",
+   "date": "2026-12-15"
   }
  ]
 }
