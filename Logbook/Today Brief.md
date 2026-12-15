@@ -2,12 +2,14 @@
 type: brief
 brief_date: 2026-12-15
 generated: "2026-12-15T06:15"
-plan_status: provisional
+plan_status: confirmed
 headline: "Patrick, today the committee names get finished: IDT and rounds this morning, an afternoon to lock the Final nominations tab, and the 401(k) signing with Allison tonight."
-discretionary_hours: 2.5
+discretionary_hours: 2
 voice_applied:
   - "PLAN 2026-12-14 09:21: Tuesday: sign Allison's 401(k) electi"
   - "PLAN 2026-12-14 09:22: Tuesday: keep the Expert Institute ca"
+  - "PLAN 2026-12-15 08:48: Week's priorities are the committee l"
+  - "PLAN 2026-12-15 08:48: Hypertension deck sent back to Althea,"
 day_start: "06:30"
 acts:
   - label: "6:30 AM – 1:45 PM"
@@ -16,7 +18,7 @@ acts:
     motif: "dawn"
   - label: "1:45 – 5 PM"
     until: "17:00"
-    text: "Notes and the license renewal, the committee names, then the Expert Institute call at four."
+    text: "Notes and the license renewal, the committee names, then the Expert Institute call at four and Dr. Sidana at four-thirty."
     motif: "flag"
   - label: "5 – 9 PM"
     until: "21:00"
@@ -29,9 +31,9 @@ events:
   - {start: "13:45", end: "13:50", weight: 0, title: "Capture"}
   - {start: "13:50", end: "14:30", weight: 1, title: "Notes and admin batch"}
   - {start: "14:30", end: "15:45", weight: 2, title: "Objective: committee names"}
-  - {start: "16:00", end: "16:15", weight: 1, title: "Expert Institute call"}
-  - {start: "16:15", end: "16:20", weight: 0, title: "Capture"}
-  - {start: "16:20", end: "16:50", weight: 0, title: "Walk (offer)"}
+  - {start: "16:00", end: "16:30", weight: 1, title: "Expert Institute call"}
+  - {start: "16:30", end: "17:00", weight: 1, title: "Call with Dr. Sidana re: Peer Review Committee"}
+  - {start: "17:00", end: "17:05", weight: 0, title: "Capture"}
   - {start: "19:00", end: "19:30", weight: 1, title: "401(k) election and Forms 8606 with Allison"}
 about: >-
   Today's plan, written provisionally every morning by Claude (Daily planner scheduled task) and rendered in
@@ -54,25 +56,26 @@ about: >-
 You told Jen end of day today, and HR needs them before she leaves Friday to draft the addendums; the outreach (more primary care physicians, Tracy Ayers, the psych APCs) belongs in the same block.
 
 **Plan**
-About 2.5 hours of discretionary time; 1 held open. I've assumed rounds from 10:30 to 1:45, ANR then BRC, as on recent Tuesdays, with ANR light while admissions are paused.
+About 2 hours of discretionary time; 45 minutes held open. I've assumed rounds from 10:30 to 1:45, ANR then BRC, as on recent Tuesdays, with ANR light while admissions are paused.
 - 7:00–8:00 · Exercise hour
 - 9:00–10:15 · Legacy IDT
 - 10:30–1:45 · Rounds (assumed)
 - 1:45–1:50 · Capture: anything from IDT or rounds worth keeping
 - 1:50–2:30 · Notes and admin batch: the license renewal and Birth Injury Fund, if not done last night
 - 2:30–3:45 · Objective: committee outreach and the Final nominations tab
-- 4:00–4:15 · Expert Institute call (introductory; no fee schedule needed yet)
-- 4:15–4:20 · Capture: who said yes to a committee, and whether the case interests you
-- 4:20–4:50 · Walk (offer): the rain clears by four, 57° and cloudy
-- 4:50–5:50 · Open
+- 4:00–4:30 · Expert Institute call (introductory; no fee schedule needed yet)
+- 4:30–5:00 · Call with Dr. Sidana re: Peer Review Committee
+- 5:00–5:05 · Capture: who said yes to a committee, Dr. Sidana's answer, and whether the case interests you
+- 5:05–5:50 · Open
 - 7:00–7:30 · Allison's 401(k) election and Roth addendum, with your Forms 8606, in one sitting
 
 **Decisions**
-1. Make this week's priorities the committee launch and Wednesday's hypertension lecture, and take the inbox policy off your list now that Kelly owns its next steps? *Recommend:* yes, because the lecture is tomorrow at 4:00 and the inbox work moved to Kelly, Karen and Rahul.
+1. Make this week's priorities the committee launch and Wednesday's hypertension lecture, and take the inbox policy off your list now that Kelly owns its next steps? *Recommend:* yes, because the lecture is tomorrow at 4:00 and the inbox work moved to Kelly, Karen and Rahul. → Yes; the inbox policy is off your list.
 2. Close the seminar-topic task in Todoist, since the hypertension lecture is on the calendar? *Recommend:* yes, once you have confirmed Will has it.
 
 **Not today**
-- More work on the hypertension deck, which already has about three hours in it; tomorrow afternoon has room before 4:00.
+- The hypertension deck: Althea, the education lead, has it, so no more deck work on your list.
+- The 4:20 walk, displaced by the two calls; it is dark by five.
 - The psych template review setup, better on Thursday.
 - The November Apple Card import, a home task for the weekend.
 
@@ -92,6 +95,7 @@ No open requests.
 
 **Schedule**
 - 9:00–10:15 · Legacy IDT
-- 4:00–4:15 · Expert Institute call
+- 4:00–4:30 · Expert Institute intro call
+- 4:30–5:00 · Call with Dr. Lalita Sidana re: Peer Review Committee
 
 <small>Written 6:15am from the voice inbox (built with 2 waiting voice entries), Google Calendar, Todoist, Gmail, the W50 Handoff, this week's Week Ahead, the daily notes of 11 and 14 December, AccuWeather (Fishersville), NWS Snowshoe (updated 5:19am), the South River note and the News Brief; no current calendar screenshot; work schedule may be incomplete.</small>
