@@ -1,40 +1,34 @@
 ---
 type: brief
-brief_date: 2026-12-15
-generated: "2026-12-15T06:15"
-plan_status: confirmed
-headline: "Patrick, today the committee names get finished: IDT and rounds this morning, an afternoon to lock the Final nominations tab, and the 401(k) signing with Allison tonight."
-discretionary_hours: 2
-voice_applied:
-  - "PLAN 2026-12-14 09:21: Tuesday: sign Allison's 401(k) electi"
-  - "PLAN 2026-12-14 09:22: Tuesday: keep the Expert Institute ca"
-  - "PLAN 2026-12-15 08:48: Week's priorities are the committee l"
-  - "PLAN 2026-12-15 08:48: Hypertension deck sent back to Althea,"
+brief_date: 2026-12-16
+generated: "2026-12-16T06:15"
+plan_status: provisional
+headline: "Patrick, today builds to the hypertension lecture at four: rounds this morning, one run-through after lunch, and an open hour to settle before you speak."
+discretionary_hours: 3
+voice_applied: []
 day_start: "06:30"
 acts:
-  - label: "6:30 AM – 1:45 PM"
-    until: "13:45"
-    text: "The exercise hour, Legacy IDT at nine, then rounds at ANR and BRC under a morning of fog and rain."
+  - label: "6:30 AM – 12:30 PM"
+    until: "12:30"
+    text: "The exercise hour, then rounds at BRC on a cold, bright, windy morning."
     motif: "dawn"
-  - label: "1:45 – 5 PM"
-    until: "17:00"
-    text: "Notes and the license renewal, the committee names, then the Expert Institute call at four and Dr. Sidana at four-thirty."
-    motif: "flag"
-  - label: "5 – 9 PM"
+  - label: "12:30 – 4 PM"
+    until: "16:00"
+    text: "Notes and a short admin batch, a sunny walk, one run-through of the lecture and an open hour."
+    motif: "sun"
+  - label: "4 – 9 PM"
     until: "21:00"
-    text: "An open hour, then one sitting with Allison for the 401(k) election and the Forms 8606."
+    text: "The hypertension lecture, a capture, and an evening with nothing owed."
     motif: "birds"
 events:
   - {start: "07:00", end: "08:00", weight: 2, title: "Exercise hour"}
-  - {start: "09:00", end: "10:15", weight: 2, title: "Legacy IDT"}
-  - {start: "10:30", end: "13:45", weight: 3, title: "Rounds (assumed)"}
-  - {start: "13:45", end: "13:50", weight: 0, title: "Capture"}
-  - {start: "13:50", end: "14:30", weight: 1, title: "Notes and admin batch"}
-  - {start: "14:30", end: "15:45", weight: 2, title: "Objective: committee names"}
-  - {start: "16:00", end: "16:30", weight: 1, title: "Expert Institute call"}
-  - {start: "16:30", end: "17:00", weight: 1, title: "Call with Dr. Sidana re: Peer Review Committee"}
+  - {start: "09:00", end: "12:30", weight: 3, title: "Rounds at BRC (assumed)"}
+  - {start: "12:30", end: "12:35", weight: 0, title: "Capture"}
+  - {start: "12:35", end: "13:15", weight: 1, title: "Notes and admin batch"}
+  - {start: "13:15", end: "13:45", weight: 0, title: "Walk (offer)"}
+  - {start: "13:45", end: "15:00", weight: 2, title: "Objective: lecture run-through"}
+  - {start: "16:00", end: "17:00", weight: 2, title: "Hypertension Lecture"}
   - {start: "17:00", end: "17:05", weight: 0, title: "Capture"}
-  - {start: "19:00", end: "19:30", weight: 1, title: "401(k) election and Forms 8606 with Allison"}
 about: >-
   Today's plan, written provisionally every morning by Claude (Daily planner scheduled task) and rendered in
   Today.md, the authoritative daily plan. Refined by the car conversation or any replanning (plan_status becomes
@@ -43,59 +37,54 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Fog this morning, then occasional rain (91%, about a quarter inch) mainly from 10 to 3, a mild high of 61°; mostly cloudy and much colder tonight, low 32°.
+**Fishersville.** Breezy and cooler with sun and some clouds, a high of 41° (feels near 32° in gusts to 31 mph) and no rain; clear tonight, low 22°.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A Winter Weather Advisory runs from 5pm today to 1pm Wednesday: rain turns to a wintry mix as the temperature falls to 31° by 5pm, then 1 to 3 inches of snow tonight with gusts to 40 mph and a low of 19°, and another 1 to 2 inches Wednesday morning. More snow is likely Thursday night into Friday, and the weekend is partly to mostly sunny, 28° Saturday and 35° Sunday.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A Winter Weather Advisory runs until 1pm: snow and blowing snow this morning add about an inch, with a high of 23° and gusts to 39 mph, then clearing tonight to 15°. Thursday is sunny at 29°, Thursday night brings 1 to 3 inches more, and the weekend is cold, 27° and partly sunny Saturday, then 37° and mostly sunny Sunday.
 
-**Freezing and snow, 7 days:** Snowshoe: this evening 31°, tonight 19°, Wednesday 22°, Wednesday night 16°, Thursday 30°, Thursday night 25°, Friday 26°, Friday night 19°, Saturday 28°, Saturday night 20°, Sunday night 26°. Fishersville: tonight 32°, Wednesday night 22°, Thursday night 30°, Friday night 26°, Saturday night 26°, Sunday night 29°, Monday night 28°. Snow at Snowshoe: this evening a wintry mix (little or no accumulation), tonight 1 to 3 in, Wednesday morning 1 to 2 in, Thursday night (70%), Friday morning (40%); NWS gives no amounts after Wednesday. Fishersville: a 25% chance of a little snow or ice tonight, no accumulation.
+**Freezing and snow, 7 days:** Snowshoe: today 23°, tonight 15°, Thursday 29°, Thursday night 24°, Friday 28°, Friday night 20°, Saturday 27°, Saturday night 18°, Sunday night 27°, Monday night 30°. Fishersville: tonight 22°, Thursday night 31°, Friday night 26°, Saturday night 26°, Monday night 31°. Snow at Snowshoe: this morning (80%, about 1 in), Thursday night (80%, 1 to 3 in), Friday morning (30%). Fishersville: a 21% chance of a flake Thursday night, no accumulation.
 
 ## Today
 
 **Objective**
-**Finish the quality and peer review names on the Final nominations tab.**
-You told Jen end of day today, and HR needs them before she leaves Friday to draft the addendums; the outreach (more primary care physicians, Tracy Ayers, the psych APCs) belongs in the same block.
+**Deliver the hypertension lecture at 4:00.**
+It is one of this week's two priorities and the deck is built, so the work today is one calm run-through, not more slides.
 
 **Plan**
-About 2 hours of discretionary time; 45 minutes held open. I've assumed rounds from 10:30 to 1:45, ANR then BRC, as on recent Tuesdays, with ANR light while admissions are paused.
+About 3 hours of discretionary time; 1 held open. I've assumed rounds at BRC from 9:00 to 12:30, as on recent Wednesdays; there is no calendar screenshot this week.
 - 7:00–8:00 · Exercise hour
-- 9:00–10:15 · Legacy IDT
-- 10:30–1:45 · Rounds (assumed)
-- 1:45–1:50 · Capture: anything from IDT or rounds worth keeping
-- 1:50–2:30 · Notes and admin batch: the license renewal and Birth Injury Fund, if not done last night
-- 2:30–3:45 · Objective: committee outreach and the Final nominations tab
-- 4:00–4:30 · Expert Institute call (introductory; no fee schedule needed yet)
-- 4:30–5:00 · Call with Dr. Sidana re: Peer Review Committee
-- 5:00–5:05 · Capture: who said yes to a committee, Dr. Sidana's answer, and whether the case interests you
-- 5:05–5:50 · Open
-- 7:00–7:30 · Allison's 401(k) election and Roth addendum, with your Forms 8606, in one sitting
+- 9:00–12:30 · Rounds at BRC (assumed)
+- 12:30–12:35 · Capture: anything from rounds worth keeping
+- 12:35–1:15 · Notes and admin batch: submit the license and Birth Injury Fund receipts for reimbursement, confirm the Birth Injury contact email
+- 1:15–1:45 · Walk (offer): sunny and 40°, though the wind makes it feel near freezing
+- 1:45–3:00 · Objective: one run-through of the lecture, timing and the three points you want people to keep
+- 3:00–4:00 · Open
+- 4:00–5:00 · Hypertension Lecture
+- 5:00–5:05 · Capture: how the lecture landed and what to change for the handbook chapter
 
 **Decisions**
-1. Make this week's priorities the committee launch and Wednesday's hypertension lecture, and take the inbox policy off your list now that Kelly owns its next steps? *Recommend:* yes, because the lecture is tomorrow at 4:00 and the inbox work moved to Kelly, Karen and Rahul. → Yes; the inbox policy is off your list.
-2. Close the seminar-topic task in Todoist, since the hypertension lecture is on the calendar? *Recommend:* yes, once you have confirmed Will has it.
+1. If the Final nominations tab still has gaps, take them in the admin batch rather than the open hour? *Recommend:* yes, because Jen needs final names before she leaves Friday and the open hour protects the lecture.
+2. If Allison's 401(k) election was not signed last night, sign it tonight? *Recommend:* yes, because it is ten minutes and the 31 December deadline does not move.
 
 **Not today**
-- The hypertension deck: Althea, the education lead, has it, so no more deck work on your list.
-- The 4:20 walk, displaced by the two calls; it is dark by five.
-- The psych template review setup, better on Thursday.
+- Polishing the deck further, which has had three hours already.
+- The psych template review setup, better on Thursday's lighter afternoon.
 - The November Apple Card import, a home task for the weekend.
 
 **Needs attention**
-1. **[Monthly sweep to Ally Savings](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96)** [Due today in Todoist](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96) as a p1: the $4,000 goes the day after the mid-month paycheck, before checking absorbs it.
-2. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) came Friday; it fits tonight's sitting at the desk.
+1. **[Monthly sweep to Ally Savings](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96)** [Due yesterday in Todoist](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96) as a p1: the $4,000 should move before checking absorbs it.
+2. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) has no fix in Gmail yet.
 
 **Resolved**
-1. **[Answer the Expert Institute call invitation](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884289766403289060)** You are keeping the 4:00 call as an introduction.
-2. **[[LTC Reform RFI]]** Shelved on Monday; Friday's deadline passes.
+1. **[Renew the Virginia medical license](https://app.todoist.com/app/task/6j9QFcq6qHjPcp86)** Renewed and the Birth Injury Fund paid on Tuesday; only the reimbursement remains.
+2. **[Confirm the seminar topic with Will](https://app.todoist.com/app/task/6hh6m72hF5vHRHVh)** Closed Tuesday; hypertension it is.
 
 **Worth talking about**
-Of 400 video-recorded floor events in memory care, only 38% were falls ([JAMDA](https://doi.org/10.1016/j.jamda.2026.106591)); it bears on how the quality committee will count unwitnessed falls.
+The ADA's 2027 older-adults chapter widens glucose monitoring beyond insulin users, raises protein to 0.8 to 1.2 g/kg and urges reducing insulin and sulfonylureas where possible ([ADA](https://doi.org/10.2337/dc27-S013)); it fits the diabetes talk that hypertension displaced.
 
 **For Claude**
 No open requests.
 
 **Schedule**
-- 9:00–10:15 · Legacy IDT
-- 4:00–4:30 · Expert Institute intro call
-- 4:30–5:00 · Call with Dr. Lalita Sidana re: Peer Review Committee
+- 4:00–5:00 · Hypertension Lecture
 
-<small>Written 6:15am from the voice inbox (built with 2 waiting voice entries), Google Calendar, Todoist, Gmail, the W50 Handoff, this week's Week Ahead, the daily notes of 11 and 14 December, AccuWeather (Fishersville), NWS Snowshoe (updated 5:19am), the South River note and the News Brief; no current calendar screenshot; work schedule may be incomplete.</small>
+<small>Written 6:15am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, the W50 Handoff, this week's Week Ahead, the daily notes of 14 and 15 December, AccuWeather (Fishersville), NWS Snowshoe (updated 4:03am), the South River note and the News Brief; no current calendar screenshot; work schedule may be incomplete.</small>
