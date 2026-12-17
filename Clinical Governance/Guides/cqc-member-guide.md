@@ -2,11 +2,13 @@
 
 *A plain-language summary of the Committee's Charter, written for someone joining the Committee. It is a summary and nothing more: where it and the Charter differ, the Charter governs. Section numbers in parentheses show where to find the full text.*
 
+*The Committee was established by the Chief Executive Officer's written authorization, and its Charter takes effect on January 1, 2027 (§§ 1.1, 10.6).*
+
 ---
 
 ## What the Committee is for, in one paragraph
 
-The Clinical Quality Committee decides what good care looks like, writes it down, makes sure people are taught it, and then measures whether it is happening. Every clinician whose charts are read gets a report on them, with an offer of help and an open invitation to say where the review got something wrong. On standards that can lead to a referral on repetition, the Committee looks again at a sample of that clinician's charts after a set period, and only if the same gap appears does it check the matter formally with the clinician. On the rare standard that can refer on a single occasion, or where a clinician's figures would meet the pattern rule, it checks formally at once. Only where a confirmed finding meets a written referral rule does it pass the matter to the Peer Review Committee. Then it stops.
+The Clinical Quality Committee decides what good care looks like, writes it down, makes sure people are taught it, and then measures whether it is happening. Every clinician whose charts are read gets a report on them, with an offer of help and an open invitation to say where the review got something wrong. On standards that can lead to a referral on repetition, the Committee looks again at a sample of that clinician's charts after a set period, and only if the same gap appears does it check the matter formally with the clinician. On the rare standard that can refer on a single occasion, it checks formally at once. Only where a confirmed finding meets a written referral rule does it pass the matter to the Peer Review Committee. Then it stops.
 
 ## The boundary
 
@@ -25,11 +27,11 @@ Two related boundaries:
 
 | | |
 |---|---|
-| **Chair** | The Chair of Clinical Excellence, by virtue of the office (§ 2.1). |
-| **Members** | Appointed by the Chair, two-year renewable terms; a member stays on until reappointed or replaced. The chairs of the Primary Care Committee and the Psychiatry Committee sit as members while they hold that office (§ 2.2). |
+| **Chair** | The Chair of Clinical Excellence, by virtue of the office. The Chair is a member and votes, except on whether to refer a finding to peer review, because the Chair screens every referral at the Peer Review Committee. A member the Chair designates in advance presides for those decisions (§§ 2.1, 9.6.1). |
+| **Members** | Appointed by the Chair, two-year renewable terms; a member stays on until reappointed or replaced, and a vacancy is filled for the rest of the term. The chairs of the Primary Care Committee and the Psychiatry Committee (the Department Chairs) sit as members while they hold that office, and each stays out of referral decisions about clinicians in their own service line, because each screens that service line's referrals at the Peer Review Committee (§ 2.2). |
 | **Clinician floor** | At least two-thirds of members must be licensed clinicians in active practice (§ 2.3). |
-| **Disciplines** | Physicians and APCs (nurse practitioners and physician assistants, who are peers) (§ 2.4). |
-| **Not members, but present** | Analytics staff, who track performance and report whether interventions moved the numbers (§ 2.6); learning-and-development staff, who deliver the education (§ 2.6(c)); whoever the organization designates to bring its enterprise clinical priorities, including the ACO's and clinical operations' (§ 2.6(b)); and the Executive Coordinator of Clinical Excellence, who keeps the records and sends the notices (§ 2.7). |
+| **Disciplines** | Physicians and advanced practice clinicians, called APCs throughout: nurse practitioners and physician assistants, who are peers (§ 2.4). |
+| **Not members, but present** | Analytics staff, who track performance and report whether interventions moved the numbers (§ 2.6(a)); the education staff, who deliver the education (§ 2.6(c)); whoever the organization designates to bring its enterprise clinical priorities, including those of the accountable care organization and of clinical operations (§ 2.6(b)); and the Executive Coordinator of Clinical Excellence, who keeps the records and sends the notices (§ 2.7). None of them is present when the Committee decides anything about an identified clinician. |
 
 **One recusal rule.** At most one member may be someone who can hire, fire, discipline, set someone's pay, evaluate someone for pay, or direct their assignments. That member takes full part in standards, education and systems work — and takes no part in any decision about an identified clinician (§ 2.5). That member leaves before such a matter is discussed, and the minutes record when. The Peer Review Committee does not seat such a person at all.
 
@@ -42,7 +44,7 @@ Two related boundaries:
 3. **Runs the quality audit** against them (Article V).
 4. **Refers individual findings to peer review** where a written rule is met (Article VI).
 
-It also receives systems problems and de-identified summaries back from the Peer Review Committee (§ 7.2), and passes systems problems on to whoever can actually fix them (§ 7.4). It recognizes facilities and teams (§ 7.5). It approves the clinical content of clinical policies (§ 7.7) and of clinical training, and decides which formal clinical training goes on the enterprise education calendar and when; the learning and training team keeps the calendar and runs delivery, and teaching on the job, mentoring, precepting and in-services need no approval (§ 7.9). The Chair reports its work quarterly to the Chief Medical Officer and the Chief Operating Officer, and the Chief Executive Officer receives the same report; no clinician is identifiable in it (§ 7.3).
+It also receives systems problems and de-identified summaries back from the Peer Review Committee (§ 7.2), and passes systems problems on to whoever can actually fix them, who must answer in writing within thirty days (§§ 7.4, 7.4.1). It reviews concerns about care that reach it outside the audit (§ 7.8, described below). It recognizes good care by individual clinicians (§ 5.11) and by facilities and teams (§ 7.5). It approves the clinical content of clinical policies (§ 7.7) and of clinical training, and decides which formal clinical training goes on the enterprise education calendar and when; the learning and training team keeps the calendar and runs delivery, and teaching on the job, mentoring, precepting and in-services need no approval (§ 7.9). The Chair reports its work quarterly to the Chief Medical Officer and the Chief Operating Officer, and the Chief Executive Officer receives the same report; no clinician is identifiable in it (§ 7.3).
 
 ---
 
@@ -92,7 +94,7 @@ The Committee may designate a standard so that **the treating clinician's own no
 - a settled position — the element is not in place and that is the decision, with a checkable reason, an attribution, or both — *"SGLT2 inhibitor stopped by cardiology, recurrent mycotic infections"*;
 - a pending position — not in place for now, **together with what resolves it** — *"anticoagulation on hold per cardiology until after epidural injection by pain management."*
 
-"On hold per cardiology," with nothing about what ends the hold, does not satisfy it. The difference is four words, and they are the four words that separate a plan from a gap.
+"On hold per cardiology," with nothing about what ends the hold, does not satisfy it. The difference is four words, and they are the four words that separate a plan from a gap. A pending position also satisfies the standard only for the cycle in which it was written: if a later audit finds the element still pending, the resolving event past, and nothing further in the note, that is an observation.
 
 A clinician who does not know the reason satisfies the standard by saying so and saying what will establish it — *"reason not in the records available to me, will clarify at next visit."* This label is opt-in, requires a stated reason at adoption, and is not the default.
 
@@ -112,6 +114,8 @@ Every adopted standard is sent to the clinicians it applies to, and the sending 
 
 Standards are reviewed at least every three years (§ 4.6).
 
+**Any clinician a standard applies to may object to it in writing, at any time** (§ 4.6.1). The objection goes through the Coordinator into the standards register, without the objector's name unless they ask for it to be shown. The Committee answers every objection in writing within two meetings: a revision, the reason the standard stands, or the date by which it will be reviewed. The standard stays in effect meanwhile. Objecting is protected: no one may be treated adversely for it (§ 10.2).
+
 ---
 
 ## The audit: three words used precisely
@@ -128,12 +132,14 @@ A rate can decide *whose charts get looked at*. It can never be a finding about 
 
 1. **A measure is chosen**, and every audit question maps to an adopted standard in effect (§ 5.3). No standard, no question.
 2. **The tool is checked against clinician reading** before its output can support any finding, and checked again whenever it materially changes (§ 5.4). See below.
-3. **Charts are selected.** Selection can be crude (a rate, a threshold, an event) because selection is not a finding and carries no consequence (§ 5.6). Whether a clinician's patients are sicker than average is answered by reading the chart, not by building a denominator.
+3. **Charts are drawn**, in two streams (§ 5.6). A **random stream** is drawn from the whole population; it estimates the organization's rate and reaches every clinician on equal terms. An **outlier stream** is drawn at random from the charts of each clinician whose rate passes a selection threshold. No reviewer chooses which of a clinician's charts are read. Selection is not a finding and carries no consequence, so it needs no comparison group and no risk adjustment. Whether a clinician's patients are sicker than average is answered by reading the chart, not by building a denominator.
 4. **Charts are read and observations recorded**, along with any feedback, and any chart marked for the Chair.
 5. **The Committee receives a cycle summary** (§ 5.4.1.1). The Chair puts the safety question over the charts with observations and the marked charts. The Committee may record systems conditions, taking an individual clinician's item off the report; that is the only decision about an identified clinician it makes here, and the recusal rules apply to it.
 6. **Every clinician whose charts were read gets a review report** (§ 5.4.1), with an offer of help and an invitation to correct anything the review got wrong. No deadline. A correction made before a follow-up look takes the item out of it, and if nothing is left the look does not run. **For most standards, this is the whole of the individual process.**
 7. **On standards that can lead to a referral, a follow-up look happens once**, months later (§ 5.10).
 8. **Only where a referral could follow is an observation checked formally with the clinician** (§ 5.4.2): ten business days to correct the record, then a disposition by the Committee, then a close-out letter (§ 5.5).
+
+**Clinical leadership is read too** (§ 5.6.1). Each year at least five charts of the Chair, each Department Chair and each Regional Chief Medical Officer are examined, reported, corrected and referred exactly as anyone else's. No one who reports to one of them, or whose assignment, pay or evaluation they influence, reads their charts or takes part in a decision about them. Serving on the Committee is not that kind of influence. The other members choose who reads the Chair's charts.
 
 ### Step 2 in more detail: checking the tool
 
@@ -154,10 +160,9 @@ The two checks also feed each other. Every correction sustained, whether from a 
 **Outside the cases listed below, nothing in it is dispositioned and nothing in it can be referred.** Where one of them applies at the first review, the report says so and the formal notice comes with it. The formal check exists so that no referral rests on an observation the audit got wrong, and it costs the clinician and the Committee time. So it runs only where a referral could follow (§ 5.4.2):
 
 - at a follow-up look on a standard that can lead to a referral on repetition, where it covers the new observations **and** the ones still standing from the earlier report;
-- on a standard carrying a single-occasion designation;
-- where a clinician's reported figures on a measure would meet the pattern criterion.
+- on a standard carrying a single-occasion designation.
 
-**If more than [a quarter] of the clinicians reviewed, and more than [three] of them, miss a standard in a cycle, no individual follow-up follows** (§ 5.8; Audit Referral Policy § 5.7). That is a problem with the standard, the audit question or the teaching, and the report says so.
+**If observations in a cycle's random stream stand on more than the share of charts and the number of clinicians the Audit Referral Policy sets, no follow-up look opens on that measure in that cycle** (§ 5.8). That is a problem with the standard, the audit question or the teaching, the reports say so, and the measure is measured again later.
 
 ### Feedback (§ 5.5(d))
 
@@ -169,7 +174,9 @@ A standard measures whether a decision was documented. Some of what most needs t
 
 ### The formal check with the clinician (§ 5.5(a))
 
-It runs only in the cases listed above. It is quality control on the audit, not a proceeding. It asks one question — did the audit correctly identify a departure from the standard — and it does not ask whether the care was appropriate. Nobody argues clinical merits in front of this Committee, and the Committee does not listen to them.
+It runs only in the cases listed above. It is quality control on the audit, not a proceeding.
+
+**Three kinds of decision are kept apart** (§ 5.5(a)). A **clerical correction**, where the record shows without any clinical judgment that the observation is wrong (wrong clinician, wrong resident, the order was placed), is applied by a clinician executing the audit who did not read that chart. A **clinical interpretation**, whether an entry meets the standard as written, is made by an eligible clinician member who did not read that chart; if the clinician disputes the result in writing, the Committee decides it. **Dispositions, and every decision about referral**, are made by the Committee. The member who read a chart may present it and answer questions, and takes no part in deciding anything about an observation on it (§ 9.6.2). It asks one question — did the audit correctly identify a departure from the standard — and it does not ask whether the care was appropriate. Nobody argues clinical merits in front of this Committee, and the Committee does not listen to them.
 
 **What corrects an observation** (§ 5.5(a)(1)):
 
@@ -229,23 +236,33 @@ Everyone who received a formal notice is told what became of every observation, 
 
 **A request opens nothing**: no chart selection, no follow-up look, no count, nothing that travels with a referral. **It is never recorded against the person who made it.** Whoever passes it on keeps no record, and the help is given on the same terms as the offer in the close-out letter. It also shields nothing. The audit and every route to peer review run as they would have.
 
-**If the help turns up a resident at risk now**, such as a change in a plan of care that was never documented, the first job is fixing it, and the clinician fixing it settles the matter. The person helping refers to peer review on what the request disclosed only where a resident is in imminent danger or the fix is not made within [ten] business days, and tells the clinician when they do (§ 7.6).
+**If the help turns up a resident at risk now**, such as a change in a plan of care that was never documented, the first job is fixing it, and the clinician fixing it settles the matter. The person helping refers to peer review on what the request disclosed only where a resident is in imminent danger or the fix is not made within ten business days, and tells the clinician when they do (§ 7.6).
+
+### Concerns that reach the Committee outside the audit (§ 7.8)
+
+Sometimes a concern about care comes to the Committee directly: from a facility, a colleague, or the front door the Coordinator keeps. **It is reviewed to improve care, not to judge the clinician.** The Chair, or an eligible member the Chair designates, reads the concern and the records it points to and records a concern review within fifteen business days. The review answers four questions: did a systems condition contribute; does it suggest a standard or a measure; would education help; and does it raise a question about the standard of care, which only the Peer Review Committee decides. A concern review selects no charts, counts toward nothing, and imposes nothing. **A concern its sender addressed to peer review goes to peer review**, and is not reviewed here instead.
+
+**The clinician is told** where their records were read (§ 7.8.1): what was reviewed, what was concluded, what help is offered, how to correct it, and what happens next. The account never identifies who raised the concern. A concern found unsupported or mistaken is closed without contacting the clinician.
+
+**The reviewer refers the matter to peer review, without delay** (§ 7.8.2), where the review finds a question whether the care met the standard reasonably expected; a second concern about the same clinician within twelve months, from a different source, about a separate episode of care or bringing independent information (two people describing the same event are one concern); a concern that reaches beyond one clinical area; or a matter the Peer Review Committee's Charter requires to be referred. The reviewer refers for the Committee, not on their own account.
 
 ### The follow-up look (§ 5.10)
-
-**The year's measures are set in an annual audit plan** (§ 3.1(f)), which names each measure, the standard it measures against, and the Committee's answer to each enterprise priority brought to it. The Chair presents the plan to the Chief Medical Officer and the Chief Operating Officer at their quarterly meeting. They may say it is not measuring the right things; they do not say what a standard requires.
-
-**Each cycle's results go to the Chief Medical Officer and the Chief Operating Officer** (§ 7.3.1), for the whole organization and for each Regional Vice President of Operations (RVPO) territory: one figure per measure, physicians and APCs together. A territory result is withheld where too few charts or clinicians stand behind it, or where one clinician accounts for most of them, so that no one can be identified. No territory is labelled an outlier. The CMO and COO decide how the results are shared; the Committee does not distribute them.
 
 **The audit works one measure at a time.** A measure is chosen and swept across the whole organization; then the program moves to the next measure, and the one before it may not come round again for years. So a finding closed out this quarter would, without something deliberate, never be looked at again — and several parts of the Charter depend on somebody looking: the referral rules escalate on repetition after notice, the offer of help is only meaningful if anyone finds out whether it helped, and the Chair's quarterly report has to be able to say whether what the Committee does moves the numbers.
 
 That is what this section is for. Where a review report records an observation standing on a standard that can lead to a referral on repetition, or an individual finding on such a standard is closed out without referral (other than one confirmed from the earlier report at a follow-up), the Committee looks again at a sample of that clinician's charts against the same standard, independently of whatever measure is being swept at the time. If the sample is clear, that ends it. If the same gap appears, the formal check runs over both reviews' charts.
 
-- The window **opens forty-five days after the review report or close-out and runs ninety days.** The first forty-five days are time given to act, and no care in that period is examined. Ninety days is two to three chronic-care visits per resident — enough to ask whether practice changed, rather than whether a note got written.
+- The window **opens forty-five days after the review report or close-out and runs ninety days**, unless the standard's record of adoption sets a longer period. The first forty-five days are time given to act, and no care in that period is examined. Ninety days is two to three chronic-care visits per resident — enough to ask whether practice changed, rather than whether a note got written.
 - **It is disclosed in the review report or close-out letter**: that it will happen, on what standard, roughly when.
 - **It runs once for each report or close-out that opens it.** It is not repeated and not extended. A repeating examination aimed at a named person is a monitoring status, and this Committee has no power to impose one.
 - If the clinician has no eligible resident in the window, the matter closes. A finding is not held open waiting for a case.
 - Systems dispositions get re-measured too — a program that intervenes and never measures again has no basis for saying it improves care.
+
+## The annual plan, and who sees the results
+
+**The year's measures are set in an annual audit plan** (§ 3.1(f)), which names each measure, the standard it measures against, and the Committee's answer to each enterprise priority brought to it. The Chair presents the plan to the Chief Medical Officer and the Chief Operating Officer at their quarterly meeting. They may say it is not measuring the right things; they do not say what a standard requires.
+
+**Each cycle's results go to the Chief Medical Officer and the Chief Operating Officer** (§ 7.3.1), for the whole organization and for each Regional Vice President of Operations territory: one figure per measure, physicians and APCs together. A territory result is withheld where too few charts or clinicians stand behind it, or where one clinician accounts for most of them, so that no one can be identified. No territory is labelled an outlier. The Chief Medical Officer and the Chief Operating Officer decide how the results are shared; the Committee does not distribute them.
 
 ---
 
@@ -255,7 +272,7 @@ That is what this section is for. Where a review report records an observation s
 
 **Recognition offsets nothing** and plays no part in any disposition, referral or follow-up. It stays in the protected record and enters no employment record. A well-documented chart can become a teaching example: a clean version goes into the open record with the resident removed, and with the clinician's name removed unless they agree in writing to be named.
 
-**Recognition is of facilities and teams, and it is public** (§ 7.5). The Committee may recognize a facility, or the clinical team serving it, for performance on an organizational measure. Recognition draws only on the operational reports the organization produces in the ordinary course and never on the Committee's own records: no observation, no finding, no feedback, no comparison group.
+**Facilities and teams can be recognized too, and that recognition is public** (§ 7.5). The Committee may recognize a facility, or the clinical team serving it, for performance on an organizational measure. Recognition draws only on the operational reports the organization produces in the ordinary course and never on the Committee's own records: no observation, no finding, no feedback, no comparison group.
 
 **Where the Committee wants to learn how a facility achieves its results, the education staff go and ask** (§ 7.5). They interview the people there and observe how the work is done; they do not audit charts. What they learn is written up for the open record as a description of shared practice. It names the facility only with its leadership's consent, identifies no resident, and names no other facility or clinician by way of comparison.
 
@@ -271,7 +288,7 @@ That is what this section is for. Where a review report records an observation s
 
 **A referral is not a finding by peer review** (§ 6.4). It establishes that this Committee made an individual finding and that a criterion was met. Peer review screens every referral, works on its own record, and is not bound by anything this Committee thought.
 
-**The Committee's involvement ends there** (§ 6.5). It takes no part in the review and hears nothing about the outcome beyond a de-identified summary. That limits the Committee, not you: if you also sit on the Peer Review Committee, you may explain the referral there and vote on it, though you do not screen it, review it on a panel, or hear it (Peer Review Committee Charter § 12.1.1).
+**The Committee's involvement ends there** (§ 6.5). It takes no part in the review and hears nothing about the outcome beyond a de-identified summary. That limits the Committee, not you: if you also sit on the Peer Review Committee, you may explain the referral there and vote on it, though you do not screen it, review it on a panel, or sit on or advise a hearing panel in it, and you say nothing there about this Committee's discussion. If you raised the concern on your own account or saw the care or events, you step out of the case there altogether (Peer Review Committee Charter § 12.1.1).
 
 ### The separate route, which matters (§ 6.7)
 
@@ -289,9 +306,9 @@ Nothing in this Charter limits what peer review may look at.
 - **Widespread non-compliance is a systems problem, not a wave of referrals** (§ 5.8). Where a criterion would refer a large share of the clinicians it applies to, it routes to revising the standard, fixing the audit question, or teaching it properly — those being the three ordinary causes. The same holds at the review report: where reports in a cycle record observations for more than the share of clinicians the Audit Referral Policy sets, no individual follow-up looks open. A gap concentrated among people new to a clinical area is an onboarding condition, and the answer is a program, not something aimed at an individual.
 - **The criterion is clinical, never economic** (§ 4.2). Every standard states its clinical basis at adoption, with no reference to any payment arrangement. A measure justified by revenue or cost avoidance is not adopted. Volume is never itself the basis of a finding. A measure borrowed from a payer or rating program is adopted for its clinical content, not for that program's threshold or denominator.
 - **Controls against a standard that gets satisfied by a dot phrase** (§ 5.9). A standard that asks for documentation can be met by documentation. A macro or dot phrase dropped into every note will pass an audit indefinitely and mean nothing, and neither the tool nor a reviewer reading that note alone can tell the difference. Three standing requirements answer that: the audit cross-checks what a note asserts against the rest of the record, so a phrase that says a drug is on hold when the medication list shows otherwise becomes an observation in its own right; at least quarterly the Committee samples charts that *passed*, at random, to see whether the documentation reflects a decision anyone actually made; and entries that technically satisfy a standard while leaving the next reader no wiser are recorded as **thin**. A thin entry is a systems disposition, never an individual finding, and never counts toward anything. Thin entries are evidence about the standard and about the teaching.
-- **Comparison groups** (§ 5.6). Built by analytics and adopted by the Committee, defined by things that plausibly affect the measure — discipline, setting, panel size, sometimes acuity or length of stay. **Where no adequate comparison can be built, no pattern-based criterion applies to that measure for that clinician.** Small disciplines and small panels produce numbers that cannot tell a real difference from noise.
+- **Comparison groups are for selection and reporting only** (§ 5.6(b)). Analytics builds them from things that plausibly affect the measure, such as discipline, setting and panel size. **No referral rests on a comparison.** Small disciplines and small panels produce numbers that cannot tell a real difference from noise, which is why a rate can decide whose charts are read but never what happens to anyone.
 - **Nothing generated before the Charter takes effect comes into the record or counts toward anything** (§ 8.7).
-- **No retaliation** (§ 10.2) against anyone for giving information in good faith, taking part in the Committee's work, being selected for audit, or being the subject of a finding. That is protection for participation and status; it is not immunity from consequence on other grounds.
+- **No retaliation** (§ 10.2) against anyone for giving information in good faith, objecting to a standard, taking part in the Committee's work, being selected for audit, or being the subject of a finding. That is protection for participation and status; it is not immunity from consequence on other grounds.
 
 ---
 
@@ -307,24 +324,25 @@ No document moves between the two, and no document is ever in both.
 
 A few placements worth remembering: the **referral policy is open**, because a clinician is entitled to know what can cause a referral. **Selection thresholds are not open**, because selection carries no consequence and publishing them would invite the audit to be managed rather than met. A comparison group's **definition** is open — a clinician is entitled to know the terms of a comparison drawn against them — while **which colleagues were in it and what their rates were** is protected, because that is a record of other people's care.
 
-Also: **write everything as though the clinician will read it** (§ 8.4) — what was observed stated plainly, the evidence identified, characterization avoided. Every member signs a written confidentiality undertaking before receiving any part of the protected record (§ 8.6). Records are kept seven years. Nothing is altered or destroyed once litigation is filed or looks likely.
+Also: **write everything as though the clinician will read it** (§ 8.4) — what was observed stated plainly, the evidence identified, characterization avoided. Every member signs a written confidentiality undertaking before receiving any part of the protected record (§ 8.6). Records are kept seven years, or longer if counsel directs. Nothing is altered or destroyed once litigation is filed or looks likely.
 
 ---
 
 ## Meetings (Article IX)
 
-Monthly. Quorum is a majority of members, at least two-thirds of them practising clinicians. Decisions are by majority of those present and voting — and on anything concerning an identified clinician, only members not excluded by the employment-authority rule (§ 2.5) or recused (§ 9.6) vote, and at least three of them must be present or the matter waits (§ 9.3). Minutes record what was considered, the documents reviewed, who was present, any withdrawal and its time, and what was done; deliberation is summarized, never transcribed. **Audit and referral business is done in executive session.**
+Monthly (§ 9.1). Quorum is a majority of members, at least two-thirds of them practising clinicians. Decisions are by majority of those present and voting — and on anything concerning an identified clinician, only members not excluded by the employment-authority rule (§ 2.5) or recused (§ 9.6) vote, and at least three of them must be present or the matter waits (§ 9.3). Minutes record what was considered, the documents reviewed, who was present, any withdrawal and its time, and what was done; deliberation is summarized, never transcribed. **Audit and referral business is done in executive session.**
 
 ---
 
 ## What is actually asked of you as a member
 
+- **Give it about three and a half to four hours a month**: the monthly meeting (about an hour), half an hour of preparation, and about two hours of chart review, shared across the members. Months before a quarter's measures and report run heavier.
 - Attend, and vote on standards — including the express label that decides whether a standard can ever support a referral.
 - Bring the clinical judgment. Standards written for this population are the whole point, and most of the trials behind published guidelines did not include our residents.
 - Withdraw from anything concerning an identified clinician if you hold hiring, firing, discipline, pay, evaluation, or assignment authority over anyone.
-- **Recuse from anything concerning a clinician you supervise** (including any APC assigned to you), a resident you treated, or anyone you have a close personal or financial tie to (§ 9.6). You receive none of the material and leave the room. Your responsibility as a supervising physician is unchanged: you review your APCs' charts with the review guide like any other supervising physician. You just never learn inside the Committee what it found about them.
+- **Recuse from anything concerning a clinician you supervise or supervised in the past five years** (including any APC assigned to you), a resident you treated, a clinician you compete with economically, or anyone you have a close personal, family or financial tie to (§ 9.6). You receive none of the material and leave the room. Your responsibility as a supervising physician is unchanged: you review your APCs' charts with the review guide like any other supervising physician. You just never learn inside the Committee what it found about them.
 - If you are a physician member, write feedback on a physician's chart when a reviewer asks you to and you are eligible, or decline if the chart does not warrant it.
-- When the Chair puts the safety question, at a cycle summary or a disposition, answer it honestly. If you hold a genuine standard-of-care concern, that goes to peer review from you as a person, not from this Committee.
+- When the Chair puts the safety question, at a cycle summary or a disposition, answer it honestly. If you hold a genuine standard-of-care concern, that goes to peer review from you as a person, not from this Committee. Bring a concern about a named clinician to the Peer Review Committee rather than to this one: whether the federal protection for people who give information reaches information given to this Committee, which is not a peer review body, has not been settled (§ 10.1).
 - Keep the two records apart in your own habits: candid assessments never go into anything that circulates.
 - Sign the confidentiality undertaking, and treat everything in the protected file accordingly.
 - Resist the pull to decide whether the care was good. That question belongs to peer review. The separation is what keeps this Committee's process short and what protects the people it measures.
@@ -333,9 +351,10 @@ Monthly. Quorum is a majority of members, at least two-thirds of them practising
 
 ## What is not settled yet
 
-- **The Audit Referral Policy.** Its architecture is decided; the numbers in it cannot be chosen before there is a baseline to calibrate against.
-- **Indemnification and insurance** for members and for people assisting with audits. The Chief Executive Officer's Authorization commits the organization to defend and indemnify them for good-faith service and to maintain insurance that covers it. The Authorization is not yet signed, and this is a fair thing to ask about before agreeing to serve.
-- **Several bracketed defaults in the Charter** — the ten-business-day correction window, sixty-day notice period, forty-five-day and ninety-day follow-up parameters, term lengths, meeting cadence, retention period. All are drafting defaults, all are open to argument.
+- **The numbers in the Audit Referral Policy.** Its architecture is decided; the thresholds cannot be fixed before there is a baseline to calibrate against, and the Policy takes effect only when the Peer Review Committee concurs.
+- **Indemnification and insurance** for members and for people assisting with audits. The Chief Executive Officer's Authorization commits the organization to defend and indemnify them for good-faith service and to maintain insurance that covers it. This is a fair thing to ask about before agreeing to serve.
+- **Members who serve on both committees.** The sentences that let a member who also sits on the Peer Review Committee vote there on a matter this Committee referred (§§ 6.5, 7.8.2) are with counsel for review.
+- **Three values still to be decided**: who may extend a clinical policy the Committee declines to renew, and for how long (§ 7.7.2); who decides when the Chair and a policy's owner disagree whether a provision is clinical (§ 7.7.6); and the retention period (§ 8.6).
 
 ---
 
@@ -343,13 +362,17 @@ Monthly. Quorum is a majority of members, at least two-thirds of them practising
 
 **Audit register** — the Committee's internal working record: which audit question maps to which standard, tool validation, selection thresholds, sample sizes. Protected.
 
-**Feedback** — educational notes from the clinician who read a chart (or a physician member, for a physician's chart), carried in the review report. Counts toward nothing and enters no employment record.
+**Comparison group** — the group of clinicians a rate is measured against, used only to select charts and to report. Its definition is open; who was in it in a given cycle is not. No referral rests on one.
 
-**Recognition** — specific strengths in a review report, or a separate recognition letter signed by the Chair (§ 5.11). Offsets nothing; private.
+**Concern review** — the Committee's reading of a concern about care that reached it outside the audit (§ 7.8). Aims to improve care, selects no charts, imposes nothing, and refers to peer review where § 7.8.2 says so.
 
-**Comparison group** — the group of clinicians a rate is measured against. Its definition is open; who was in it in a given cycle is not.
+**Department Chair** — the chair of the Primary Care Committee or the Psychiatry Committee. A member of this Committee who stays out of referral decisions in their own service line.
 
 **Disposition** — the Committee's decision about what an observation is: systems, individual, or no action.
+
+**Feedback** — educational notes from the clinician who read a chart (or a physician member, for a physician's chart), carried in the review report. Counts toward nothing and enters no employment record.
+
+**Follow-up look** — one further look at a sample of a clinician's charts against the same standard, in a window that opens forty-five days after the review report or close-out (§ 5.10). Runs once, and is disclosed in advance.
 
 **Improvement target** — a standard set above the floor of acceptable practice. Can never support a referral.
 
@@ -363,9 +386,13 @@ Monthly. Quorum is a majority of members, at least two-thirds of them practising
 
 **Periodic review note** — the physician's regulatory visit note in a skilled nursing facility, periodic visit note in assisted living, or supervising psychiatrist's periodic visit or review note, entered in the resident's chart. Read as the physician's own entry where a standard reaches it.
 
+**Random stream / outlier stream** — the two ways charts are drawn for a cycle: at random from the whole population, and at random from the charts of each clinician whose rate passes a selection threshold (§ 5.6).
+
 **Rate** — aggregate performance across a population. Describes a group, never a person's care in a given episode.
 
-**Recognition** — public acknowledgement of a facility or team, drawn only from operational reports outside the Committee's records.
+**Recognition of a clinician** — specific strengths in a review report, or a separate recognition letter signed by the Chair (§ 5.11). Offsets nothing; private.
+
+**Recognition of a facility or team** — public acknowledgement of a facility or team, drawn only from operational reports outside the Committee's records.
 
 **Review report** — the report every clinician whose charts were read receives: each chart, what met the standard and what did not, any feedback, and the offer of help. Nothing in it is a finding.
 
