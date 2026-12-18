@@ -479,3 +479,13 @@ Conforming to PRC § 12.1.1 (new), at Patrick's direction. A member who took par
 - **§ 7.8.2.** "The reviewer takes no further part in the matter at the PRC" is replaced. The reviewer refers for the Committee, not on their own account, and a reviewer who also serves on the PRC takes part there as PRC § 12.1.1 provides.
 - **§ 1.3** ("takes no further part in it") is unchanged: it speaks of the Committee.
 - **For Jeff Wells.** Listed in Open items.
+
+## 2026-12-18 — membership range and discipline minimums
+
+Conforming to the PRC change of the same date, at Patrick's direction. The Charter set no number before; it now sets a range so that size and quorum are predictable, and the Chair appoints within it. Jeff Wells does not need to review this change (Patrick). The 2026-12-14 changes for Jeff (§§ 6.5, 7.8.2) are untouched.
+
+- **§ 2.2.** The Committee has **not fewer than eight nor more than sixteen members, counting the Chair and members ex officio** (the Department Chairs and any Clinical Quality Reviewer). The Chair may enlarge or reduce the membership within the range without amending the Charter. "A vacancy is filled for the rest of the term" is now "a person appointed in place of a departing member serves the rest of that member's term." The current plan of twelve sits inside the range.
+- **§ 2.4.** New minimums: at least one physician and one APC practicing in primary care, and at least one psychiatrist and one APC practicing in psychiatry. Members ex officio count in their own discipline.
+- **§ 2.4.1 (new) Below a minimum.** The Committee's authority and actions are unaffected, and the Chair replaces as soon as practicable.
+- **§ 9.2.** Quorum is a majority of members "in office." The two-thirds clinician floor (§ 2.3) and the three eligible members needed for a determination about an identified Practitioner (§ 9.3) are unchanged.
+- **Conformed:** CQC member guide; new PDFs in `Packet/Member Guides (2026-12-18)/`. Pre-revision copy: `_archive/cqc-charter-draft-2026-12-18-before-member-ranges.md`.

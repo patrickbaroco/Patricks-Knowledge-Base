@@ -714,3 +714,15 @@ Patrick, after the benchmark against comparable charters (`Reference/benchmark-a
 - **§ 10.3(b).** Reworded to name the CQC's work that produced the referral, in place of "the audit that produced it," so it also covers a concern review.
 - **Conformed:** CQC §§ 6.5 and 7.8.2; PRC and CQC member guides; Referral Routing Procedure § 5.2; Forms 01, 03 and 05; counsel memo (new question in Part 3, item 2).
 - **For Jeff Wells.** Listed in Open items. Open question for him: whether a CQC clinician who examined the charts should be treated differently from one who only joined in the decision to refer.
+
+## 2026-12-18 — membership range and discipline minimums
+
+**Patrick's decision.** Fixed seat counts made every change in size an amendment. The Committee now has a range, and the Chair appoints within it. Jeff Wells does not need to review this change (Patrick). The 2026-12-14 change for Jeff (§ 12.1.1 and its companions) is untouched.
+
+- **§ 2.2.** "Ten members" is now **not fewer than eight nor more than fourteen**; the Chair may enlarge or reduce the membership within the range without amending the Charter. "A vacancy is filled for the rest of the term" is now "a person appointed in place of a departing member serves the rest of that member's term," since a departure no longer has to be filled unless it takes membership below a minimum.
+- **§ 2.4** (renamed *Discipline minimums*). Floors are now two primary care physicians, two primary care APCs, two psychiatrists and two APCs practicing in psychiatry (were 3/2/3/2). The floors sum to the minimum of eight. Four physicians still panel a physician matter (§ 6.3(a)) after one recusal, and every discipline can supply its half of an APC or psychiatric APC panel (§ 6.3(b), (c)).
+- **§ 2.4.1 (new) Below a minimum.** The Committee's authority and actions are unaffected; the Chair replaces as soon as practicable and uses the Reviewer Pool or an external reviewer (§ 6.5) for panels meanwhile. This covers the open third psychiatry seat and any later departure.
+- **§ 2.5.** "Sized to handle ordinary cases and one recusal in each discipline" is now a direction to the Chair: set the size within the range so that, as far as recruitment allows, each discipline can supply a panel after one recusal.
+- **§ 2.8.** Quorum, and the Professional Review Action threshold, count members "in office and not recused." The four-member floor for a Professional Review Action vote and the appointment for a single matter are unchanged.
+- **Checked, no change:** § 6.1–6.5 (panels), § 9.2.1 (three present to ratify), § 10.3 (hearing panel of at least three non-members), § 12.1.1.
+- **Conformed:** PRC member guide (members, discipline mix, and the reason paragraph that said the physician floor was three); new PDFs in `Packet/Member Guides (2026-12-18)/`. The cost and case-time pages still plan for ten members, which sits inside the range. Pre-revision copy: `_archive/prc-charter-draft-2026-12-18-before-member-ranges.md`.

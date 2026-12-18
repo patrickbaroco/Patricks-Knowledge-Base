@@ -1,19 +1,19 @@
 ---
 title: Clinical Governance — Index
 type: index
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Clinical Governance — where things are
 
 | Folder | What is in it |
 |---|---|
-| `Charters/` | The CQC and PRC charters, their revision records, the PRC simplification record, and the Audit Referral Policy with its worked example. Both charters were renumbered 2026-12-07 (simplified v7) to remove the [Reserved.] slots; `section-renumbering-map-2026-12-07.md` maps old numbers to new for older notes |
+| `Charters/` | The CQC and PRC charters, their revision records, the PRC simplification record, and the Audit Referral Policy with its worked example. Both charters were renumbered 2026-12-07 (simplified v7) to remove the [Reserved.] slots; `section-renumbering-map-2026-12-07.md` maps old numbers to new for older notes. Since 2026-12-18 both charters set a membership range with discipline minimums (PRC 8 to 14, CQC 8 to 16) in place of fixed seat counts |
 | `two-paths/` | The CEO-path summary (B1) and the CEO Authorization (B2), with their build script |
 | `Operations/` | How the committees run: the referral routing procedure, Lindsey's committee duties, the committee site and operations plan (Teams/SharePoint, workflows, reporting) and its IT request, committee time and cost with the PRC case time worksheet, the CQC agenda queue |
 | `Templates/Forms/` | Forms 00–07, 12, 14, 19: legend and file naming, intake and referral, case log and key, conflict attestation, screening record, CQC concern review, case review worksheet, agenda and minutes, intervention plan and exit, confidentiality acknowledgment, quarterly report to the CMO and COO |
 | `Templates/Letters/` | Letters 08–11, 13, 15–18, the letters guide, and the CQC audit letters. Letter 16 (restrictions and hearings) is a draft for counsel |
-| `Guides/` | The CQC and PRC member guides (sources). Send-ready PDFs for new members are in `Packet/Member Guides (2026-12-17)/`, built by `_build/member-guides/` |
+| `Guides/` | The CQC and PRC member guides (sources). Send-ready PDFs for new members are in `Packet/Member Guides (2026-12-18)/` (membership ranges; the 2026-12-17 set is superseded), built by `_build/member-guides/` |
 | `Counsel/` | The privilege memo for Jeff Wells |
 | `Education/` | The Eventus education plan (draft 2026-12-10), coordinated by the CQC under § 7.9 and run by Learning and Development. Home goal note: `Projects/Clinical Education Overhaul.md` |
 | `Measures/` | The Measure Register, measure specs and data reviews |

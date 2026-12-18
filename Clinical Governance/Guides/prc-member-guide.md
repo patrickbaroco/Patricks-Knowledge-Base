@@ -79,8 +79,8 @@ Three definitions worth fixing in your head:
 | | |
 |---|---|
 | **Chair** | The Chair of Clinical Excellence, by virtue of the office. **Presides and does not vote**, and is not counted for quorum or any voting threshold (§ 2.1). Signs each decision (§ 2.1.1). |
-| **Members** | Ten, appointed by the Chair. **All must be licensed clinicians in active practice.** Two-year terms, renewable; a member stays on until reappointed or replaced, a vacancy is filled for the rest of the term, and a member finishes any case already assigned (§ 2.2). |
-| **Discipline mix** | At least three primary care physicians, two primary care advanced practice clinicians (APCs), three psychiatrists and two APCs practising in psychiatry (§ 2.4). Nurse practitioners and physician assistants are both APCs, and the Charter treats them as peers (§ 1.6(i)). |
+| **Members** | Between eight and fourteen, appointed by the Chair, who can add or drop seats within that range without amending the Charter. **All must be licensed clinicians in active practice.** Two-year terms, renewable; a member stays on until reappointed or replaced, someone appointed in a departing member's place serves out that term, and a member finishes any case already assigned (§ 2.2). |
+| **Discipline mix** | At least two primary care physicians, two primary care advanced practice clinicians (APCs), two psychiatrists and two APCs practising in psychiatry (§ 2.4). If membership drops below a minimum, the Committee keeps working and the Chair fills the gap, using the Reviewer Pool or an outside reviewer for panels in the meantime (§ 2.4.1). Nurse practitioners and physician assistants are both APCs, and the Charter treats them as peers (§ 1.6(i)). |
 | **Vice-Chair** | Elected annually from the members; presides whenever the Chair is recused or absent, and while presiding stands in the Chair's place and does not vote in that matter (§ 2.6). |
 | **Reviewer Pool** | An optional list of practising clinicians the Chair may keep, drawn on where several members are conflicted or the expertise a case needs is not on the Committee (§ 2.5). It may be empty. Pool membership is not a Committee appointment and carries no obligation to take a particular matter. **Members review**; the Pool is the fallback, and an external reviewer sits behind it. |
 | **Coordinator** | The Executive Coordinator of Clinical Excellence. Keeps the records, runs the notices and the clocks, maintains the case register. Non-voting (§ 2.7). |
@@ -556,7 +556,7 @@ The same procedure applies to physicians and APCs by choice. The federal protect
 
 The Chair also chairs the Clinical Quality Committee, whose audit is one source of referrals here. The Chair presides without a vote so that no one person stands at both ends of a matter (§ 2.1).
 
-The physician floor is three so that a physician matter can still be paneled from the standing membership after one recusal (§ 2.4). The Reviewer Pool exists so that discipline and setting matching can be met as membership and case mix change, and so that review capacity can grow with volume (§ 2.5).
+The Charter sets a range and minimums rather than a fixed number so that the Committee can grow or shrink with case volume and recruitment without an amendment (§§ 2.2, 2.4). The minimums keep at least four physicians on the Committee, so a physician matter can still be paneled from the membership after one recusal, and keep every discipline able to supply its half of a matched panel. The Chair aims for enough members in each discipline to cover a recusal without the Pool (§ 2.5). The Reviewer Pool exists so that discipline and setting matching can be met as membership and case mix change, and so that review capacity can grow with volume (§ 2.5).
 
 Department Chairs screen so that the Committee's members stay clear of a matter until a review opens, and so that the first decision is made by a clinician who knows how that service line practises (§ 2.5.1).
 
