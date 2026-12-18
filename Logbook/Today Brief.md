@@ -1,33 +1,32 @@
 ---
 type: brief
-brief_date: 2026-12-17
-generated: "2026-12-17T06:15"
+brief_date: 2026-12-18
+generated: "2026-12-18T06:20"
 plan_status: provisional
-headline: "Patrick, a light Thursday with one job that matters: the final committee names in Jen's hands before your 12:30, then a long open afternoon."
-discretionary_hours: 5.5
+headline: "Patrick, an open Friday: two morning hours on the CQC list while the leadership packet answers come back, then the afternoon is yours, and the South River is fishable."
+discretionary_hours: 8
 voice_applied: []
 day_start: "06:30"
 acts:
-  - label: "6:30 – 11:30 AM"
-    until: "11:30"
-    text: "The exercise hour, office hours at eight, a short admin batch, then the committee names."
+  - label: "6:30 – 11:50 AM"
+    until: "11:50"
+    text: "The exercise hour, two protected hours on the CQC list, one admin batch, a walk and the Friday session."
     motif: "dawn"
-  - label: "11:30 AM – 1 PM"
-    until: "13:00"
-    text: "A sunny walk, a capture and the 1:1 with Jennie."
-    motif: ""
-  - label: "1 – 9 PM"
-    until: "21:00"
-    text: "An afternoon held open, and the 401(k) sitting with Allison tonight."
+  - label: "11:50 AM – 4:35 PM"
+    until: "16:35"
+    text: "Nearly five open hours, with the South River at its best in the early afternoon if you want it."
     motif: "birds"
+  - label: "4:35 – 9 PM"
+    until: "21:00"
+    text: "The week closes with a short capture and a clear evening."
+    motif: ""
 events:
   - {start: "07:00", end: "08:00", weight: 2, title: "Exercise hour"}
-  - {start: "08:00", end: "09:00", weight: 0, title: "Clinical Director Office Hours (tentative)"}
-  - {start: "09:00", end: "09:45", weight: 2, title: "Admin batch"}
-  - {start: "09:45", end: "11:30", weight: 2, title: "Objective: final committee names to Jen"}
-  - {start: "11:30", end: "12:00", weight: 0, title: "Walk (offer)"}
-  - {start: "12:00", end: "12:05", weight: 0, title: "Capture"}
-  - {start: "12:30", end: "13:00", weight: 1, title: "1:1 w/ Jennie"}
+  - {start: "08:00", end: "10:00", weight: 2, title: "Objective: CQC membership and coordinator list"}
+  - {start: "10:00", end: "10:45", weight: 2, title: "Admin batch"}
+  - {start: "10:45", end: "11:15", weight: 0, title: "Walk (offer)"}
+  - {start: "11:15", end: "11:45", weight: 0, title: "Friday session"}
+  - {start: "11:45", end: "11:50", weight: 0, title: "Capture"}
   - {start: "16:30", end: "16:35", weight: 0, title: "Capture"}
 about: >-
   Today's plan, written provisionally every morning by Claude (Daily planner scheduled task) and rendered in
@@ -37,50 +36,54 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Sun giving way to clouds, a high of 43° after a 23° start, and no rain; mostly cloudy tonight, low 30°.
+**Fishersville.** Partly sunny with a high of 44° and a 10% chance of rain; partly cloudy tonight, low 24°.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Clouds build today with a high of 29°, then 1 to 2 inches of snow tonight, possibly mixed with freezing rain toward dawn, and less than half an inch more Friday morning. The weekend is cold and bright: mostly sunny Saturday at 26° and Sunday at 34°, with no NWS hazards posted.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** The weekend is cold and dry: partly sunny Saturday at 25°, then sunny and gusty Sunday at 37° with a breezy night near 29°. Today brings a 40% chance of snow before 10am under clouds, a high of 28° and gusts to 25 mph, then a cloudy night near 20°. NWS has a Special Weather Statement out for light snow showers and brief freezing drizzle this morning, with slick travel possible at higher elevations.
 
-**Freezing and snow, 7 days:** Snowshoe: today 29°, tonight 25°, Friday 26°, Friday night 18°, Saturday 26°, Saturday night 17°, Sunday night 27°, Monday night 31°. Fishersville: tonight 30°, Friday night 25°, Saturday night 26°, Monday night 28°, Thursday night 32°. Snow at Snowshoe: tonight (80%, 1 to 2 in, little or no ice), Friday morning (80%, under half an inch). Fishersville: a 14% chance tonight, no accumulation.
+**Freezing and snow, 7 days:** Snowshoe: today 28°, tonight 20°, Saturday 25°, Saturday night 18°, Sunday night 29°, Monday night 31°. Fishersville: tonight 24°, Saturday night 22°, Monday night 28°, Christmas night 29°. Snow at Snowshoe: this morning, a 40% chance with no amount given. Nothing frozen in Fishersville; rain arrives at both places Tuesday night into Christmas Eve.
 
 ## Today
 
 **Objective**
-**Get the final quality and peer review names to Jen before the 12:30 1:1.**
-Jen needs them before she leaves Friday so HR can draft the addendums before Christmas, and today is the last full working day to close the gaps.
+**Draft the CQC membership and coordinator list against the leadership packet answers due back today.**
+The answers are due today, the CQC takes effect on 1 January with members to name before the 31st, and Friday morning is the week's protected deep-work time. Ready the January meeting window for Kat and Mary Linton too.
 
 **Plan**
-About 5.5 hours of discretionary time; 3.5 held open. I've assumed no rounds today and kept the 8:00 office hours from the usual Thursday slot; it is not on Google, so treat it as tentative.
+About 8 hours of discretionary time; 4.5 held open. Nothing is on the calendar, so I've assumed no rounds and a 5:00 finish.
 - 7:00–8:00 · Exercise hour
-- 8:00–9:00 · Clinical Director Office Hours (tentative)
-- 9:00–9:45 · Admin batch: the four CTI notes Legacy sent Wednesday, the license and Birth Injury Fund reimbursement (due Friday), and setting up the psych template review
-- 9:45–11:30 · Objective: final names on the Final nominations tab and to Jen, with any open seat marked as pending
-- 11:30–12:00 · Walk (offer): sunny and near 40°, light wind
-- 12:00–12:05 · Capture: who said yes and which seats are still open
-- 12:30–1:00 · 1:1 w/ Jennie
-- 1:00–4:30 · Open
-- 4:30–4:35 · Capture: anything from the 1:1, and what Friday morning is for
+- 8:00–10:00 · Objective: the CQC list, working from whatever packet answers are back
+- 10:00–10:45 · Admin batch: the license and Birth Injury Fund reimbursement (deadline today), the four CTI notes Legacy sent Wednesday, and any packet answers that need a reply
+- 10:45–11:15 · Walk (offer): partly sunny and about 40°, light west wind
+- 11:15–11:45 · Friday session (optional, pick one at most):
+  - Nonpharmacologic sleep interventions in dementia help only modestly ([JAMDA meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43205051/))
+  - Some older adults' function first declines after discharge ([JAMDA](https://pubmed.ncbi.nlm.nih.gov/43198262/))
+  - Which drugs replace a stopped antipsychotic ([JAMDA](https://doi.org/10.1016/j.jamda.2026.106593)), and whether the quality committee should track them
+- 11:45–11:50 · Capture: which packet answers came back, and what the CQC list still lacks
+- 11:50–4:30 · Open
+- 4:30–4:35 · Capture: what went to Jen this week, and anything Monday needs
+
+Fishing: the South River in Waynesboro is falling toward 240 cfs by 1pm under sun and 43°; nymph the deeper catch-and-release runs from about noon to 3:00 ([[Fishing/South River Forecast]]).
 
 **Decisions**
-1. Send Jen the names you have by noon, with open primary care seats marked pending, rather than wait for a complete list? *Recommend:* yes, because HR can draft addendums for confirmed members now and Sandeep is already filling the primary care section.
-2. Sign Allison's 401(k) election tonight? *Recommend:* yes, because it is ten minutes at the table and the 31 December deadline does not move.
+1. If the final committee names did not reach Jen yesterday, send what you have first thing, before she leaves today? *Recommend:* yes, with open seats marked pending, because HR's addendums before Christmas depend on it.
+2. Take the open afternoon on the South River? *Recommend:* yes, because the water is dropping into shape, the day is dry and nothing is scheduled.
 
 **Not today**
+- Allison's 401(k) election, the Forms 8606 and the Apple Card import, a weekend sitting at home well before 31 December.
+- The LTC Reform RFI, due today with no draft behind it.
 - The Expert Institute fee schedule, since they have not retained you.
-- The November Apple Card import, a home task for the weekend.
-- Filling the open afternoon with deck or handbook work; the lecture is done.
 
 **Needs attention**
 1. **[Monthly sweep to Ally Savings](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96)** [Due Tuesday in Todoist](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96) as a p1: the $4,000 should move before checking absorbs it.
-2. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) has no fix in Gmail yet; it fits tonight's sitting.
+2. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) has no fix in Gmail yet.
 
 **Worth talking about**
-When VA nursing homes stopped an antipsychotic in residents with dementia, 31.7% started trazodone, a gabapentinoid, valproic acid or diphenhydramine within 30 days ([JAMDA](https://doi.org/10.1016/j.jamda.2026.106593)); a question for the new quality committee is whether your antipsychotic measure should track these substitutes too.
+In national caregiver data, 34% of people caring for someone with dementia shared the work with paid aides, and the highest-income quartile was 14 points more likely to have that help ([JAMDA](https://pubmed.ncbi.nlm.nih.gov/43205048/)).
 
 **For Claude**
 No open requests.
 
 **Schedule**
-- 12:30–1:00 · 1:1 w/ Jennie
+- No calendar commitments today.
 
-<small>Written 6:15am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, the W50 Handoff, this week's Week Ahead, the daily note of 15 December, AccuWeather (Fishersville), NWS Snowshoe (updated 5:19am), the South River note and the News Brief; no current calendar screenshot; work schedule may be incomplete.</small>
+<small>Written 6:20am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, the W50 Handoff, this week's Week Ahead, the daily notes of 14 and 15 December, AccuWeather (Fishersville), NWS Snowshoe (updated 6:04am), the South River note and the News Brief; no current calendar screenshot; work schedule may be incomplete.</small>

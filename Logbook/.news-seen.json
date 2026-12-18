@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "url": "https://hospicenews.com/2026/12/02/top-4-hospice-compliance-battles-in-2027/",
-   "title": "Top 4 hospice compliance battles in 2027 (addendum, SSVI, moratorium)",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43126695/",
-   "title": "S-CitAD escitalopram and falls in AD agitation (JAGS)",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43126568/",
-   "title": "Cannabis ED visits and subsequent falls, Ontario (BMJ)",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43126528/",
-   "title": "NEXAF exercise and AF burden RCT (BMJ)",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump",
-   "title": "Senate passes Epstein records lawsuit bill",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
-   "title": "SCOTUS AR-15 ban arguments",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
-   "title": "HHS/USDA ultraprocessed food definition, school meal rules",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://augustafreepress.com/news/is-the-2-4m-water-tank-in-waynesboro-related-to-a-data-center-project/",
-   "title": "Waynesboro water tank not tied to data center",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://augustafreepress.com/news/widow-of-man-killed-in-staunton-police-officer-involved-shooting-filing-lawsuit/",
-   "title": "Gaston widow wrongful death suit vs Staunton",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://cardinalnews.org/2026/12/02/insert-loophole-here-problematic-legal-definition-has-allowed-tens-of-thousands-of-skill-games-to-proliferate-in-virginia/",
-   "title": "Virginia skill games loophole",
-   "date": "2026-12-03"
-  },
-  {
-   "url": "https://podnews.net/podcast/i4p3j",
-   "title": "Rest Is History: Age of Extinction dodo Part 2 (Dec 2)",
-   "date": "2026-12-03"
-  },
-  {
    "url": "https://www.medicaleconomics.com/view/house-passes-medicare-advantage-prior-authorization-reform-physicians-press-senate",
    "title": "House passes MA prior authorization bill H.R. 3514; Senate pending",
    "date": "2026-12-04"
@@ -1004,6 +949,86 @@
    "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
    "title": "Black seadevil anglerfish feeding footage",
    "date": "2026-12-17"
+  },
+  {
+   "url": "https://jrreport.wordandbrown.com/2026/12/17/time-runs-short-for-senate-to-pass-bipartisan-healthcare-package/",
+   "title": "Health package hinges on one Senate day",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-december-17-2026",
+   "title": "CMS releases 2025 PEPPER for all facility types",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205051/",
+   "title": "Nonpharmacologic sleep interventions help dementia modestly",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205048/",
+   "title": "A third of dementia caregivers share care with paid aides",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198262/",
+   "title": "Some functional decline begins after discharge",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+   "title": "Congress overrides Epstein records veto",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china",
+   "title": "Lutnick testifies on Nvidia chip exports",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-17th-170026200.html",
+   "title": "Farm bill clears final Senate procedural vote",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://augustafreepress.com/news/vdot-eastbound-i-64-on-afton-mountain-to-be-reopened-by-monday-morning-rush-hour/",
+   "title": "Eastbound I-64 slips to Monday",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://cardinalnews.org/2026/12/17/hospitals-start-adding-masking-requirements-visitation-restrictions-as-respiratory-virus-cases-rise/",
+   "title": "Respiratory viruses push hospitals to mask",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://virginiamercury.com/2026/12/17/spanberger-prioritizes-education-family-centric-spending-in-inaugural-budget-proposal/",
+   "title": "Spanberger presents her budget amendments",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+   "title": "Lockout talks pause until January",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://prologue.blogs.archives.gov/2015/12/03/on-exhibit-abolishing-slavery",
+   "title": "Dec. 18, 1865: the 13th Amendment certified",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery",
+   "title": "A new American mammal, weighing about a penny",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
+   "title": "The Colosseum's erased inscription, reread",
+   "date": "2026-12-18"
+  },
+  {
+   "url": "https://today.marquette.edu/2026/12/marquette-law-school-poll-finds-approval-of-u-s-supreme-court-rises-to-49-partisan-differences-on-the-courts-work-remain-strong/",
+   "title": "Marquette Dec 2-9: SCOTUS approval 49%",
+   "date": "2026-12-18"
   }
  ]
 }
