@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "url": "https://www.medicaleconomics.com/view/house-passes-medicare-advantage-prior-authorization-reform-physicians-press-senate",
-   "title": "House passes MA prior authorization bill H.R. 3514; Senate pending",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-december-3-2026",
-   "title": "MLN Dec 3: SNF wage index TEP nominations; MSSP Part B cost-sharing support window",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43128040/",
-   "title": "Symptom burden and hospice use in NH decedents (JAGS)",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43132082/",
-   "title": "ROCKet perioperative ketamine and chronic post-surgical pain (Lancet)",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43126475/",
-   "title": "Heat-related illness and Alzheimer disease, Japan (Age Ageing)",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43126474/",
-   "title": "Value of informal dementia care in US (Age Ageing)",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
-   "title": "Trump signs permitting reform law",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
-   "title": "Huang Senate Banking testimony",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "http://www.rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up",
-   "title": "Spending package talks ahead of Dec 11 deadline",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://virginiamercury.com/2026/12/03/dominion-proposes-largest-ever-increase-of-solar-and-storage-projects-in-latest-clean-energy-plan/",
-   "title": "Dominion 2,800 MW solar and storage filing",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://augustafreepress.com/news/staunton-high-school-ptsa-wins-grant-for-storm-student-voice-action-initiative/",
-   "title": "Staunton High PTSA $3,000 grant",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://www.baltimoresun.com/2026/12/03/camden-yards-staff-ushers-mlb-lockout-orioles/",
-   "title": "Camden Yards staff and MLB lockout",
-   "date": "2026-12-04"
-  },
-  {
-   "url": "https://www.history.com/this-day-in-history/december-4/washington-bids-farewell-to-his-officers",
-   "title": "Dec 4 1783 Washington farewell at Fraunces Tavern",
-   "date": "2026-12-04"
-  },
-  {
    "url": "https://augustafreepress.com/news/maga-judge-splits-hairs-on-challenge-to-virginia-abortion-rights-amendment/",
    "title": "Tazewell judge declines to block Virginia abortion rights amendment certification",
    "date": "2026-12-05"
@@ -1029,6 +964,76 @@
    "url": "https://today.marquette.edu/2026/12/marquette-law-school-poll-finds-approval-of-u-s-supreme-court-rises-to-49-partisan-differences-on-the-courts-work-remain-strong/",
    "title": "Marquette Dec 2-9: SCOTUS approval 49%",
    "date": "2026-12-18"
+  },
+  {
+   "url": "https://www.dailypress.senate.gov/friday-december-18-2026/",
+   "title": "Senate no Friday vote on health package; weekend session",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://www.msms.org/news/urgent-senate-action-needed-prevent-medicare-physician-payment-cuts",
+   "title": "AMA alert: UC needed, 2.3% cut April 1 2027",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://taxnews.ey.com/news/2026-2703-what-to-expect-in-washington-december-18",
+   "title": "EY Dec 18: Hawley hold on health package",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+   "title": "Farm bill passes Senate 88-9",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://abc7news.com/story/senate-passes-5-year-farm-bill-shore-food-agriculture-support-trump-says-hell-sign/20175636/",
+   "title": "AP: Senate passes farm bill, Trump to sign",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://abcnews.com/US/wireStory/house-ethics-committee-refers-cory-mills-criminal-probe-139037745",
+   "title": "AP: Ethics refers Cory Mills to DOJ",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+   "title": "NPR: Ethics refers Cory Mills to DOJ",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://augustafreepress.com/news/virginia-breeze-bus-service-offers-second-daily-trip-as-part-of-i-64-congestion-relief-plan/",
+   "title": "Virginia Breeze second daily trip from Dec 21",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://augustafreepress.com/news/senate-passes-bill-that-would-open-second-emergency-access-route-at-wintergreen/",
+   "title": "Wintergreen Emergency Egress Act to president",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://cardinalnews.org/2026/12/18/census-bureau-virginia-now-sees-its-slowest-population-growth-since-the-depression-two-factors-explain-this/",
+   "title": "Virginia slowest population growth since 1933",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://cardinalnews.org/2026/12/18/virginia-lawmakers-aim-to-join-a-nationwide-push-to-limit-or-ban-ndas-for-data-centers/",
+   "title": "Virginia bills to limit data center NDAs",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://www.nps.gov/vafo/learn/historyculture/valley-forge-history-and-significance.htm",
+   "title": "Dec 19 1777 Valley Forge",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
+   "title": "Erra Epic 120 lost lines recovered",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/a-cougar-kitten-was-recently-spotted-in-michigan-marking-just-the-third-confirmed-cub-in-the-state-in-more-than-100-years-180990049/",
+   "title": "Michigan cougar cub, third in a century",
+   "date": "2026-12-19"
   }
  ]
 }
