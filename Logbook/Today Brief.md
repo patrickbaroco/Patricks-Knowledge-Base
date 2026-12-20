@@ -2,8 +2,8 @@
 type: brief
 brief_date: 2026-12-19
 generated: "2026-12-19T06:15"
-plan_status: provisional
-headline: "Patrick, a clear, cold Saturday with nothing on the calendar; tomorrow's milder afternoon is the one to give the South River."
+plan_status: "replanned 8:47"
+headline: "Patrick, a clear, cold Saturday with nothing on the calendar; tomorrow is a ski day at Snowshoe."
 discretionary_hours: 0
 voice_applied: []
 day_start: "07:00"
@@ -38,7 +38,7 @@ about: >-
 ## Today
 
 **Decisions**
-1. Fish Sunday afternoon rather than today? *Recommend:* Sunday from about noon to 3:00, because it is 49° against today's 38°, the South River is clear and easing toward 176 cfs, and the heavy rain on 23 and 24 December will blow it out afterward ([[Fishing/South River Forecast]]).
+No decisions this evening; Sunday is a ski day at Snowshoe, so the fishing window is dropped.
 
 **Needs attention**
 1. **[Monthly sweep to Ally Savings](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96)** [Due Tuesday in Todoist](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96) as a p1: the $4,000 should move before checking absorbs it.
@@ -49,6 +49,6 @@ about: >-
 No open requests.
 
 **Schedule**
-- Nothing on the calendar today or tomorrow.
+- Sunday to Tuesday: skiing at Snowshoe, home Tuesday evening; Wednesday rounds at all three facilities; Christmas Eve and Christmas off.
 
 <small>Written 6:15am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville), NWS Snowshoe (updated 4:36am) and the South River note.</small>
