@@ -489,3 +489,13 @@ Conforming to the PRC change of the same date, at Patrick's direction. The Chart
 - **§ 2.4.1 (new) Below a minimum.** The Committee's authority and actions are unaffected, and the Chair replaces as soon as practicable.
 - **§ 9.2.** Quorum is a majority of members "in office." The two-thirds clinician floor (§ 2.3) and the three eligible members needed for a determination about an identified Practitioner (§ 9.3) are unchanged.
 - **Conformed:** CQC member guide; new PDFs in `Packet/Member Guides (2026-12-18)/`. Pre-revision copy: `_archive/cqc-charter-draft-2026-12-18-before-member-ranges.md`.
+
+
+## 2026-12-21 — the Chair votes on referrals
+
+**Patrick's decision.** The Chair now votes on a determination under Article VI. The reason the Chair stayed out (the Chair screened every referral at the PRC) no longer holds: under the PRC change the same day, the Chair takes no part at the PRC in any matter from this Committee (PRC § 12.1.2). **Goes to Jeff Wells with the PRC change.**
+
+- **§ 2.1.** "Except that the Chair takes no part in a determination under Article VI" replaced: the Chair votes on it, and takes no part at the PRC in the matter.
+- **§ 9.6.1.** "Or takes no part under § 2.1" removed.
+- **Unchanged:** Department Chairs still stay out of referral decisions in their own service line.
+- **Conformed:** CQC member guide. Pre-revision copies: `_archive/cqc-charter-draft-2026-12-21-before-chair-vote.md`, `_archive/cqc-member-guide-2026-12-21-before-chair-vote.md`.

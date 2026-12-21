@@ -52,7 +52,7 @@ Physician time is costed at $50,000 a year per weekly day, about $120 an hour. A
 
 ### Peer Review Committee
 
-**Ten voting members, seven of them paid.** The Chair of Clinical Excellence presides without a vote. The Chairs of Primary Care and Psychiatry screen referrals for their service lines and are not members.
+**Ten voting members, seven of them paid, plus the Chair.** The Chair of Clinical Excellence presides, votes and reviews cases, except those that came from the Clinical Quality Committee, and counts toward the primary care physician minimum. The Chairs of Primary Care and Psychiatry screen referrals for their service lines, are not members, and may review cases from the Reviewer Pool.
 
 | Seat | Members | Hours a month (five reviews / ten reviews) | Paid | Annual cost (five / ten) |
 |---|---|---|---|---|

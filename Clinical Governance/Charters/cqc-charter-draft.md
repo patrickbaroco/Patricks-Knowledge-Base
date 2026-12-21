@@ -32,7 +32,7 @@
 
 ## Article II — Composition
 
-**2.1 Chair.** The Chair of Clinical Excellence chairs the Committee ex officio and is not termed. **The Chair is a member and votes**, except that the Chair takes no part in a determination under Article VI, because the Chair screens every referral at the PRC. Section 9.6.1 applies to those determinations.
+**2.1 Chair.** The Chair of Clinical Excellence chairs the Committee ex officio and is not termed. **The Chair is a member and votes**, including on a determination under Article VI. The Chair takes no part at the PRC in any matter that came from this Committee (PRC § 12.1.2).
 
 **2.2 Members.** **The Committee has not fewer than eight nor more than sixteen members, counting the Chair and members ex officio.** The Chair appoints the others, for renewable terms of two years, and **may enlarge or reduce the membership within that range without amending this Charter.** A member serves until reappointed or a successor is appointed, and a person appointed in place of a departing member serves the rest of that member's term. The Chairs of the Primary Care Committee and the Psychiatry Committee are members while they hold that office. **Each takes no part in a determination under Article VI concerning a Practitioner in that Chair's service line**, because each screens that service line's referrals at the PRC.
 
@@ -369,7 +369,7 @@ The reviewer refers for the Committee and not on their own account. A reviewer w
 
 **A recused member receives no material concerning that Practitioner**, leaves before the matter is taken up, and returns when it is concluded. The Chair determines recusal, or where the Chair is affected, the unaffected members, and it is recorded. A supervising physician's own review of the charts of APCs they supervise under § 4.5.1 is unaffected.
 
-**9.6.1 Where the Chair is recused**, or takes no part under § 2.1, a member the Chair designated in advance presides and exercises the Chair's functions in that matter. For the Chair's own charts, the other members designate the presiding member.
+**9.6.1 Where the Chair is recused**, a member the Chair designated in advance presides and exercises the Chair's functions in that matter. For the Chair's own charts, the other members designate the presiding member.
 
 **9.6.2 The examining clinician** may present the examination and answer questions about it, and takes no part in deciding a correction, a disposition, or any determination under Article VI concerning an observation on a chart they examined.
 
@@ -394,5 +394,6 @@ The reviewer refers for the Committee and not on their own account. A reviewer w
 # Open items in this draft
 
 - **For Jeff Wells (2026-12-14):** the new sentences in §§ 6.5 and 7.8.2, which let a member who also serves on the PRC vote there on a matter this Committee referred (PRC § 12.1.1).
+- **For Jeff Wells (2026-12-21):** § 2.1, which now lets the Chair vote on a referral to the PRC because the Chair takes no part at the PRC in any matter from this Committee (PRC § 12.1.2, part of the PRC change for counsel the same day).
 - **Values still to be decided:** who may extend a clinical policy the Committee declines to renew, and for how long (§ 7.7.2, drafted as the Chief Medical Officer for up to ninety days); who decides where a policy's character is disputed (§ 7.7.6); the retention period (§ 8.6, counsel).
 - **Change map.** The section-by-section record of what was condensed, moved to the audit procedure, or removed in the December 2026 simplification is `Charters/simplification-change-map-2026-12.md`. The full pre-simplification text, its open items and its earlier revisions are in `_archive/before-simplification-2026-12-06/Charters/cqc-charter-draft.md`, and `cqc-charter-revisions.md` keeps the revision history.

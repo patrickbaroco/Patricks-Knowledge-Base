@@ -54,11 +54,11 @@
 
 ## Article II — Composition
 
-**2.1 Chair.** The Chair of Clinical Excellence chairs the Committee ex officio and is not termed. **The Chair presides and does not vote**, and is not counted for quorum or any voting threshold.
+**2.1 Chair.** The Chair of Clinical Excellence chairs the Committee ex officio and is not termed. **The Chair presides, is a voting member, may screen a matter and serve on its Review Panel, and is counted for quorum and every voting threshold**, except in a matter from which the Chair is recused. The Chair counts toward the range in § 2.2 and toward the minimum in § 2.4 for the Chair's own discipline. **The Chair takes no part in any matter that came from the CQC (§ 12.1.2).**
 
-**2.1.1 The Chair signs the Committee's decisions.** **After each decision that closes a review, imposes a Quality Intervention, proposes or takes a Professional Review Action, or ratifies, modifies, or ends a restriction, the Chair confirms in writing that the process this Charter requires was followed, and signs.** The signature certifies process and confers no authority over the merits. The Chair corrects a clerical defect that could not affect fairness, the findings or the disposition, and records it. **For any other defect, the Chair states it in writing and returns the matter to the Committee**, which cures it and decides again. The Chair does not substitute a different decision. Where the Chair is recused, the Vice-Chair signs under § 12.3.
+**2.1.1 The Chair signs the Committee's decisions.** **After each decision that closes a review, imposes a Quality Intervention, proposes or takes a Professional Review Action, or ratifies, modifies, or ends a restriction, the Chair confirms in writing that the process this Charter requires was followed, and signs.** The signature certifies process and confers no authority over the merits. Voting on the decision does not disqualify the signer. **No one certifies a matter in which they served on the Review Panel:** where the Chair served on it, the Vice-Chair signs, and where the Vice-Chair also served on it or is recused, a member the Committee designates who did not serve on it signs. The Chair corrects a clerical defect that could not affect fairness, the findings or the disposition, and records it. **For any other defect, the Chair states it in writing and returns the matter to the Committee**, which cures it and decides again. The person signing does not substitute a different decision. Where the Chair is recused, the Vice-Chair signs under § 12.3.
 
-**2.2 Members.** **Not fewer than eight nor more than fourteen members**, appointed by the Chair, each a licensed clinician in active clinical practice, for renewable terms of two years. **The Chair may enlarge or reduce the membership within that range without amending this Charter.** A member serves until reappointed or a successor is appointed, and a person appointed in place of a departing member serves the rest of that member's term. A member whose term ends while assigned to a matter continues in that matter until it closes.
+**2.2 Members.** **Not fewer than eight nor more than fourteen members, counting the Chair.** The Chair appoints the others, each a licensed clinician in active clinical practice, for renewable terms of two years. **The Chair may enlarge or reduce the membership within that range without amending this Charter.** A member serves until reappointed or a successor is appointed, and a person appointed in place of a departing member serves the rest of that member's term. A member whose term ends while assigned to a matter continues in that matter until it closes.
 
 **2.3 No Employment Authority.** **No person holding Employment Authority may serve on the Committee or in the Reviewer Pool.** Such a person may refer a matter, be interviewed and give information, and does not review, deliberate or vote.
 
@@ -68,9 +68,9 @@
 
 **2.5 Reviewer Pool.** **The standing membership is the reviewing body in the ordinary case.** The Chair sets its size within the range in § 2.2 so that, as far as recruitment allows, each discipline can supply a panel after one recusal. The Chair may keep a Reviewer Pool of licensed clinicians in active practice who hold no Employment Authority, drawn on where several members are conflicted or the expertise a case needs is not on the Committee. Pool membership is not a Committee appointment and carries no obligation to serve on any matter.
 
-**2.5.1 Department Chairs at screening.** **The Department Chair for the Practitioner's service line screens each referral with the Chair under § 4.3, acting for the Committee**, without a vote and without counting for quorum. A screening Department Chair is a person assisting a professional review body for purposes of 42 U.S.C. § 11111(a)(1), signs the undertaking under § 13.5, and is subject to Article XII. **A Department Chair who holds Employment Authority does not screen.** What a Department Chair learns at screening stays in the Committee's record and does not go to the department.
+**2.5.1 Department Chairs at screening.** **The Department Chair for the Practitioner's service line screens each referral with the Chair under § 4.3, acting for the Committee**, without a vote and without counting for quorum. **A Department Chair is not a member and may serve in the Reviewer Pool under § 2.5**, including as a panelist in a matter the Department Chair screened; screening decides the route and is not by itself a ground to stand aside from the review. A screening Department Chair is a person assisting a professional review body for purposes of 42 U.S.C. § 11111(a)(1), signs the undertaking under § 13.5, and is subject to Article XII. **A Department Chair who holds Employment Authority does not screen.** What a Department Chair learns at screening stays in the Committee's record and does not go to the department.
 
-**2.6 Vice-Chair.** Elected annually by the members from among themselves. Presides whenever the Chair is recused or absent and, while presiding, stands in the Chair's place under § 2.1.
+**2.6 Vice-Chair.** Elected annually by the members from among themselves. Presides whenever the Chair is recused or absent and, while presiding, exercises the Chair's functions, including under § 2.1.1, and keeps the vote of a member.
 
 **2.7 Executive Coordinator.** The Executive Coordinator of Clinical Excellence ("the Coordinator") serves the Committee; keeps its records and each hearing panel's record under Article XIII; keeps the minutes, the case register and the deadline schedule; administers notices and the periods in Articles X and XIV; and holds the reporting duties under § 15.8. The Coordinator does not vote and need not be a clinician.
 
@@ -84,7 +84,7 @@
 
 **2.7.5 Alternate.** The Chair designates an alternate, who acts where the Coordinator is unavailable or screened under § 2.9 and is subject to this section in full.
 
-**2.8 Quorum and voting.** Quorum is a majority of members in office and not recused. Except as this Charter provides otherwise, the Committee acts by a majority of members present and voting at a meeting with a quorum.
+**2.8 Quorum and voting.** Quorum is a majority of members in office and not recused. **In this section and wherever this Charter counts members, the Chair counts as a member unless recused.** Except as this Charter provides otherwise, the Committee acts by a majority of members present and voting at a meeting with a quorum.
 
 **A vote to propose a Professional Review Action under § 10.1, or to take one under § 10.7, requires a majority of all members in office and not recused, whether or not present, and is not taken with fewer than four members not recused.** Where recusal leaves fewer than four, the Chair appoints a member for that matter alone from the Reviewer Pool or, failing that, a licensed clinician in active practice who holds no Employment Authority. The appointee is subject to § 12.1, signs the undertaking under § 13.5, holds every right and duty of a member in the matter, and is named to the Practitioner, who may object under § 10.3.2.
 
@@ -163,7 +163,7 @@
 
 **Where the matter also raises a question about care the Practitioner furnished, the Committee reviews the care**, not the condition. A matter presenting fitness alone does not open. Where a restriction under Article IX is in force, § 9.7 applies. Fitness evaluation, accommodation, leave and every employment consequence are Management's.
 
-**4.3 Screening.** **The Chair and the Department Chair for the Practitioner's service line screen every referral within ten business days.** Screening decides the route, not the merits; no adverse finding is made and nothing is imposed at screening. A referral under § 4.1(a) resting on repetition after notice that arrives without the record § 11.3 requires is returned to the CQC under (a). Dispositions:
+**4.3 Screening.** **The Chair and the Department Chair for the Practitioner's service line screen every referral within ten business days.** Screening decides the route, not the merits; no adverse finding is made and nothing is imposed at screening, and **having screened a matter is not by itself a ground to stand aside from reviewing, deliberating or voting on it.** A referral under § 4.1(a) resting on repetition after notice that arrives without the record § 11.3 requires is returned to the CQC under (a). Dispositions:
 
 - (a) **No action** — not within the Committee's scope, or not supported by information capable of review;
 - (b) **Systems** — a process, staffing, tooling, or workflow condition, referred to the CQC under Article XI;
@@ -171,11 +171,11 @@
 - (d) **Open a review** — under Articles V and VI, with or without a recommendation of an agreed resolution under § 5.7; or
 - (e) **Practitioner Health** — referred under § 4.2(c), and the Committee retains nothing.
 
-**4.3.1 Substitution.** A member of the Practitioner's discipline designated by the Chair screens instead of the Department Chair where the Department Chair took part for the CQC in the work that produced the referral (§ 12.1.1), is recused or holds Employment Authority, or cannot screen within the period. Where the Chair took part in that work, the Vice-Chair screens in the Chair's place. Where care crosses service lines, the Chair may add the other Department Chair.
+**4.3.1 Substitution.** A member of the Practitioner's discipline designated by the Chair screens instead of the Department Chair where the Department Chair took part for the CQC in the work that produced the referral (§ 12.1.1), is recused or holds Employment Authority, or cannot screen within the period. In a matter that came from the CQC, the Vice-Chair screens in the Chair's place (§ 12.1.2). Where care crosses service lines, the Chair may add the other Department Chair.
 
 **4.3.2 Where those screening do not agree**, a member of the Practitioner's discipline who has taken no other part decides on the referral and the reasons each screener recorded.
 
-**4.3.3 The safety question at screening.** **Before any disposition, those screening ask whether the matter presents a risk to patients that requires action before it concludes, and record the answer.** Where it does, the matter is opened under § 4.3(d) and the Chair considers at once whether to proceed under § 9.1 or § 9.8. The answer is not a finding.
+**4.3.3 The safety question at screening.** **Before any disposition, those screening ask whether the matter presents a risk to patients that requires action before it concludes, and record the answer.** Where it does, the matter is opened under § 4.3(d) and the Chair, or the Vice-Chair under § 12.3, considers at once whether to proceed under § 9.1 or § 9.8. The answer is not a finding.
 
 **4.4 Every referral is recorded.** No referral is closed without a recorded disposition and its basis. The referrer is told that the referral was received and screened, and not the outcome.
 
@@ -219,7 +219,7 @@
 
 ## Article VI — Review Panels
 
-**6.1 Constitution.** For each opened review the Chair constitutes a Review Panel of two clinicians from the standing membership, or three where the matter warrants it and the reason is recorded. The Reviewer Pool is used only where § 6.3 or § 6.4 cannot otherwise be met.
+**6.1 Constitution.** For each opened review the Chair constitutes a Review Panel of two clinicians from the standing membership, or three where the matter warrants it and the reason is recorded. The Chair may name themself where § 6.2 and § 6.3 are met, and records it. The Reviewer Pool is used only where § 6.3 or § 6.4 cannot otherwise be met.
 
 **6.2 Eligibility.** No panelist may be subject to a recusal trigger under Article XII, have taken part for the CQC in the work that produced the referral (§ 12.1.1), hold Employment Authority, or be in direct economic competition with the Practitioner.
 
@@ -269,7 +269,7 @@
 
 **8.2.1 Focused review produces no finding.** An apparent further departure found in focused review is reported to the Committee and is a new matter under § 4.1, with its own screening, notice and Panel. The earlier matter uses what is reported only for its exit determination.
 
-**8.2.2 Request to reconsider a Quality Intervention.** **Within ten business days of the date of the letter imposing a Quality Intervention, the Practitioner may ask in writing that it be reconsidered**, on one or more of three grounds: (a) a factual error it rests on; (b) a burden out of proportion to what was found; or (c) a completion plan that cannot be carried out in practice. **The Chair and one member who did not serve on the Panel and is not recused decide on the papers, within ten business days of receiving the request**, confirming the intervention or changing its terms, period or plan; where they disagree, it stands. **A factual error bearing on the finding goes back to the Committee.** The decision is final and is not a hearing. The request does not suspend the intervention unless the Chair directs, and no inference is drawn from it.
+**8.2.2 Request to reconsider a Quality Intervention.** **Within ten business days of the date of the letter imposing a Quality Intervention, the Practitioner may ask in writing that it be reconsidered**, on one or more of three grounds: (a) a factual error it rests on; (b) a burden out of proportion to what was found; or (c) a completion plan that cannot be carried out in practice. **The Chair and one member who did not serve on the Panel and is not recused decide on the papers, within ten business days of receiving the request**, the Vice-Chair acting where the Chair served on the Panel or is recused, confirming the intervention or changing its terms, period or plan; where they disagree, it stands. **A factual error bearing on the finding goes back to the Committee.** The decision is final and is not a hearing. The request does not suspend the intervention unless the Chair directs, and no inference is drawn from it.
 
 **8.3 No indefinite intervention.** **A Quality Intervention that has been extended and reaches the end of the extension, or has run beyond six months, returns to the Committee**, which either closes it or proposes a Professional Review Action under Article X. Tier One may not be used to accomplish by accumulation what Tier Two requires process to accomplish.
 
@@ -294,11 +294,11 @@
 
 ## Article IX — Precautionary and Investigatory Restriction
 
-**9.1 Precautionary restriction: authority.** Where the Chair, with two members, concludes that failing to restrict a Practitioner's authority immediately may result in imminent danger to the health of any individual, **the Chair with those members may impose an immediate restriction** on the Practitioner's Clinical Authorization pending review, as 42 U.S.C. § 11112(c)(2) contemplates.
+**9.1 Precautionary restriction: authority.** Where the Chair, with two other members, concludes that failing to restrict a Practitioner's authority immediately may result in imminent danger to the health of any individual, **the Chair with those members may impose an immediate restriction** on the Practitioner's Clinical Authorization pending review, as 42 U.S.C. § 11112(c)(2) contemplates.
 
 **9.2 Automatic lapse.** **The restriction lapses automatically three business days after imposition unless ratified under § 9.2.1.** The Coordinator notifies every member on the day of imposition.
 
-**9.2.1 Ratification.** **Ratification is decided by the members not recused, other than those who imposed the restriction, by majority of those present and voting, with at least three present.** On ratification the Committee states the restriction's terms and the date by which the review will conclude. The Committee may modify or end the restriction at any time, on its own motion or the Practitioner's request. Whether ratification is itself a Professional Review Action is determined with counsel.
+**9.2.1 Ratification.** **Ratification is decided by the members not recused, other than the three who imposed the restriction, by majority of those present and voting, with at least three present.** On ratification the Committee states the restriction's terms and the date by which the review will conclude. The Committee may modify or end the restriction at any time, on its own motion or the Practitioner's request. Whether ratification is itself a Professional Review Action is determined with counsel.
 
 **9.3 Expedited review.** Notice under § 5.1 issues within twenty-four hours, and the Practitioner may address the Committee at the ratification meeting. **The periods in § 14.4 do not apply.** The Chair sets and records a schedule at imposition that lets the Committee decide, and give notice of any Proposed Action, before the forty-five days in § 9.5 end. The response period under § 5.2 is not shortened below ten calendar days, and is extended only at the Practitioner's request.
 
@@ -317,7 +317,7 @@ A pending hearing does not suspend the thirty-day period under § 9.4.
 
 **9.8 Investigatory restriction.**
 
-- (a) **Authority.** Where a review is open and the Chair with two members concludes that the Practitioner should not continue to furnish care in a defined area without restriction while the facts are gathered, **but the concern does not rise to imminent danger**, they may suspend or restrict the Practitioner's Clinical Authorization while the review determines whether a Professional Review Action is warranted, as 42 U.S.C. § 11112(c)(1)(B) contemplates. The terms are written at imposition and no broader than the concern requires.
+- (a) **Authority.** Where a review is open and the Chair with two other members concludes that the Practitioner should not continue to furnish care in a defined area without restriction while the facts are gathered, **but the concern does not rise to imminent danger**, they may suspend or restrict the Practitioner's Clinical Authorization while the review determines whether a Professional Review Action is warranted, as 42 U.S.C. § 11112(c)(1)(B) contemplates. The terms are written at imposition and no broader than the concern requires.
 - (b) **Fourteen days, and no more.** **It ends automatically at fourteen days, or any earlier date set at imposition, and is not extended, renewed, or imposed again on the same facts.** The Committee may end it sooner on its own motion or the Practitioner's request.
 - (c) **What may follow.** Before it ends the Committee lets it end, proposes a Professional Review Action, or, where the concern has become imminent danger and that finding is stated on the record, imposes a restriction under § 9.1. A Proposed Action does not continue it.
 - (d) **Notice.** The Practitioner receives written notice at imposition of the restriction, its terms, its end date, that a review is under way, and that it rests on no finding, with notice under § 5.1 if not already given. The Practitioner may respond in writing and ask that it end.
@@ -358,7 +358,7 @@ and who together provide discipline-matched representation: an APC's care is hea
 
 **10.3.1 Presiding officer.** The Chair may appoint a presiding officer, who need not be a clinician and may be an attorney, rules on procedure and evidence, and does not vote. Otherwise the panel elects a chair from among its members, who performs those functions and votes.
 
-**10.3.2 Objection to a panelist.** The Practitioner may object in writing, stating the ground, within five business days of learning the panel's composition. The presiding officer decides, or where there is none, the Chair, and the decision and basis are recorded.
+**10.3.2 Objection to a panelist.** The Practitioner may object in writing, stating the ground, within five business days of learning the panel's composition. The presiding officer decides, and the decision and basis are recorded. **Where the Chair voted to propose the action, the Chair appoints a presiding officer under § 10.3.1**; otherwise, where there is none, the Chair decides.
 
 **10.3.3 Counsel to the panel** advises on procedure, takes no part in deliberation on the merits, and is not the person presenting the case.
 
@@ -440,9 +440,11 @@ and who together provide discipline-matched representation: an APC's care is hea
 
 Sitting on both committees, or having read the chart where no referral arose from it, is not by itself a ground.
 
+**12.1.2 The Chair and matters from the CQC.** **The Chair recuses from every matter that came from the CQC**: a referral by the CQC under § 4.1(a), a referral arising from a concern review under § 7.8 of the CQC Charter, and a referral under § 4.5 arising from information obtained through the CQC's audit, whoever makes it, whether or not the Chair took part in the work that produced it. In such a matter the Chair does not screen, constitute the Panel, serve on it, deliberate or vote, and § 12.3 applies. The Coordinator records at intake whether a matter came from the CQC; a question about it is determined under § 12.4 by the members.
+
 **12.2 Effect.** The recused person receives no case materials, leaves before deliberation, and returns when the matter concludes. The minutes record the departure and return.
 
-**12.3 Chair recusal.** Where the Chair is recused, the Vice-Chair screens, constitutes the Panel, presides, confirms and signs under § 2.1.1, and exercises the Chair's other functions, and the Chair receives nothing in the matter.
+**12.3 Chair recusal.** Where the Chair is recused, the Vice-Chair screens, constitutes the Panel, presides, confirms and signs under § 2.1.1, exercises the Chair's other functions, and votes as a member, and the Chair receives nothing in the matter and is not counted under § 2.8.
 
 **12.4 Determination.** By the Chair, or where the Chair is affected, by a majority of the unaffected members, and recorded.
 
@@ -540,5 +542,6 @@ Sitting on both committees, or having read the chart where no referral arose fro
 # Open items in this draft
 
 - **For Jeff Wells (2026-12-14):** § 12.1.1 and the changes to §§ 4.3.1, 6.2, 10.3(b) and 12.1 that go with it. A member who took part for the CQC in a referral may now vote on it here, and is kept off screening, the Review Panel and any hearing panel. Counsel to confirm this wording sits within the HCQIA hearing standard (42 U.S.C. § 11112(b)(3)(A)(iii)) and each state's committee statute, and whether a CQC clinician who examined the charts should be treated differently from one who only joined in the decision to refer.
+- **For Jeff Wells (2026-12-21):** the Chair as a voting member (§§ 2.1, 2.1.1, 2.6, 2.8), able to screen and review the same matter (§§ 2.5.1, 4.3, 6.1), and recused from every matter that came from the CQC (new § 12.1.2, §§ 4.3.1, 12.3), with the companion changes in §§ 8.2.2, 9.1, 9.2.1, 9.8 and 10.3.2. Counsel to confirm (a) that a Chair who voted to propose an action may still constitute the hearing panel under § 10.3, with objections then decided by an appointed presiding officer; (b) that certification under § 2.1.1 by a member who voted, but did not serve on the Panel, is sound; and (c) that a Department Chair may screen a matter and then review it from the Reviewer Pool.
 - **Values still to be decided:** the mandatory-referral list in § 4.2(a); the circumstances that trigger notice to counsel in § 15.11.1; the retention period in § 13.8; whether Data Bank queries under § 15.12 become standing practice. All four are for Jeff Wells, with Patrick on § 4.2(a).
 - **Change map.** The section-by-section record of what was condensed, moved, or removed in the December 2026 simplification is `Charters/simplification-change-map-2026-12.md`. The pre-simplification text, its open items (1–76) and earlier revisions are in `_archive/before-simplification-2026-12-06/Charters/prc-charter-draft.md`, and `prc-charter-revisions.md` keeps the revision history.

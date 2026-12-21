@@ -29,7 +29,7 @@ Few medical groups publish their peer review charters, and I found none from a p
 | Area | Eventus | Common practice | Where Eventus sits | Does it matter? |
 |---|---|---|---|---|
 | APC review | APC + physician panel; APC seats on the PRC | Peer = same or similar profession (TriHealth); Stanford uses an APP leader plus an APP peer | In line, arguably stronger | No |
-| Who sits | No one holding Employment Authority; Chair presides without a vote | Department chairs and executives usually sit and vote | More protective, unusual | Low. It helps independence and costs some operational knowledge in the room |
+| Who sits | No one holding Employment Authority; Chair votes and reviews, but takes no part in cases from the CQC | Department chairs and executives usually sit and vote | More protective, unusual | Low. It helps independence and costs some operational knowledge in the room |
 | Who may refer | Anyone, directly | Anyone (TriHealth: "any person/group") | In line | No |
 | Audit referral threshold | Referral only on adopted criteria, after notice, a sixty-day period and a follow-up look; direct referral always open | One indicator trigger leads straight to case review | More protective, unusual, slower | **Yes, moderately** (see 1) |
 | Review timelines | Panel 60 days, decision 15 | Stanford goal 120 days; TriHealth "timely" | Faster than most | No |

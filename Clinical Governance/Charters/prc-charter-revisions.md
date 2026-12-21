@@ -726,3 +726,25 @@ Patrick, after the benchmark against comparable charters (`Reference/benchmark-a
 - **§ 2.8.** Quorum, and the Professional Review Action threshold, count members "in office and not recused." The four-member floor for a Professional Review Action vote and the appointment for a single matter are unchanged.
 - **Checked, no change:** § 6.1–6.5 (panels), § 9.2.1 (three present to ratify), § 10.3 (hearing panel of at least three non-members), § 12.1.1.
 - **Conformed:** PRC member guide (members, discipline mix, and the reason paragraph that said the physician floor was three); new PDFs in `Packet/Member Guides (2026-12-18)/`. The cost and case-time pages still plan for ten members, which sits inside the range. Pre-revision copy: `_archive/prc-charter-draft-2026-12-18-before-member-ranges.md`.
+
+## 2026-12-21 — the Chair votes and reviews, except in matters from the CQC
+
+**Patrick's decision.** Experienced physician reviewers are scarce, and the Chair is one. The Chair now votes, may screen a matter and sit on its Review Panel, and counts for quorum and voting thresholds. Screening decides the route and not the merits, so screening a matter does not bar reviewing it (Patrick). **The Chair takes no part in any matter that came from the CQC**, where the Vice-Chair presides and signs. Department Chairs stay non-member screeners and may serve in the Reviewer Pool, including on matters they screened. **This change goes to Jeff Wells for review** (open item dated 2026-12-21).
+
+- **§ 2.1.** "Presides and does not vote" replaced: the Chair is a voting member, in addition to the § 2.2 range and not counted toward the § 2.4 minimums, and takes no part in matters from the CQC (§ 12.1.2).
+- **§ 2.1.1.** No one certifies a matter whose Review Panel they served on: the Vice-Chair signs where the Chair served, and a member the Committee designates where the Vice-Chair also served or is recused. Voting does not disqualify the signer.
+- **§ 2.5.1.** Department Chairs may serve in the Reviewer Pool, including on a matter they screened.
+- **§ 2.6.** The presiding Vice-Chair exercises the Chair's functions and keeps a member's vote.
+- **§ 2.8.** The Chair counts as a member unless recused. The four-member floor and the majority-of-all threshold are unchanged in wording and now include the Chair.
+- **§ 4.3.** Screening a matter is not by itself a ground to stand aside from it.
+- **§ 4.3.1.** "Where the Chair took part in that work" replaced by the Vice-Chair screening in every matter from the CQC.
+- **§ 4.3.3.** The Vice-Chair considers Article IX where the Chair is recused.
+- **§ 6.1.** The Chair may name themself to a Review Panel, recorded.
+- **§ 8.2.2.** The Vice-Chair decides a reconsideration request in the Chair's place where the Chair served on the Panel.
+- **§§ 9.1, 9.2.1, 9.8.** "The Chair with two members" is now "two other members"; ratification excludes all three who imposed.
+- **§ 10.3.2.** Where the Chair voted to propose the action, the Chair appoints a presiding officer, who decides objections.
+- **§ 12.1.2 (new).** The Chair recuses from every matter from the CQC: § 4.1(a) referrals, referrals from a CQC concern review, and § 4.5 referrals arising from the audit. The Coordinator records the source at intake.
+- **§ 12.3.** The Vice-Chair votes as a member; the recused Chair is not counted.
+- **Checked, no change:** § 10.3 (the Chair, or the Vice-Chair under § 12.3, still constitutes the hearing panel; Jeff asked to confirm), § 12.1.1.
+- **Conformed:** PRC member guide. Not yet conformed (listed for Patrick): CQC § 2.1, whose stated reason ("because the Chair screens every referral at the PRC") no longer holds; the Seat Map; `two-paths/B1-how-it-works-ceo.md`; `Packet/clinician-path.html`; the committee time and cost pages; `Reference/benchmark-against-comparable-charters-2026-12.md`; `_build/packet/07.md`. PDFs not rebuilt. Pre-revision copies: `_archive/prc-charter-draft-2026-12-21-before-chair-vote.md`, `_archive/prc-member-guide-2026-12-21-before-chair-vote.md`.
+- **Follow-up the same day (Patrick):** the Chair counts toward the § 2.2 range and toward the § 2.4 minimum for the Chair's own discipline (§§ 2.1, 2.2; guide conformed). CQC § 2.1 now lets the Chair vote on referrals (CQC revision record). Seat Map, B1 How It Works, clinician path, time and cost pages and the benchmark conformed, and the packet PDFs rebuilt.

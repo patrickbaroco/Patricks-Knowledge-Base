@@ -63,8 +63,8 @@ Plus two temporary instruments that sit outside the ladder altogether:
 
 | Instrument | Who does it | Restricts practice? | Reportable? |
 |---|---|---|---|
-| **Precautionary restriction** (§ 9.1) | Chair + two members, immediately | Yes, temporarily | Possibly, if it stays in force past 30 days |
-| **Investigatory restriction** (§ 9.8) | Chair + two members, while a review is open | Yes, for no more than 14 days | Not on its own; counted with any precautionary restriction that follows it |
+| **Precautionary restriction** (§ 9.1) | Chair + two other members, immediately | Yes, temporarily | Possibly, if it stays in force past 30 days |
+| **Investigatory restriction** (§ 9.8) | Chair + two other members, while a review is open | Yes, for no more than 14 days | Not on its own; counted with any precautionary restriction that follows it |
 
 Three definitions worth fixing in your head:
 
@@ -78,18 +78,18 @@ Three definitions worth fixing in your head:
 
 | | |
 |---|---|
-| **Chair** | The Chair of Clinical Excellence, by virtue of the office. **Presides and does not vote**, and is not counted for quorum or any voting threshold (§ 2.1). Signs each decision (§ 2.1.1). |
-| **Members** | Between eight and fourteen, appointed by the Chair, who can add or drop seats within that range without amending the Charter. **All must be licensed clinicians in active practice.** Two-year terms, renewable; a member stays on until reappointed or replaced, someone appointed in a departing member's place serves out that term, and a member finishes any case already assigned (§ 2.2). |
+| **Chair** | The Chair of Clinical Excellence, by virtue of the office. **Presides and votes**, and is counted for quorum and every voting threshold. May screen a matter, sit on its panel and vote on it. **Takes no part in any matter that came from the Quality Committee** (§§ 2.1, 12.1.2). Signs each decision, unless the Chair sat on its panel (§ 2.1.1). Counts toward the eight to fourteen members and toward the minimum for the Chair's own discipline. |
+| **Members** | Between eight and fourteen, counting the Chair. The Chair appoints the rest and can add or drop seats within that range without amending the Charter. **All must be licensed clinicians in active practice.** Two-year terms, renewable; a member stays on until reappointed or replaced, someone appointed in a departing member's place serves out that term, and a member finishes any case already assigned (§ 2.2). |
 | **Discipline mix** | At least two primary care physicians, two primary care advanced practice clinicians (APCs), two psychiatrists and two APCs practising in psychiatry (§ 2.4). If membership drops below a minimum, the Committee keeps working and the Chair fills the gap, using the Reviewer Pool or an outside reviewer for panels in the meantime (§ 2.4.1). Nurse practitioners and physician assistants are both APCs, and the Charter treats them as peers (§ 1.6(i)). |
-| **Vice-Chair** | Elected annually from the members; presides whenever the Chair is recused or absent, and while presiding stands in the Chair's place and does not vote in that matter (§ 2.6). |
+| **Vice-Chair** | Elected annually from the members; presides whenever the Chair is recused or absent, does what the Chair would do in that matter, and still votes (§ 2.6). Presides over every matter that came from the Quality Committee (§ 12.1.2). |
 | **Reviewer Pool** | An optional list of practising clinicians the Chair may keep, drawn on where several members are conflicted or the expertise a case needs is not on the Committee (§ 2.5). It may be empty. Pool membership is not a Committee appointment and carries no obligation to take a particular matter. **Members review**; the Pool is the fallback, and an external reviewer sits behind it. |
 | **Coordinator** | The Executive Coordinator of Clinical Excellence. Keeps the records, runs the notices and the clocks, maintains the case register. Non-voting (§ 2.7). |
 
 **Nobody with Employment Authority serves — on the Committee or in the Pool** (§ 2.3). They may refer matters, be interviewed, and give information, and they are protected by federal law when they do. They do not review, deliberate, or vote.
 
-**Voting** (§ 2.8): a quorum is a majority of members not recused, and ordinary business goes by majority of those present. **A vote to propose a Professional Review Action, and a vote to take one, needs a majority of all members not recused, whether or not they turn up, and is not taken with fewer than four members not recused.** Where recusals leave fewer than four, the Chair appoints a member for that matter alone, from the Pool or, if the Pool cannot supply one, a clinician who would be eligible for it; the clinician under review is told the name and may object. Sitting on the panel is not a reason to recuse from the vote; a member who served on the panel votes as a member, is not bound by the proposal they helped write, and records it if they have changed their mind.
+**Voting** (§ 2.8): the Chair counts as a member unless recused. A quorum is a majority of members not recused, and ordinary business goes by majority of those present. **A vote to propose a Professional Review Action, and a vote to take one, needs a majority of all members not recused, whether or not they turn up, and is not taken with fewer than four members not recused.** Where recusals leave fewer than four, the Chair appoints a member for that matter alone, from the Pool or, if the Pool cannot supply one, a clinician who would be eligible for it; the clinician under review is told the name and may object. Sitting on the panel is not a reason to recuse from the vote; a member who served on the panel votes as a member, is not bound by the proposal they helped write, and records it if they have changed their mind.
 
-**What the Chair's signature means** (§ 2.1.1). After each decision that closes a review, imposes an intervention, proposes or takes a Professional Review Action, or ratifies, modifies, or ends a restriction, the Chair confirms in writing that the process in the Charter was followed, and signs the decision. The signature certifies process. It is not a vote and gives no say over the merits. The Chair may correct a clerical slip that could not affect fairness, the findings or the outcome, and records it. For any other defect, the Chair states it in writing and returns the matter to the Committee, which cures the defect and decides again; the Chair does not substitute a different result. The Chair also chairs the Quality Committee, whose audit is one source of matters here, and keeping the Chair's view out of this Committee's findings means no one person stands at both ends of the same matter. The Chair still screens, constitutes panels, proposes agreed resolutions, and joins two members in imposing a precautionary or investigatory restriction.
+**What the Chair's signature means** (§ 2.1.1). After each decision that closes a review, imposes an intervention, proposes or takes a Professional Review Action, or ratifies, modifies, or ends a restriction, the Chair confirms in writing that the process in the Charter was followed, and signs the decision. The signature certifies process and gives no say over the merits. **No one certifies a matter whose panel they sat on**: if the Chair sat on the panel, the Vice-Chair signs, and if the Vice-Chair did too, another member the Committee names. The Chair may correct a clerical slip that could not affect fairness, the findings or the outcome, and records it. For any other defect, the Chair states it in writing and returns the matter to the Committee, which cures the defect and decides again; the signer does not substitute a different result. The Chair screens, constitutes panels, may sit on a panel, votes, and joins two other members in imposing a precautionary or investigatory restriction, in every matter except those that came from the Quality Committee (§ 12.1.2).
 
 **Meetings** are monthly, and the Chair may cancel one with nothing before it (§ 2.10). Screening runs continuously between meetings and does not wait for one. The Chair can call a special meeting on two business days' notice, or on less where an emergency restriction is in play, and the Committee must convene within three business days of an emergency restriction and within fifteen days of a hearing panel's recommendation. Meetings are held in executive session and are never recorded; you may attend electronically if everyone can hear and be heard and confidentiality is kept (§ 2.11).
 
@@ -146,9 +146,9 @@ Four things to hold onto:
 
 The Chair and the Department Chair for the clinician's service line (primary care or psychiatry) screen every referral within ten business days. **Screening decides the route, not the merits** (§ 4.3). No finding adverse to anyone is made at screening, and nothing is imposed there.
 
-**The Department Chair screens for this Committee and is not a member of it** (§ 2.5.1). They do not vote, sign the same confidentiality undertaking as members, and are bound by the same recusal rules. Nothing they learn at screening goes back to the department. Screening this way means the members who vote come to an opened review without having screened it.
+**The Department Chair screens for this Committee and is not a member of it** (§ 2.5.1). They do not vote, sign the same confidentiality undertaking as members, and are bound by the same recusal rules. Nothing they learn at screening goes back to the department. **A Department Chair may also serve in the Reviewer Pool**, and may be drawn on to review a matter they screened, because screening decides only the route (§ 2.5.1).
 
-**A member of the clinician's discipline screens instead** where the Department Chair took part in the Quality Committee's work that produced the referral, since both Department Chairs sit on the Quality Committee (the Vice-Chair screens in the Chair's place on the same ground); and where the Department Chair is recused, unavailable, or holds employment authority (§ 4.3.1). **Where care crosses service lines**, the Chair may add the other Department Chair; a primary care clinician's antipsychotic prescribing is the usual example (§ 4.3.1). **Where the screeners disagree**, a member of the clinician's discipline who took no other part decides (§ 4.3.2).
+**A member of the clinician's discipline screens instead** where the Department Chair took part in the Quality Committee's work that produced the referral, since both Department Chairs sit on the Quality Committee (the Vice-Chair screens in the Chair's place in every matter that came from the Quality Committee, § 12.1.2); and where the Department Chair is recused, unavailable, or holds employment authority (§ 4.3.1). **Where care crosses service lines**, the Chair may add the other Department Chair; a primary care clinician's antipsychotic prescribing is the usual example (§ 4.3.1). **Where the screeners disagree**, a member of the clinician's discipline who took no other part decides (§ 4.3.2).
 
 | Disposition | Meaning | Where it goes |
 |---|---|---|
@@ -236,7 +236,7 @@ Within five business days of the decision to open, the clinician gets written no
 
 ## Step 6 — The panel (Article VI)
 
-**Constitution.** Two members, chosen by the Chair, with a third where the matter warrants it and the reason is recorded. The Reviewer Pool is used only where discipline matching or setting experience cannot be met from the membership (§ 6.1).
+**Constitution.** Two members, chosen by the Chair, who may name themself (§ 6.1), with a third where the matter warrants it and the reason is recorded. The Reviewer Pool is used only where discipline matching or setting experience cannot be met from the membership (§ 6.1).
 
 **Eligibility** (§ 6.2). No panelist may be subject to a recusal trigger, have taken part for the Clinical Quality Committee in the work that produced the referral, hold Employment Authority, or be in direct economic competition with the clinician under review.
 
@@ -341,7 +341,7 @@ Three consequences:
 
 **Teaching points come with every outcome** (§ 8.5.2). The clinician receives every teaching point the review identified, labelled as such and placed after any finding. A teaching point is not a finding, requires nothing, counts toward nothing, does not show the clinician was on notice of anything later, and goes to no one else. When the care met the standard, the closing letter says so plainly and acknowledges the sound care the review found, including in the sample (§ 8.5). Every letter answers five questions in plain language: what was reviewed, what was concluded, what the clinician must do, how to challenge or correct it, and what happens next (§ 13.4).
 
-**A clinician may ask to reconsider a Quality Intervention** (§ 8.2.2), in writing, within ten business days of the letter's date, on three grounds only: a factual error it rests on, a burden out of proportion to what was found, or a plan that cannot be carried out in practice. The Chair and one member who did not sit on the panel and is not recused decide on the papers within ten business days; if they disagree, the intervention stands. A factual error that bears on the finding goes back to the Committee. This is not a hearing, the request does not pause the intervention unless the Chair says so, and no inference is drawn from making it.
+**A clinician may ask to reconsider a Quality Intervention** (§ 8.2.2), in writing, within ten business days of the letter's date, on three grounds only: a factual error it rests on, a burden out of proportion to what was found, or a plan that cannot be carried out in practice. The Chair (or the Vice-Chair, if the Chair sat on the panel) and one member who did not sit on the panel and is not recused decide on the papers within ten business days; if they disagree, the intervention stands. A factual error that bears on the finding goes back to the Committee. This is not a hearing, the request does not pause the intervention unless the Chair says so, and no inference is drawn from making it.
 
 ### The rules that keep an intervention from becoming permanent
 
@@ -383,7 +383,7 @@ Three consequences:
 - holds no Employment Authority, has no recusal trigger, and is not in direct economic competition with the clinician;
 - together with the others, matches the clinician's discipline.
 
-**A member of the Clinical Quality Committee may sit where they took no part in the audit behind the matter.** Members of this Committee may not, because this Committee takes the final action and the panel is the independent step between its proposal and its decision. The Chair may appoint a presiding officer, who may be an attorney, rules on procedure and evidence, and does not vote (§ 10.3.1). The clinician may object to a panelist (§ 10.3.2).
+**A member of the Clinical Quality Committee may sit where they took no part in the audit behind the matter.** Members of this Committee may not, because this Committee takes the final action and the panel is the independent step between its proposal and its decision. The Chair may appoint a presiding officer, who may be an attorney, rules on procedure and evidence, and does not vote (§ 10.3.1). The clinician may object to a panelist (§ 10.3.2). If the Chair voted to propose the action, the Chair appoints a presiding officer, who decides any objection.
 
 **At the hearing** (§ 10.5) the clinician may be represented, by an attorney or anyone else. A record is made and the clinician may have a copy. **The Committee's representative bears the burden of establishing the factual basis for the action by a preponderance of the evidence**; the clinician does not have to prove the action unwarranted. The panel is not bound by rules of evidence.
 
@@ -457,6 +457,8 @@ Second, where notice of a proposed action restricting Clinical Authorization wen
 **Why a former monitor is disqualified.** Someone who has spent months in case discussion with a clinician, or reading their charts, has formed views that are not on the record of the next matter. The departures that produce interventions do recur, so the next matter is a real prospect. The cost is one panelist per subsequent matter, which the Pool absorbs.
 
 **Serving on both committees** (§ 12.1.1). Some clinicians sit on both committees, and experienced reviewers are scarce, so a member's Quality Committee work does not by itself take them out of a case here. If you examined the charts in the Quality Committee's audit, reviewed the concern for it, or joined in its decision to refer, you may explain the referral record to this Committee, and you deliberate and vote like any other member. You do not screen the matter, sit on its Review Panel, or sit on or advise a hearing panel, and you say nothing about the Quality Committee's discussion. That work was done for the organization. **It is different if you raised the concern yourself, or saw the care or events**: then you recuse. Sitting on both committees, or having read a chart that produced no referral, is not a conflict. *The wording of this rule is with counsel for review.*
+
+**The Chair and matters from the Quality Committee** (§ 12.1.2). The Chair leads the Quality Committee, so the Chair takes no part here in any matter that came from it: a referral under the Audit Referral Policy, a referral from a concern review, or any referral built on what the audit turned up, whoever makes it. The Chair does not screen it, choose its panel, sit on the panel, deliberate or vote, and the Vice-Chair presides and signs. The Coordinator records at intake whether a matter came from the Quality Committee. *This rule is with counsel for review.*
 
 **Recusal means exclusion, not just abstention** (§ 12.2). The recused person does not receive the materials, leaves before deliberation, and does not return until the matter concludes. The minutes record the departure and the return. **Where the Chair is recused, the Vice-Chair does everything the Chair would have done in that matter, and the Chair receives no materials in it** (§ 12.3).
 
@@ -554,11 +556,11 @@ Nurse practitioners and physician assistants are treated as peers because their 
 
 The same procedure applies to physicians and APCs by choice. The federal protections are framed around review of physicians and reach review of other clinicians less certainly, and the Charter does not tier its process by discipline to follow them (§ 1.7).
 
-The Chair also chairs the Clinical Quality Committee, whose audit is one source of referrals here. The Chair presides without a vote so that no one person stands at both ends of a matter (§ 2.1).
+The Chair votes and reviews because experienced physician reviewers are scarce and the Chair is one of them (§ 2.1). Screening only decides which route a referral takes, so screening a matter does not stop the Chair from reviewing it (§ 4.3). The Chair also chairs the Clinical Quality Committee, whose audit is one source of referrals here, so the Chair stays out of every matter that came from it. That way no one person stands at both ends of a matter: the person whose committee sent it is not the one who judges it (§ 12.1.2). The person who certifies the process did not sit on the panel whose work is being certified (§ 2.1.1).
 
 The Charter sets a range and minimums rather than a fixed number so that the Committee can grow or shrink with case volume and recruitment without an amendment (§§ 2.2, 2.4). The minimums keep at least four physicians on the Committee, so a physician matter can still be paneled from the membership after one recusal, and keep every discipline able to supply its half of a matched panel. The Chair aims for enough members in each discipline to cover a recusal without the Pool (§ 2.5). The Reviewer Pool exists so that discipline and setting matching can be met as membership and case mix change, and so that review capacity can grow with volume (§ 2.5).
 
-Department Chairs screen so that the Committee's members stay clear of a matter until a review opens, and so that the first decision is made by a clinician who knows how that service line practises (§ 2.5.1).
+Department Chairs screen so that the first decision is made by a clinician who knows how that service line practises (§ 2.5.1). They stay out of the membership so the committee is not led by department leadership, and they serve in the Reviewer Pool so their experience is available where a case needs it.
 
 Minutes identify each document reviewed because Ohio courts require document-level proof that a record falls within a committee's work, and do not accept general descriptions (§ 2.11).
 
@@ -675,15 +677,15 @@ Counsel's question is about the organization's legal position, and the Committee
 
 **Clinical monitor** — the person who runs the clinical side of a Tier One intervention and reports facts about it. Reports to the Committee only, decides nothing.
 
-**Department Chair** — the chair of the Primary Care Committee or the Psychiatry Committee. Screens referrals for their service line with the Chair; not a member and does not vote.
+**Department Chair** — the chair of the Primary Care Committee or the Psychiatry Committee. Screens referrals for their service line with the Chair; not a member and does not vote. May serve in the Reviewer Pool.
 
 **Employment Authority** — the power to hire, fire, discipline, set pay, evaluate for pay, or direct assignments. Anyone holding it is excluded from the Committee, from the Pool, and from monitoring.
 
 **Hearing panel** — at least three clinicians who are not Committee members and took no part in the review, the audit, or the decision to propose. Hears a proposed Professional Review Action and recommends. The Committee accepts the recommendation except on the three grounds in § 10.7(b).
 
-**Investigatory restriction** — a restriction of up to fourteen days, imposed by the Chair and two members while a review is open, for a concern short of imminent danger. Ends on its own, is never extended or repeated on the same facts, and rests on no finding.
+**Investigatory restriction** — a restriction of up to fourteen days, imposed by the Chair and two other members while a review is open, for a concern short of imminent danger. Ends on its own, is never extended or repeated on the same facts, and rests on no finding.
 
-**Precautionary restriction** — an immediate, temporary restriction imposed by the Chair and two members where waiting could put someone in danger. Lapses in three business days unless ratified by members who did not impose it.
+**Precautionary restriction** — an immediate, temporary restriction imposed by the Chair and two other members where waiting could put someone in danger. Lapses in three business days unless ratified by members who did not impose it.
 
 **Professional Review Action ("Tier Two")** — a formal action restricting Clinical Authorization. The Committee's to propose and, after notice and hearing rights, to take. Capable of being reportable.
 

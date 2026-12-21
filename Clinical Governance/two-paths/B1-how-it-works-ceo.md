@@ -29,7 +29,7 @@ The Committee can close a review with no finding. It can also agree an education
 
 Neither restriction rests on a finding. Management is told the same day so that schedules can follow it. A restriction lasting more than thirty days, counting both kinds together, may have to be reported to the National Practitioner Data Bank.
 
-The Chair of Clinical Excellence presides over the Committee and does not vote. After each decision, the Chair confirms the required process was followed and signs the decision. If the Chair is recused, the Vice-Chair takes that role.
+The Chair of Clinical Excellence presides over the Committee, votes, and may review cases. The Chair takes no part in any case that came from the Clinical Quality Committee, so the person whose committee sent a case never judges it; the Vice-Chair presides over those cases. After each decision, the Chair confirms the required process was followed and signs the decision. If the Chair reviewed the case or is recused, the Vice-Chair signs.
 
 No one who holds Employment Authority sits on the Committee or reviews a case. Supervisors may raise concerns and provide information, but they do not judge the care of the clinicians they supervise.
 

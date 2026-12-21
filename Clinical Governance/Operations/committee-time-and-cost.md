@@ -44,7 +44,7 @@ Physician time is costed at $50,000 a year per weekly day, about $120 an hour. A
 
 **Five primary care APCs, so no one is asked for more than about 2 hours a month.** The APCs carry full clinical loads. The committee is sized so a slow month for one member does not stall a review cycle.
 
-**One primary care physician seat, with an alternate paid only when called.** The Chair of Clinical Excellence and the Chair of Primary Care screen referrals at the Peer Review Committee, so they take no part in the Clinical Quality Committee's decision to refer a primary care clinician. The primary care physician member is the primary care physician voice in those decisions, and the alternate covers absence or conflict.
+**One primary care physician seat, with an alternate paid only when called.** The Chair of Primary Care screens referrals at the Peer Review Committee, so takes no part in the Clinical Quality Committee's decision to refer a primary care clinician. The primary care physician member and the Chair of Clinical Excellence are the primary care physician voices in those decisions, and the alternate covers absence or conflict.
 
 **A small planning group protects the clinicians' time.** The three chairs and one member meet monthly with education, Outcomes Centered Health, operations and analytics. They take requests and prepare the committee's business. The full committee then meets for an hour to decide what has been prepared. Decisions stay with the full committee.
 
@@ -52,7 +52,7 @@ Time runs heavier in the weeks before each quarter's EQuIP measures and the quar
 
 ### Peer Review Committee
 
-**Ten voting members, seven of them paid.** The Chair of Clinical Excellence presides without a vote. The Chairs of Primary Care and Psychiatry screen referrals for their service lines and are not members.
+**Ten voting members, seven of them paid, plus the Chair.** The Chair of Clinical Excellence presides, votes and reviews cases, except those that came from the Clinical Quality Committee, and counts toward the primary care physician minimum. The Chairs of Primary Care and Psychiatry screen referrals for their service lines, are not members, and may review cases from the Reviewer Pool.
 
 | Seat | Members | Hours a month (five reviews / ten reviews) | Paid | Annual cost (five / ten) |
 |---|---|---|---|---|
