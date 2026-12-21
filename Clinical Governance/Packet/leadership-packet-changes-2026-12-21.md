@@ -3,14 +3,14 @@ title: Leadership Packet — Summary of Changes, 2026-12-21
 type: packet
 created: 2026-12-21
 audience: Ben Wanamaker, Cary Trainor, Jen Rucci, Jeff Wells
-status: draft, hold until Jeff Wells has reviewed PRC §§ 12.1.1 and 12.1.2
+status: ready to send (Jeff Wells approved, per Patrick 2026-12-21)
 ---
 
 <div style="font-size:8.5pt;letter-spacing:0.08em;font-weight:600;margin:0 0 4pt 0">PROPOSED GOVERNANCE STRUCTURE AND CHARTERS FOR REVIEW AND APPROVAL</div>
 
 # Summary of Changes, December 21
 
-**Three changes since the December 8 packet, all in the two charters.** Attachments 4 and 5, the charters, are replaced. Attachment 2 (How It Works) and the time and cost page in attachment 6 are updated to match. Attachments 1 and 3 are unchanged.
+**Four changes since the December 8 packet, all in the two charters.** Attachments 4 and 5, the charters, are replaced. Attachment 2 (How It Works) and the time and cost page in attachment 6 are updated to match. Attachments 1 and 3 are unchanged.
 
 ---
 
@@ -25,6 +25,4 @@ status: draft, hold until Jeff Wells has reviewed PRC §§ 12.1.1 and 12.1.2
 
 **3. Each committee has a size range instead of fixed seats.** Peer Review: eight to fourteen members, with at least two primary care physicians, two primary care APCs, two psychiatrists and two psychiatric APCs. Quality Committee: eight to sixteen, with at least one physician and one APC from each service line. The Chair can add or drop seats within the range without an amendment, and falling below a minimum does not stop either committee from acting (PRC and CQC §§ 2.2, 2.4, 2.4.1).
 
----
-
-**Under review.** Jeff Wells is reviewing changes 1 and 2.
+**4. The Clinical Quality Reviewer position is removed** (former CQC § 2.2.1). Members carry the chart review: each gives about four hours a month, and if that is not enough, the Chair adds members within the range or arranges more time for existing members.

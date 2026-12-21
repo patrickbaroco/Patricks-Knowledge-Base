@@ -36,8 +36,6 @@
 
 **2.2 Members.** **The Committee has not fewer than eight nor more than sixteen members, counting the Chair and members ex officio.** The Chair appoints the others, for renewable terms of two years, and **may enlarge or reduce the membership within that range without amending this Charter.** A member serves until reappointed or a successor is appointed, and a person appointed in place of a departing member serves the rest of that member's term. The Chairs of the Primary Care Committee and the Psychiatry Committee are members while they hold that office. **Each takes no part in a determination under Article VI concerning a Practitioner in that Chair's service line**, because each screens that service line's referrals at the PRC.
 
-**2.2.1 Clinical Quality Reviewer.** A physician or APC whom the Entity assigns to examine charts for the audit as a principal duty sits as a member ex officio while the assignment lasts, provided the Reviewer is in active clinical practice and holds no Employment Authority. The Reviewer's own charts are examined by another member. A Reviewer who leaves active practice may continue to examine charts as a person assisting the Committee, and does not sit as a member.
-
 **2.3 Composition floor.** At least two-thirds of members are licensed clinicians in active clinical practice. This floor may not be amended below fifty percent.
 
 **2.4 Disciplines.** Physicians and APCs. **Membership includes at least one physician and one APC practicing in primary care, and at least one psychiatrist and one APC practicing in psychiatry.** Members ex officio count toward these minimums in their own discipline.

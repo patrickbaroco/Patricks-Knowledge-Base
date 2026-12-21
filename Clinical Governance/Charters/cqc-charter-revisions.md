@@ -499,3 +499,7 @@ Conforming to the PRC change of the same date, at Patrick's direction. The Chart
 - **§ 9.6.1.** "Or takes no part under § 2.1" removed.
 - **Unchanged:** Department Chairs still stay out of referral decisions in their own service line.
 - **Conformed:** CQC member guide. Pre-revision copies: `_archive/cqc-charter-draft-2026-12-21-before-chair-vote.md`, `_archive/cqc-member-guide-2026-12-21-before-chair-vote.md`.
+
+## 2026-12-21 — Clinical Quality Reviewer removed
+
+**Patrick's decision.** § 2.2.1 (Clinical Quality Reviewer, added 2026-10-15) is deleted. Chart review is carried by the members: each member gives about four hours a month, and if that is not enough the Chair adds members within the § 2.2 range or arranges more time for existing members. No other section referred to § 2.2.1; members ex officio under § 2.2 are now the Department Chairs only. The member guide never described the role. Pre-revision copy: `_archive/cqc-charter-draft-2026-12-21-before-reviewer-removal.md`.

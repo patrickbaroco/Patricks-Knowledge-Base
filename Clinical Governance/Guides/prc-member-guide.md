@@ -2,7 +2,7 @@
 
 *A plain-language summary of the Committee's Charter, written for someone joining it. It is a summary: where it and the Charter differ, the Charter governs. Section numbers in parentheses show where to find the full text.*
 
-*The Committee was established by the Chief Executive Officer's written authorization. Its Charter takes effect on February 1, 2027, once counsel has confirmed in writing the Committee's legal formation and the organization has registered with the National Practitioner Data Bank (§ 16.3).*
+*The Committee was established by the Chief Executive Officer's written authorization. Its Charter takes effect on February 1, 2027 (§ 16.3).*
 
 ---
 
@@ -456,9 +456,9 @@ Second, where notice of a proposed action restricting Clinical Authorization wen
 
 **Why a former monitor is disqualified.** Someone who has spent months in case discussion with a clinician, or reading their charts, has formed views that are not on the record of the next matter. The departures that produce interventions do recur, so the next matter is a real prospect. The cost is one panelist per subsequent matter, which the Pool absorbs.
 
-**Serving on both committees** (§ 12.1.1). Some clinicians sit on both committees, and experienced reviewers are scarce, so a member's Quality Committee work does not by itself take them out of a case here. If you examined the charts in the Quality Committee's audit, reviewed the concern for it, or joined in its decision to refer, you may explain the referral record to this Committee, and you deliberate and vote like any other member. You do not screen the matter, sit on its Review Panel, or sit on or advise a hearing panel, and you say nothing about the Quality Committee's discussion. That work was done for the organization. **It is different if you raised the concern yourself, or saw the care or events**: then you recuse. Sitting on both committees, or having read a chart that produced no referral, is not a conflict. *The wording of this rule is with counsel for review.*
+**Serving on both committees** (§ 12.1.1). Some clinicians sit on both committees, and experienced reviewers are scarce, so a member's Quality Committee work does not by itself take them out of a case here. If you examined the charts in the Quality Committee's audit, reviewed the concern for it, or joined in its decision to refer, you may explain the referral record to this Committee, and you deliberate and vote like any other member. You do not screen the matter, sit on its Review Panel, or sit on or advise a hearing panel, and you say nothing about the Quality Committee's discussion. That work was done for the organization. **It is different if you raised the concern yourself, or saw the care or events**: then you recuse. Sitting on both committees, or having read a chart that produced no referral, is not a conflict.
 
-**The Chair and matters from the Quality Committee** (§ 12.1.2). The Chair leads the Quality Committee, so the Chair takes no part here in any matter that came from it: a referral under the Audit Referral Policy, a referral from a concern review, or any referral built on what the audit turned up, whoever makes it. The Chair does not screen it, choose its panel, sit on the panel, deliberate or vote, and the Vice-Chair presides and signs. The Coordinator records at intake whether a matter came from the Quality Committee. *This rule is with counsel for review.*
+**The Chair and matters from the Quality Committee** (§ 12.1.2). The Chair leads the Quality Committee, so the Chair takes no part here in any matter that came from it: a referral under the Audit Referral Policy, a referral from a concern review, or any referral built on what the audit turned up, whoever makes it. The Chair does not screen it, choose its panel, sit on the panel, deliberate or vote, and the Vice-Chair presides and signs. The Coordinator records at intake whether a matter came from the Quality Committee.
 
 **Recusal means exclusion, not just abstention** (§ 12.2). The recused person does not receive the materials, leaves before deliberation, and does not return until the matter concludes. The minutes record the departure and the return. **Where the Chair is recused, the Vice-Chair does everything the Chair would have done in that matter, and the Chair receives no materials in it** (§ 12.3).
 
@@ -516,9 +516,7 @@ Each is extendable by the Chair for cause, recorded, with written notice to the 
 - **Members, panelists, external reviewers, the Coordinator, and anyone assisting** are protected by federal law where the federal standards are met, and by the peer review statutes of the five states (§ 15.1).
 - **Anyone who gives the Committee information about a physician's competence or conduct is protected from damages under federal law unless the information is false and they knew it was false** (§ 15.2). That protection does not depend on how the review turns out. It is the protection a referring colleague actually needs. **The federal protection does not reach information about an APC**, where protection depends on state and other law.
 - **Immunity is a rebuttable presumption, not a shield** (§ 15.3). It is available only where the process in this Charter was actually followed. It covers damages. **It does not cover injunctive or declaratory relief, does not extend to civil rights claims, and does not attach to employment decisions.**
-- **Defense and indemnity** for good-faith service, and insurance that covers it, are committed by the organization in the Chief Executive Officer's authorization (§ 15.3.1).
-
-That last point is the practical reason for following the procedure in this Charter exactly. The protections are available only where the process was in fact followed, so the record of having followed it is what the immunity rests on.
+The presumption is the practical reason for following the procedure in this Charter exactly. The protections are available only where the process was in fact followed, so the record of having followed it is what the immunity rests on.
 
 ---
 
@@ -532,7 +530,7 @@ That last point is the practical reason for following the procedure in this Char
 
 ## What is actually asked of you as a member
 
-- **Give it about four hours a month on average**: the monthly meeting and its preparation, about an hour and a half, plus your share of case reviews. A full review takes about five and a half reviewer hours, so months when you sit on a panel run heavier and months without one run lighter.
+- **Give it about four hours a month on average**: the monthly meeting and its preparation, about an hour and a half, plus your share of case reviews. A full review takes about five and a half reviewer hours, so months when you sit on a panel run heavier and months without one run lighter. If the caseload needs more than about four hours a month from each member, the Committee adds members or arranges more time for existing members.
 - **Attend, and vote.** The Committee's findings are the findings it adopts by vote — including where you served on the panel and have since changed your mind, which you record.
 - **Keep the panel/Committee distinction real.** If a proposal doesn't convince you, say so and vote accordingly. A rubber-stamped proposal undermines the one thing federal immunity turns on: that an identifiable body actually held a reasonable belief after a reasonable effort to get the facts.
 - **Ask the systems question every time**, and record the answer, whatever the finding.
@@ -658,10 +656,7 @@ Counsel's question is about the organization's legal position, and the Committee
 
 ## What is not settled yet
 
-- **Members who serve on both committees.** The rule that lets a member who did the Quality Committee's work on a referral vote on it here (§ 12.1.1) is with counsel for review.
-- **Four values still to be decided**, with counsel: the list of matters that must be referred (§ 4.2(a)); the circumstances in which the Committee tells counsel unasked that a matter needs attention (§ 15.11.1); the retention period (§ 13.8); and whether the organization will query the Data Bank as standing practice (§ 15.12).
-- **Privilege state by state.** The protection available for the Committee's records differs among the five states. It is not a condition of the Charter taking effect; counsel advises on it state by state, and the Committee does not tell anyone that a record is privileged (§ 16.3).
-- **Indemnification and insurance.** The Chief Executive Officer's authorization commits the organization to defend and indemnify members, panelists and people assisting for good-faith service, and to insure it (§ 15.3.1). This is a fair thing to ask about before agreeing to serve.
+- **Four values still to be decided**: the list of matters that must be referred (§ 4.2(a)); the circumstances in which the Committee tells counsel unasked that a matter needs attention (§ 15.11.1); the retention period (§ 13.8); and whether the organization will query the Data Bank as standing practice (§ 15.12).
 
 ---
 

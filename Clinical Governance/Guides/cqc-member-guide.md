@@ -336,7 +336,7 @@ Monthly (§ 9.1). Quorum is a majority of members, at least two-thirds of them p
 
 ## What is actually asked of you as a member
 
-- **Give it about three and a half to four hours a month**: the monthly meeting (about an hour), half an hour of preparation, and about two hours of chart review, shared across the members. Months before a quarter's measures and report run heavier.
+- **Give it about four hours a month**: the monthly meeting (about an hour), half an hour of preparation, and the rest in chart review, which the members share. If the work needs more than that, the Committee adds members or arranges more time for existing members; it does not simply expect more of you.
 - Attend, and vote on standards — including the express label that decides whether a standard can ever support a referral.
 - Bring the clinical judgment. Standards written for this population are the whole point, and most of the trials behind published guidelines did not include our residents.
 - Withdraw from anything concerning an identified clinician if you hold hiring, firing, discipline, pay, evaluation, or assignment authority over anyone.
@@ -352,8 +352,6 @@ Monthly (§ 9.1). Quorum is a majority of members, at least two-thirds of them p
 ## What is not settled yet
 
 - **The numbers in the Audit Referral Policy.** Its architecture is decided; the thresholds cannot be fixed before there is a baseline to calibrate against, and the Policy takes effect only when the Peer Review Committee concurs.
-- **Indemnification and insurance** for members and for people assisting with audits. The Chief Executive Officer's Authorization commits the organization to defend and indemnify them for good-faith service and to maintain insurance that covers it. This is a fair thing to ask about before agreeing to serve.
-- **Members who serve on both committees.** The sentences that let a member who also sits on the Peer Review Committee vote there on a matter this Committee referred (§§ 6.5, 7.8.2) are with counsel for review.
 - **Three values still to be decided**: who may extend a clinical policy the Committee declines to renew, and for how long (§ 7.7.2); who decides when the Chair and a policy's owner disagree whether a provision is clinical (§ 7.7.6); and the retention period (§ 8.6).
 
 ---
