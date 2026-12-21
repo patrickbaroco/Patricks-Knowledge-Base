@@ -1,24 +1,24 @@
 ---
 type: brief
-brief_date: 2026-12-20
-generated: "2026-12-20T06:15"
+brief_date: 2026-12-21
+generated: "2026-12-21T06:15"
 plan_status: provisional
-headline: "Patrick, a bright ski day at Snowshoe, near 37° and turning sunny, with the wind picking up tonight."
+headline: "Patrick, a day off on the mountain: windy until mid-morning, then clearing toward 36°, and tomorrow is the warmer, calmer ski day."
 discretionary_hours: 0
 voice_applied: []
 day_start: "07:00"
 acts:
-  - label: "7 – 11 AM"
-    until: "11:00"
-    text: "First runs under clearing skies in the low 30s."
+  - label: "7 – 10 AM"
+    until: "10:00"
+    text: "A gusty start under a wind advisory that ends at nine."
     motif: ""
-  - label: "11 AM – 3 PM"
+  - label: "10 AM – 3 PM"
     until: "15:00"
-    text: "The sunniest, warmest stretch on the mountain, near 37°."
+    text: "The wind eases and the sun comes out, near 36° on the summit."
     motif: "sun"
   - label: "3 – 9 PM"
     until: "21:00"
-    text: "An easy evening as clouds and a strong west wind move in."
+    text: "A quiet evening, the shortest day of the year, with clouds building overnight."
     motif: "birds"
 events: []
 about: >-
@@ -29,11 +29,11 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Mostly sunny and milder with a high of 48° and no rain; mainly clear tonight, low 35°.
+**Fishersville.** Partly sunny and mild with a high of 56° and no rain; partly cloudy tonight, low 28°.
 
-**Snowshoe.** Partly sunny becoming sunny today with a high near 37° and west gusts to 29 mph. Tonight clouds increase, the low is near 29°, and gusts could reach 45 mph after midnight. No NWS hazards are posted; Monday stays breezy at 36°, Tuesday is sunny at 44°, and rain arrives Tuesday night into Wednesday.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A Wind Advisory runs until 9am, with west gusts to 46 mph; the day turns mostly sunny with a high near 36°, and tonight clouds build toward a low of 28°. Tuesday is the better ski day, sunny by afternoon at 44° with lighter wind. Heavy rain follows Wednesday and Wednesday night, 2 to 3 inches in all, then snow showers Christmas Eve night, a windy Christmas at 25°, a sunny Saturday at 37° and a 30% chance of snow Sunday.
 
-**Freezing and snow, 7 days:** Snowshoe: tonight 29°, Monday night 27°, Christmas Eve night 18°, Christmas Day 26°, Christmas night 23°. Fishersville: Monday night 29°, Christmas night 28°, next Saturday night 26°. No frozen precipitation in either forecast; the coldest period is Christmas Eve night at Snowshoe, 18° and windy.
+**Freezing and snow, 7 days:** Snowshoe: tonight 28°, Christmas Eve night 19°, Christmas Day 25°, Christmas night 20°, Saturday night 25°. Fishersville: tonight 28°, Christmas Eve night 29°, Christmas night 25°, Saturday night 27°, Sunday night 31°. Snow at Snowshoe: a 30% chance of snow showers Christmas Eve night and a 30% chance of snow Sunday, no amounts given; none in Fishersville.
 
 ## Today
 
@@ -41,16 +41,16 @@ about: >-
 No decisions this morning; the plan stands.
 
 **Needs attention**
-1. **[Sign Allison's 401(k) election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86)** [The p1 in Todoist](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86) has a hard 31 December deadline; with the week split between Snowshoe and rounding, Christmas Eve at home is the natural sitting.
-2. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) has no fix in Gmail yet; it takes a few minutes from a phone.
+1. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) has no fix in Gmail yet; a few minutes from a phone closes it.
 
 **Resolved**
-1. **[Monthly sweep to Ally Savings](https://app.todoist.com/app/task/6hH2Wcr35f6x6G96)** The December $4,000 sweep is off the overdue list.
+1. **[Q4 extra transfer to Ally Savings](https://app.todoist.com/app/task/6hf8QHFF4fC9w3qc)** The December $3,000 transfer was done Sunday.
 
 **For Claude**
 No open requests.
 
 **Schedule**
-- Today to Tuesday: skiing at Snowshoe, home Tuesday evening.
+- Today and Tuesday: off, skiing at Snowshoe; home Tuesday evening.
+- Wednesday: rounding at all three facilities.
 
-<small>Written 6:15am from the voice inbox (no waiting entries), Google Calendar, Todoist, AccuWeather (Fishersville), NWS Snowshoe (updated 5:34am) and Patrick's holiday schedule.</small>
+<small>Written 6:15am from the voice inbox (no waiting entries), Google Calendar, Todoist, AccuWeather (Fishersville), NWS Snowshoe (updated 4:36am), this week's Week Ahead and Patrick's holiday schedule; a day off, so no blocks and no Daily Plan events beyond the "Off" marker.</small>

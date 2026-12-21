@@ -1,36 +1,6 @@
 {
  "items": [
   {
-   "url": "https://www.deseret.com/politics/2026/12/05/congress-eyes-one-mega-bill-before-end-of-year/",
-   "title": "Congress eyes year-end mega-bill (funding, Iran, NDAA, farm bill)",
-   "date": "2026-12-06"
-  },
-  {
-   "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
-   "title": "Huang interview transcript: 260 do-not-recall/know answers",
-   "date": "2026-12-06"
-  },
-  {
-   "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-   "title": "Waltz named White House press secretary",
-   "date": "2026-12-06"
-  },
-  {
-   "url": "https://augustafreepress.com/news/uva-hires-new-evp-who-has-credentials-far-surpassing-those-of-his-boss/",
-   "title": "UVA hires Benjamin Houlton as provost",
-   "date": "2026-12-06"
-  },
-  {
-   "url": "https://augustafreepress.com/news/blue-ridge-area-food-bank-reports-on-success-of-giving-tuesday-campaign/",
-   "title": "Blue Ridge Area Food Bank Giving Tuesday 900k meals",
-   "date": "2026-12-06"
-  },
-  {
-   "url": "https://www.history.com/this-day-in-history/december-6/13th-amendment-ratified",
-   "title": "Dec 6 1865 13th Amendment ratified",
-   "date": "2026-12-06"
-  },
-  {
    "url": "https://pubmed.ncbi.nlm.nih.gov/43138491/",
    "title": "HYPE BZRA deprescribing cluster RCT (Age Ageing)",
    "date": "2026-12-07"
@@ -1039,6 +1009,81 @@
    "url": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
    "title": "Lake Superior search for F-101 finds 1880 schooner Tom Boy",
    "date": "2026-12-20"
+  },
+  {
+   "url": "https://hospicenews.com/2026/12/18/cbo-hospice-fraud-bill-could-save-medicare-3-7b/",
+   "title": "CBO: hospice fraud bill H.R. 8883 saves $3.7B",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://leadingage.org/nursing-home-ownership-transparency-legislation-reintroduced-in-the-house/",
+   "title": "Linking Investors and Nursing Home Quality Act reintroduced",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://homehealthcarenews.com/2026/12/california-ag-sues-trump-admin-over-2-26b-medicaid-funding-freeze-targeting-in-home-care/",
+   "title": "California AG sues CMS over $2.26B IHSS deferrals",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://doi.org/10.1111/jgs.70889",
+   "title": "TELE-CAM telemedicine delirium tool validation (JAGS)",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.jamda.2026.106599",
+   "title": "Three controversies keeping SNFs from immunizing (JAMDA)",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.jamda.2026.106561",
+   "title": "Post-acute care use after pandemic by RSA (JAMDA)",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.acponline.org/node/66621821",
+   "title": "ACP endorses society respiratory vaccine guidelines 2026-27",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.huffpost.com/entry/ap-us-senate-100-trump-nominations_n_6b277f17e4b01efa929879ea",
+   "title": "AP: Senate confirms 103 nominees 50-47, adjourns",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.yahoo.com/news/politics/articles/senate-wraps-2026-session-night-110000623.html",
+   "title": "The Hill: Mufarrige 47-51, Morris 44-54 defeated",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.washingtontimes.com/news/2026/dec/20/end-trifecta-senate-ushers-trump-agenda-gops-final-push/",
+   "title": "Tillis blocks Ueland for GAO",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-20th-170026974.html",
+   "title": "Reuters: no vote on Zandi EEOC",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://wtop.com/virginia/2026/12/spanberger-announces-early-reopening-of-i-64-after-afton-mountain-rockslide/",
+   "title": "Eastbound I-64 Afton reopened 3pm Sunday, a day early",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth",
+   "title": "Dec 21 1968 Apollo 8 launch",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
+   "title": "Naked mole-rats skin breathing",
+   "date": "2026-12-21"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/at-the-american-revolutions-darkest-hour-george-washington-wrote-a-letter-revealing-his-fears-that-the-army-was-about-to-unravel-180990069/",
+   "title": "Washington Dec 1776 letter to Lund on view",
+   "date": "2026-12-21"
   }
  ]
 }
