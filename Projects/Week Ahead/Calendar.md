@@ -52,3 +52,21 @@ Transcribed from the screenshots (Eastern), with Patrick's corrections of 2026-1
 **Fri 12/4**
 - 10:00–12:00 Notes & admin ("Meet with Lindsey" placeholder)
 - 2:00–3:00 Finalize MD In-Person vs. Remote Support Model (Teams, Sindhu Dokuru)
+
+
+## Week of 2026-12-21 (W52)
+
+Transcribed from Patrick's Outlook screenshot of Tue 12/22, sent 12/21 (the image is not embedded here). Other days to follow if he sends them.
+
+**Tue 12/22** (Patrick off, skiing at Snowshoe)
+- All day: PTO – Jennifer Rucci
+- All day: one more item hidden behind "+1", not readable
+- 2:00–3:00 ANR QAPI (4th Tuesday monthly) — Lindsey covering; not Patrick's
+- Nothing else visible from about 8:30am to 4pm.
+
+**Wed 12/23** (rounding day; transcribed from Patrick's Outlook screenshot sent 12/21)
+- All day: PTO – Jennifer Rucci
+- All day: one more item hidden behind "+1", not readable
+- Rounds at Summit, ANR and BRC: one long day (Patrick, 12/21). Ignore the Outlook "Round at BRC SNF Regs & ALF rounds" 9:00–1:30 and "Notes" 12:30–3:00 blocks; the visiting order was not given. Patrick plans to finish rounds by 2:30.
+- 2:30–2:55 Patrick/Will Training Su… (title cut off): the clinical education catch-up, kept as scheduled
+- 3:00–3:30 Teletriage Physician Collaboration Meeting (Microsoft Teams): kept as scheduled
