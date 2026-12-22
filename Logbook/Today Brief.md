@@ -1,24 +1,24 @@
 ---
 type: brief
-brief_date: 2026-12-21
-generated: "2026-12-21T06:15"
+brief_date: 2026-12-22
+generated: "2026-12-22T06:16"
 plan_status: provisional
-headline: "Patrick, a day off on the mountain: windy until mid-morning, then clearing toward 36°, and tomorrow is the warmer, calmer ski day."
+headline: "Patrick, the last ski day of the trip and the best of them: sunny and 44° with light wind, then the drive home ahead of tomorrow's heavy rain."
 discretionary_hours: 0
 voice_applied: []
 day_start: "07:00"
 acts:
-  - label: "7 – 10 AM"
-    until: "10:00"
-    text: "A gusty start under a wind advisory that ends at nine."
+  - label: "7 – 11 AM"
+    until: "11:00"
+    text: "Clouds thinning over the summit, a light south breeze."
     motif: ""
-  - label: "10 AM – 3 PM"
-    until: "15:00"
-    text: "The wind eases and the sun comes out, near 36° on the summit."
+  - label: "11 AM – 4 PM"
+    until: "16:00"
+    text: "Sunny and near 44°, the warmest, calmest ski day of the trip."
     motif: "sun"
-  - label: "3 – 9 PM"
+  - label: "4 – 9 PM"
     until: "21:00"
-    text: "A quiet evening, the shortest day of the year, with clouds building overnight."
+    text: "The drive home to Fishersville on dry roads, with rain holding off until after 3am."
     motif: "birds"
 events: []
 about: >-
@@ -29,11 +29,11 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Partly sunny and mild with a high of 56° and no rain; partly cloudy tonight, low 28°.
+**Fishersville.** Sun and high clouds with a high of 54° and no rain; partly cloudy tonight, low 34°. Wednesday turns wet: rain all day, heavy in the afternoon, then heavy rain and a possible thunderstorm Wednesday night, about 1.6 inches in all. Allow extra time between facilities.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A Wind Advisory runs until 9am, with west gusts to 46 mph; the day turns mostly sunny with a high near 36°, and tonight clouds build toward a low of 28°. Tuesday is the better ski day, sunny by afternoon at 44° with lighter wind. Heavy rain follows Wednesday and Wednesday night, 2 to 3 inches in all, then snow showers Christmas Eve night, a windy Christmas at 25°, a sunny Saturday at 37° and a 30% chance of snow Sunday.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Partly sunny becoming sunny, high near 44°, south wind with gusts to 23 mph. Rain is likely after 3am. A Wind Advisory runs from 1am Wednesday to 1am Thursday, with heavy rain, 2 to 3 inches through Wednesday night. Rain turns to rain and snow Thursday afternoon, snow is likely Christmas Eve night, then a windy Christmas at 23°, a sunny Saturday at 40° and a 40% chance of snow Sunday.
 
-**Freezing and snow, 7 days:** Snowshoe: tonight 28°, Christmas Eve night 19°, Christmas Day 25°, Christmas night 20°, Saturday night 25°. Fishersville: tonight 28°, Christmas Eve night 29°, Christmas night 25°, Saturday night 27°, Sunday night 31°. Snow at Snowshoe: a 30% chance of snow showers Christmas Eve night and a 30% chance of snow Sunday, no amounts given; none in Fishersville.
+**Freezing and snow, 7 days:** Snowshoe: Christmas Eve night 16°, Christmas Day 23°, Christmas night 22°, Saturday night 29°, Sunday night 24°. Fishersville: Christmas Eve night 29°, Christmas night 25°, Sunday night 31°, Monday night 26°. Snow at Snowshoe: snow likely (60%) Christmas Eve night and a 40% chance Sunday and Sunday night, no amounts given; none in Fishersville.
 
 ## Today
 
@@ -41,16 +41,13 @@ about: >-
 No decisions this morning; the plan stands.
 
 **Needs attention**
-1. **[Update the card with MDVIP](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154)** [The second failed-payment notice](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1884303831239294154) has no fix in Gmail yet; a few minutes from a phone closes it.
-
-**Resolved**
-1. **[Q4 extra transfer to Ally Savings](https://app.todoist.com/app/task/6hf8QHFF4fC9w3qc)** The December $3,000 transfer was done Sunday.
+Nothing this morning.
 
 **For Claude**
 No open requests.
 
 **Schedule**
-- Today and Tuesday: off, skiing at Snowshoe; home Tuesday evening.
-- Wednesday: rounding at all three facilities.
+- Today: off, skiing at Snowshoe; drive home this evening.
+- Wednesday: rounds at Summit, ANR and BRC, finishing by 2:30; Will at 2:30, Teletriage at 3:00.
 
-<small>Written 6:15am from the voice inbox (no waiting entries), Google Calendar, Todoist, AccuWeather (Fishersville), NWS Snowshoe (updated 4:36am), this week's Week Ahead and Patrick's holiday schedule; a day off, so no blocks and no Daily Plan events beyond the "Off" marker.</small>
+<small>Written 6:16am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville), NWS Snowshoe (updated 5:05am), this week's Week Ahead and Patrick's holiday schedule; a day off, so no blocks and no Daily Plan events beyond the "Off" marker.</small>
