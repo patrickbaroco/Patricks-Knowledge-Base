@@ -65,7 +65,10 @@ No decisions this morning; the plan stands.
 - The Apple Card import and the Forms 8606 mailing: holiday-week work, not a rounds day.
 
 **Needs attention**
-1. **[DEA telemedicine prescribing guidance](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1885299490144583302)** [The hospice forwarded what it has so far](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1885299490144583302) in reply to your question; the change takes effect January 1, while you are off, so a skim before Teletriage or a word with Lindsey at the second capture would settle coverage.
+Nothing needs you this morning.
+
+**Resolved**
+1. **[DEA telemedicine prescribing guidance](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1885299490144583302)** Read at 8:21; no action needed yet.
 
 **For Claude**
 No open requests.
