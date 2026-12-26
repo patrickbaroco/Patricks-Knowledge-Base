@@ -26,6 +26,7 @@ Family breakfast and lunches come first, until 7:00. Discretionary professional 
 | Friday | Strength 7:00–7:45 | None | | | Admin 9:00–3:00, with lunch and a break |
 
 - Lunch and decompression take the 45 minutes after arriving home, then notes, then admin. One 15-minute break sits in each afternoon and is already counted.
+- The 45 minutes at home end with a walk to the water tower and back, about 5 to 10 minutes. Patrick then opens notes, with no other distractions. Lunch before the walk is Claude's suggestion. This is his own cue: no task, reminder, calendar block or tracking.
 - Work ends at 5:00 Monday to Thursday and 3:00 on Friday.
 - On strength mornings, put a "Tonal" block on the Daily Plan calendar. On rounding days, put a "Notes" block there too.
 - A short workout counts. A missed one is not made up. Three sessions are reasonable in an IDT week.

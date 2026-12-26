@@ -2,8 +2,8 @@
 type: brief
 brief_date: 2026-12-26
 generated: "2026-12-26T06:16"
-plan_status: provisional
-headline: "Patrick, a calm, mild Saturday at home, and the one call today is when to drive up: be on the mountain before Sunday evening's snow."
+plan_status: confirmed
+headline: "Patrick, a calm, mild Saturday at home, then the drive up to Snowshoe tonight, well ahead of Sunday evening's snow."
 discretionary_hours: 0
 voice_applied: []
 day_start: "07:00"
@@ -38,7 +38,7 @@ about: >-
 ## Today
 
 **Decisions**
-1. Drive up tonight or Sunday? *Recommend:* Sunday morning, on the mountain by early afternoon, because snow reaches both ends Sunday evening and Monday morning's roads under the storm watch are the worst window to travel.
+Settled (Patrick, 12:48pm): drive to Snowshoe tonight and ski through the stay; home Monday, January 4. Tuesday's hospice IDT, 9–10am, is by Teams.
 
 **Needs attention**
 Nothing needs you this morning.
@@ -50,7 +50,8 @@ Nothing needs you this morning.
 No open requests.
 
 **Schedule**
-- Today: at home in Fishersville.
-- Sunday: back to Snowshoe ahead of the snow; off through Friday, then Monday the 4th.
+- Today: at home in Fishersville; drive to Snowshoe tonight.
+- Sunday through Mon Jan 4: at Snowshoe skiing, home Monday the 4th; off through Mon Jan 4.
+- Tue Dec 29: hospice IDT 9–10am by Teams.
 
 <small>Written 6:16am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville, with the NWS Winter Storm Watch), NWS Snowshoe (updated 4:33am), the South River forecast (high and colored, no fishing window) and Patrick's holiday schedule.</small>
