@@ -1,24 +1,24 @@
 ---
 type: brief
-brief_date: 2026-12-25
-generated: "2026-12-25T06:16"
+brief_date: 2026-12-26
+generated: "2026-12-26T06:16"
 plan_status: provisional
-headline: "Merry Christmas, Patrick: a bright, cold, windy day at home, and the snow at Snowshoe lines up for Sunday night."
+headline: "Patrick, a calm, mild Saturday at home, and the one call today is when to drive up: be on the mountain before Sunday evening's snow."
 discretionary_hours: 0
 voice_applied: []
 day_start: "07:00"
 acts:
   - label: "7 – 11 AM"
     until: "11:00"
-    text: "A cold, breezy Christmas morning, maybe a passing flurry."
+    text: "A cold, clear start warming quickly under some sun."
     motif: ""
   - label: "11 AM – 4 PM"
     until: "16:00"
-    text: "Mostly sunny and near 38°, with gusts around 30 mph."
+    text: "Not as cold, near 48° with a light southwest breeze."
     motif: "sun"
   - label: "4 – 9 PM"
     until: "21:00"
-    text: "A clear, quiet Christmas night, down to 26°."
+    text: "Clouds gather this evening ahead of Sunday's storm."
     motif: "birds"
 events: []
 about: >-
@@ -29,25 +29,28 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Mostly sunny, breezy and much colder with a passing flurry, high 38° and a 40% chance of a flurry; clear tonight, low 26°.
+**Fishersville.** Some sun, then increasing clouds and not as cold, high 48° with no rain; cloudy tonight, low 27°. A Winter Storm Watch for Augusta County runs from 6pm Sunday to noon Monday: heavy wet snow, possibly over 5 inches on the hills, and slippery roads Monday morning.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A Wind Advisory runs until 7pm, with gusts to 46 mph, a high near 19° and wind chills to -3; snow is possible before 9am, then flurries until 3pm, and tonight is clear, low 18°. Saturday is partly sunny and calm at 39°. Snow is likely Sunday after 1pm and falls Sunday night (80%), then Monday turns mostly sunny at 28°. Driving up Saturday night or Sunday morning, ahead of the snow, sets up Monday as the fresh-snow day.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Partly sunny today with a high near 39° and a light west wind, then increasing clouds tonight, low 26°. Sunday is mostly cloudy at 35° with a 20% chance of snow after 3pm, then snow sets in after 7pm Sunday night with 2 to 4 inches and gusts to 38 mph. Monday brings a 40% chance of more snow in the morning, a blustery high of 27°, and gusts to 45 mph.
 
-**Freezing and snow, 7 days:** Snowshoe: today 19°, tonight 18°, Saturday night 26°, Sunday 32°, Sunday night 24°, Monday 28°, Monday night 19°, Tuesday 29°, Tuesday night 19°, Wednesday 26°, Wednesday night 17°, Thursday 30°. Fishersville: tonight 26°, Saturday night 28°, Monday night 25°, Tuesday night 25°, Wednesday night 23°, Thursday night 23°. Snow at Snowshoe: a chance this morning and flurries until 3pm, snow likely Sunday afternoon (little accumulation), snow Sunday night, 30% Monday morning and 30% Tuesday night, no amounts given; Fishersville: a passing flurry today, a trace.
+**Freezing and snow, 7 days:** Snowshoe: tonight 26°, Sunday night 26°, Monday 27°, Monday night 21°, Tuesday 29°, Tuesday night 20°, Wednesday 28°, Wednesday night 19°, Thursday night 21°, New Year's Day 32°. Fishersville: tonight 27°, Sunday night 31°, Monday night 25°, Tuesday night 25°, Wednesday night 23°, Thursday night 25°, New Year's night 26°. Snow at Snowshoe: a 20% chance Sunday after 3pm, 2 to 4 inches Sunday night, and a 40% chance Monday morning. Fishersville: 1 to 3 inches Sunday night, possibly over 5 inches on the hills under the watch, and rain or snow showers Monday morning.
 
 ## Today
 
 **Decisions**
-No decisions this morning; the plan stands.
+1. Drive up tonight or Sunday? *Recommend:* Sunday morning, on the mountain by early afternoon, because snow reaches both ends Sunday evening and Monday morning's roads under the storm watch are the worst window to travel.
 
 **Needs attention**
-1. **[Sign Allison's 401(k) deferral election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86)** [The one-page election and Roth addendum](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86) must be signed by December 31, and Saturday at home is the last easy day before you head back up.
+Nothing needs you this morning.
+
+**Resolved**
+1. **[Allison's 401(k) deferral election](https://app.todoist.com/app/task/6hmhC2qHPwC2gq86)** Signed and checked off Christmas morning, ahead of the December 31 deadline.
 
 **For Claude**
 No open requests.
 
 **Schedule**
-- Today: Christmas, off, at home in Fishersville.
-- Saturday: Fishersville; back to Snowshoe Saturday night or Sunday, by ski conditions.
+- Today: at home in Fishersville.
+- Sunday: back to Snowshoe ahead of the snow; off through Friday, then Monday the 4th.
 
-<small>Written 6:16am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville), NWS Snowshoe (updated 4:36am), this week's Week Ahead and Patrick's holiday schedule; a day off, so no blocks and no Daily Plan events beyond the "Off" marker.</small>
+<small>Written 6:16am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville, with the NWS Winter Storm Watch), NWS Snowshoe (updated 4:33am), the South River forecast (high and colored, no fishing window) and Patrick's holiday schedule.</small>
