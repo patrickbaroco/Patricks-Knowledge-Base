@@ -1,46 +1,6 @@
 {
  "items": [
   {
-   "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603",
-   "title": "Louisiana runoffs: Miguez LA-6, Firment LA-5 (AP)",
-   "date": "2026-12-13"
-  },
-  {
-   "url": "https://www.wwno.org/2026-12-12/state-sen-blake-miguez-wins-6th-congressional-district-runoff",
-   "title": "WWNO: Miguez wins LA-6, succeeds Cleo Fields",
-   "date": "2026-12-13"
-  },
-  {
-   "url": "https://www.washingtontimes.com/news/2026/dec/12/shutdown-averted-trump-signs-bill-keeps-government-open/",
-   "title": "Trump signs stopgap through March 19 (AP)",
-   "date": "2026-12-13"
-  },
-  {
-   "url": "https://www.clickorlando.com/news/politics/2026/12/13/judge-blocks-trumps-dc-golf-course-redo-in-latest-setback-for-the-presidents-washington-revamp/",
-   "title": "Reyes preliminary injunction, East Potomac Park (AP)",
-   "date": "2026-12-13"
-  },
-  {
-   "url": "https://rocktownnow.com/news/218812-buffalo-gap-falls-to-chillhowie-29-28-in-vhsl-class-1-football-championship/",
-   "title": "Buffalo Gap loses VHSL Class 1 final 29-28",
-   "date": "2026-12-13"
-  },
-  {
-   "url": "https://www.history.com/this-day-in-history/december-13/battle-of-fredericksburg",
-   "title": "Dec 13 1862 Battle of Fredericksburg",
-   "date": "2026-12-13"
-  },
-  {
-   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/",
-   "title": "Fordata Island 42,000-year-old wallabies (Science)",
-   "date": "2026-12-13"
-  },
-  {
-   "url": "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among",
-   "title": "Araeoscelis earliest airborne hearing (Palaeontology)",
-   "date": "2026-12-13"
-  },
-  {
    "url": "https://www.medpac.gov/wp-content/uploads/2026/12/Tab-J-Hospice-update-Dec-2026.pdf",
    "title": "MedPAC draft: no FY2028 hospice update; SNF 7% draft cut",
    "date": "2026-12-14"
@@ -1119,6 +1079,61 @@
    "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
    "title": "Museum pest-detection dogs Tarlie and Stan",
    "date": "2026-12-27"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+   "title": "AP: US strikes Havana naval shipyard",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
+   "title": "Euronews: Cuba strike, Hegseth, lawmaker reactions",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+   "title": "AP: chip export bill becomes law unsigned Jan 1",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+   "title": "AP: Trump to ban Somali remittances",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://doi.org/10.1016/j.jamda.2026.106618",
+   "title": "Gabapentinoids at community-to-NH transition (JAMDA)",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://doi.org/10.1093/ageing/afag365",
+   "title": "Polypharmacy >=5 cut-off temporal drift, Sweden (Age Ageing)",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://doi.org/10.1111/jgs.70910",
+   "title": "SR of QOL interventions in LTC (JAGS)",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://augustafreepress.com/news/carpetbaggin-creigh-deeds-running-for-re-election-to-state-senate-seat/",
+   "title": "Deeds running for re-election",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786",
+   "title": "Rest Is History: Dickens Part 3 Oliver Twist (Dec 28)",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "title": "Transmissible melanoma in brown bullhead (Nature)",
+   "date": "2026-12-28"
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+   "title": "Mummy trade fungal hazards",
+   "date": "2026-12-28"
   }
  ]
 }

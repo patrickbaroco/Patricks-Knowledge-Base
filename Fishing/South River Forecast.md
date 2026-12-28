@@ -2,11 +2,11 @@
 type: river-forecast
 topic: fishing
 river: South River (Shenandoah basin; Greenville to Waynesboro to Port Republic)
-forecast_date: 2026-12-27
-generated: 2026-12-27T05:50
+forecast_date: 2026-12-28
+generated: 2026-12-28T05:50
 primary_gauge: WAYV2 (USGS 01626000, South River near Waynesboro)
-flow_cfs: 624
-stage_ft: 4.26
+flow_cfs: 532
+stage_ft: 4.04
 mossy_creek_note: "[[Fishing/Forecasts/2026-12-21]]"
 about: >-
   Rewritten every morning by a Claude scheduled task and read by Today.md. Combines the NOAA river gauges,
@@ -24,39 +24,39 @@ Rewritten each morning. The Now, Today, Tomorrow and Weekend headings are read b
 
 ## Now
 
-The Waynesboro gauge (WAYV2) read 624 cfs and 4.26 ft at 4:15am, down from 920 cfs yesterday but still well above the 176 cfs of a week ago; Dooms is at 718 cfs and Harriston at 983 cfs. The NWS forecast has it bottoming near 557 cfs this evening, then rising to about 877 cfs overnight with tonight's snow and rain and holding there through Monday. The water is still high and colored, and cold.
+The Waynesboro gauge (WAYV2) has not reported since 8:15pm last night, when it read 532 cfs and 4.04 ft, down from 624 cfs yesterday morning and still well above the 156 cfs of a week ago; Dooms read 639 cfs at 4:45am. The NWS forecast has the river rising slightly with the overnight snow and rain, to about 725 cfs this evening and through Tuesday morning, then easing. The water is high, colored and very cold with snowmelt.
 
 ## Today
 
-Sunday is cloudy at 42°, with only a touch of rain this afternoon, before a Winter Storm Warning starts at 6pm: 1 to 4 inches of wet snow in the valley overnight and more on the ridges. The river is at its lowest since the storm, near 600 cfs this afternoon, but still high and colored; a short midday outing with slow, heavy streamers along the soft edges and in slack water is the most it offers, and be off the roads before evening.
+Monday is breezy and raw at 44°, with snow and rain this morning and gusts near 29 mph; the Winter Storm Warning runs until 10am, with 3 to 6 inches of snow possible in the valleys. The river is high, colored and rising a little with melt, and the roads may be slick, so this is not a day to fish the South River.
 
 ## Tomorrow
 
-Monday has snow and rain in the morning, then clouds, with a high of 47° and north-northwest gusts near 28 mph; the warning runs to 9am. The NWS forecast holds the river near 877 cfs and 4.8 ft all day, high and muddy with snowmelt, so it is not worth fishing.
+Tuesday is partly sunny at 47° with a light wind. The NWS forecast holds the river near 725 cfs, high and colored with snowmelt; if you go, fish slow, heavy streamers in slack water along the edges in the warmest part of the afternoon, and expect cold water and slow fish.
 
 ## Weekend
 
-Next weekend looks good: Saturday, January 2, is sunny to partly cloudy at 47°, and Sunday, January 3, is sunny at 51°, both dry. With a dry week before it, the river should be well down and clearing by then, though the NWS forecast does not reach that far; it could be the first good weekend on the South River since the storm.
+Saturday, January 2, has clouds and sun at 45°, and Sunday, January 3, is sunny at 48°, both dry. With a dry week before them, the river should be well down from this week's levels and clearing, though the NWS forecast does not reach that far; next weekend looks like the first reasonable chance on the South River since the storm, with Sunday the better day.
 
 ## Next rain
 
-After tonight's snow, the next meaningful rain is Tuesday, January 5, about 0.37 in in the afternoon and evening, which on a river still above normal may bring a small rise; its size is uncertain. Before that the weather is dry from Tuesday, December 29, through Monday, January 4, with highs in the upper 40s to low 50s, so Friday, January 1, through Monday, January 4, look like the likely best days as the river falls and clears.
+No meaningful rain is forecast in the next 10 days, through January 6; only a stray shower on New Year's evening. Melting snow will slow the river's fall early this week, but with dry weather after that it should keep dropping and clearing, so Saturday, January 2, through Wednesday, January 6, look like the likely best days.
 
 ## Gauges
 
 | Gauge | Location | Stage | Flow | Reading (ET) |
 |---|---|---|---|---|
-| BCSV2 | Back Creek at Sherando (tributary) | 4.87 ft | n/a | Dec 27, 5:15am |
-| WAYV2 | South River near Waynesboro, Lyndhurst Rd (USGS 01626000) | 4.26 ft | 624 cfs | Dec 27, 4:15am |
-| SRLV2 | South River at Lyndhurst Rd, Waynesboro | 4.58 ft | n/a | Dec 27, 5:15am |
-| DOOV2 | South River near Dooms (USGS 01626850) | 4.42 ft | 718 cfs | Dec 27, 4:45am |
-| HARV2 | South River at Harriston (USGS 01627500) | 4.18 ft | 983 cfs | Dec 27, 4:45am |
+| BCSV2 | Back Creek at Sherando (tributary) | 4.67 ft | n/a | Dec 28, 5:15am |
+| WAYV2 | South River near Waynesboro, Lyndhurst Rd (USGS 01626000) | 4.04 ft | 532 cfs | Dec 27, 8:15pm |
+| SRLV2 | South River at Lyndhurst Rd, Waynesboro | 4.41 ft | n/a | Dec 28, 5:00am |
+| DOOV2 | South River near Dooms (USGS 01626850) | 4.15 ft | 639 cfs | Dec 28, 4:45am |
+| HARV2 | South River at Harriston (USGS 01627500) | 3.88 ft | 791 cfs | Dec 28, 12:45am |
 
-NWS forecast for WAYV2: issued Dec 26 at 2:14pm, running from 7pm Dec 26 to 1pm Dec 29. It falls to a low of 4.1 ft and 557 cfs at 7pm today, rises to its peak of 4.8 ft and 877 cfs at 1am Monday, holds there through 1am Tuesday, and ends at 4.6 ft and 775 cfs at 1pm Tuesday.
+NWS forecast for WAYV2: issued Dec 27 at 10:10am, running from 1pm Dec 27 to 7am Dec 30. It holds near 4.2 ft and 599 cfs through last evening, rises to 4.4 ft and 683 cfs overnight, peaks at 4.5 ft and 725 cfs from 7pm today to 7am Tuesday, and ends at 4.3 ft and 641 cfs at 7am Wednesday.
 
 ## Regional (Mossy Creek)
 
-- From the week of Dec 21 note; the next post is due Monday, December 28. The post expected one to two inches of rain midweek and a colder turn from Christmas Day; the South River got considerably more water than that, and now a snowstorm.
+- From the week of Dec 21 note; this week's post, due today, is not in the vault yet. Last week's post expected one to two inches of midweek rain and a colder turn from Christmas Day, and the South River got considerably more water than that, followed by this snowstorm.
 - Stocking: no South River stocking listed in the last two weeks. DWR stocked the North River (Gorge, National Forest water) in Augusta County on December 18, and listed no stockings statewide on December 24 and 25.
 - Valley water: the shop likes the falling side of a rise, with some color in the water, for musky and bass on the James and Shenandoah.
 - For the South River and other larger trout streams, streamer fishing improves as levels drop and the color starts to clear. Fish streamers slowly with long pauses on a heavy leader, such as 2X or 1X, and nymph deep in the warmest hours once the water clears.
@@ -75,7 +75,6 @@ NWS forecast for WAYV2: issued Dec 26 at 2:14pm, running from 7pm Dec 26 to 1pm 
 
 | Date | WAYV2 cfs | WAYV2 ft | DOOV2 cfs | HARV2 cfs | Rain (Waynesboro, forecast) |
 |---|---|---|---|---|---|
-| 2026-12-07 | 173 | 3.09 | 194 | 230 | 0.06 in |
 | 2026-12-08 | 182 | 3.12 | 235 | 294 | 0.00 in |
 | 2026-12-09 | 151 | 3.01 | 202 | 258 | 0.00 in |
 | 2026-12-10 | 140 | 2.97 | 182 | 234 | 0.08 in |
@@ -96,7 +95,8 @@ NWS forecast for WAYV2: issued Dec 26 at 2:14pm, running from 7pm Dec 26 to 1pm 
 | 2026-12-25 | 1370 | 5.65 | 1530 | 2340 | 0.00 in |
 | 2026-12-26 | 920 | 4.88 | 993 | 1430 | 0.00 in |
 | 2026-12-27 | 624 | 4.26 | 718 | 983 | 0.02 in |
+| 2026-12-28 | 532 | 4.04 | 639 | 791 | 0.14 in |
 
 ## Sources
 
-[NOAA NWPS WAYV2](https://water.noaa.gov/gauges/WAYV2) · [DOOV2](https://water.noaa.gov/gauges/DOOV2) · [HARV2](https://water.noaa.gov/gauges/HARV2) · AccuWeather Waynesboro (336235) · [DWR stocking](https://dwr.virginia.gov/fishing/trout-stocking-schedule/) · [DWR South River](https://dwr.virginia.gov/waterbody/south-river/) · [[Fishing/Forecasts/2026-12-21|Mossy Creek, week of Dec 21]]. The gauges, the WAYV2 forecast and the DWR stocking list were read live in the browser. All five gauges were current; BCSV2 and SRLV2 report stage only. The NWS forecast was issued yesterday afternoon. Today's rain figure leaves out tonight's snow, about 2 in. No live water temperature is available; the temperature language is estimated from air temperatures.
+[NOAA NWPS WAYV2](https://water.noaa.gov/gauges/WAYV2) · [DOOV2](https://water.noaa.gov/gauges/DOOV2) · [HARV2](https://water.noaa.gov/gauges/HARV2) · AccuWeather Waynesboro (336235) · [DWR stocking](https://dwr.virginia.gov/fishing/trout-stocking-schedule/) · [DWR South River](https://dwr.virginia.gov/waterbody/south-river/) · [[Fishing/Forecasts/2026-12-21|Mossy Creek, week of Dec 21]]. The gauges, the WAYV2 forecast and the DWR stocking list were read live in the browser. WAYV2's latest reading is from 8:15pm last night and HARV2's from 12:45am, both stale, likely a reporting gap during the storm; today's flow-log row uses those readings. BCSV2, SRLV2 and DOOV2 were current. The NWS forecast was issued yesterday morning. This week's Mossy Creek note is not in the vault yet, so last week's is used. No live water temperature is available; the temperature language is estimated from air temperatures.
