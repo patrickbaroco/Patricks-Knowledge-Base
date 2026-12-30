@@ -1,126 +1,6 @@
 {
  "items": [
   {
-   "url": "https://www.yahoo.com/news/politics/articles/house-lawmakers-pass-bipartisan-end-044334507.html",
-   "title": "House passes Health Care Extenders and Improvement Act 358-6",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://docs.house.gov/billsthisweek/20261214/HEALTH-PKGE-EOY_01_xml.pdf",
-   "title": "H.R. 11321 bill text: PFS +2.365%/1.864% for 2027",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://www.hfma.org/payment-reimbursement-and-managed-care/2027-healthcare-extenders-medicare-payments/",
-   "title": "HFMA: 2027 extenders, MA prior auth, 3% APM bonus for 2029",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://www.supremecourt.gov/orders/courtorders/121426zor_h3cj.pdf",
-   "title": "SCOTUS Dec 14 order list: no action on Sligo Creek v. HHS",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://doi.org/10.7326/ANNALS-26-02302",
-   "title": "ACP supports no cancer screening performance measures (Annals)",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://doi.org/10.1001/jamainternmed.2026.6614",
-   "title": "Hyperkalemia ED RCT insulin-dextrose plus salbutamol (JAMA IM)",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://doi.org/10.1016/S0140-6736%2826%2902412-8",
-   "title": "PEITHO-3 reduced-dose alteplase intermediate-risk PE (Lancet)",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://doi.org/10.1111/jgs.70839",
-   "title": "Prognostic tool and hospice referral in NH residents with ADRD (JAGS)",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html",
-   "title": "AP: US-Vietnam trade deal signed at G20; India interim",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://wsvn.com/news/politics/trump-signs-india-vietnam-trade-deals/",
-   "title": "G20 day 1: Vietnam, India deals; Putin video address",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://whtc.com/2026/12/14/us-senate-advances-farm-bill-toward-passage/",
-   "title": "Reuters: Senate advances farm bill 83-6",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
-   "title": "SCOTUS declines Ten Commandments classroom cases",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://apnorc.org/projects/2027-the-publics-priorities-and-expectations",
-   "title": "AP-NORC Dec 4-7: 2027 expectations",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://www.yahoo.com/news/politics/articles/trump-approval-rating-sinks-record-200641769.html",
-   "title": "AP-NORC Dec 4-7: Trump approval 30%",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://rocktownnow.com/news/218812-virginia-department-of-health-reports-measles-case-in-harrisonburg/",
-   "title": "VDH measles exposures Harrisonburg, Sentara RMH ED",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://wtop.com/virginia/2026/12/measles-exposures-reported-in-warrenton-virginia-cases-continue-to-climb/",
-   "title": "WTOP: Virginia measles 241 cases, most since 1980",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://augustafreepress.com/news/spanberger-takes-actions-in-response-to-the-albemarle-county-schools-fiascoes/",
-   "title": "Spanberger school background-check audit, task force",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://rocktownnow.com/news/218812-rockingham-county-board-of-supervisors-limits-district-1-supervisor-communication-with-other-officials/",
-   "title": "Rockingham supervisors limit Dewey Ritchie's access",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://docsteach.org/document/virginias-ratification-of-the-bill-of-rights/",
-   "title": "Dec 15 1791 Virginia ratifies Bill of Rights",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://doi.org/10.1136/bmj-2026-101536",
-   "title": "Spinal Tap drummer curse cohort (BMJ Christmas)",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://www.wfae.org/energy-environment/2026-12-14/an-old-dam-comes-down-and-200-miles-of-streams-and-river-are-reconnected-along-catawba-river",
-   "title": "Old Fort Finishing Dam removed, Catawba River",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://828newsnow.com/news/228822-old-fort-dam-removal-reconnects-212-miles-of-river-habitat/",
-   "title": "Old Fort dam removal, 212 miles, species",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://www.ama-assn.org/practice-management/medicare-medicaid/medicare-physician-payment-schedule",
-   "title": "AMA: 2027 Medicare conversion factors",
-   "date": "2026-12-15"
-  },
-  {
-   "url": "https://pbs.org/newshour/nation/end-of-year-poll-shows-what-americans-want-from-government-in-2027",
-   "title": "AP-NORC end-of-year poll: priorities and 2027 outlook",
-   "date": "2026-12-15"
-  },
-  {
    "url": "https://cardinalnews.org/2026/12/15/i-64-over-afton-mountain-closed-indefinitely-due-to-rock-slide/",
    "title": "I-64 Afton Mountain rockslide, closed indefinitely",
    "date": "2026-12-16"
@@ -1134,6 +1014,71 @@
    "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
    "title": "Mucha Slav Epic permanent home Prague",
    "date": "2026-12-29"
+  },
+  {
+   "url": "https://skillednursingnews.com/2026/12/cyber-incidents-hit-three-major-nursing-home-ehr-platforms/",
+   "title": "PCC, MatrixCare, WellSky EHR cyber incidents; restored, resend orders",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://doi.org/10.1177/10966218261517481",
+   "title": "End-of-life major surgery and hospice in dementia (J Palliat Med)",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://doi.org/10.1111/jgs.70913",
+   "title": "NH end-of-life medication burden and PIMs (JAGS)",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://doi.org/10.1111/jgs.70933",
+   "title": "Mobility after serious health events, PEP cohort (JAGS)",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://news.un.org/en/story/2026/12/1169085",
+   "title": "UN Security Council emergency meeting on US strike on Cuba",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/",
+   "title": "AP Latest: UN meeting on Cuba strike",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
+   "title": "AP: administration justifications for Cuba strike",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://augustafreepress.com/news/update-it-could-be-thursday-or-later-for-those-without-power-to-get-back-online/",
+   "title": "Valley outages: 13k Augusta/Staunton/Waynesboro, Dominion 11pm Wed",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://augustafreepress.com/news/staunton-threatens-to-write-you-a-ticket-if-you-dont-clear-the-public-sidewalks/",
+   "title": "Staunton sidewalk clearing deadline 10pm Wed",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://augustafreepress.com/news/two-hikers-in-augusta-county-rescued-in-hours-long-operation-on-monday/",
+   "title": "Ramsey Draft hiker rescue",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://virginiamercury.com/2026/12/29/winter-storm-delays-i-64-rockslide-recovery-on-afton-mountain/",
+   "title": "Storm delays I-64 westbound work; Jan 11 week target",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://blog.nationalarchives.gov.uk/murder-rasputin",
+   "title": "Dec 30 1916 Rasputin murdered",
+   "date": "2026-12-30"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
+   "title": "Jacob Luckenbach wreck oiling California seabirds",
+   "date": "2026-12-30"
   }
  ]
 }
