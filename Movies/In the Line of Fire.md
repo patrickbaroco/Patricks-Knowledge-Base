@@ -7,9 +7,9 @@ rating: R
 rotten_tomatoes: 96
 runtime_minutes: 128
 family_friendly: true
-watched: false
+watched: true
 date_watched:
-my_rating:
+my_rating: 4.5
 ---
 
 A veteran Secret Service agent haunted by his failure to save Kennedy matches wits with a brilliant, taunting assassin who plans to kill the current president.
