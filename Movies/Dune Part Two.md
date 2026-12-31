@@ -1,5 +1,5 @@
 ---
-title: Dune: Part Two
+title: "Dune: Part Two"
 year: 2024
 director: Denis Villeneuve
 genre: [sci-fi, adventure, drama]

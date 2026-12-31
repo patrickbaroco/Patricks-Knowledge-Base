@@ -1,5 +1,5 @@
 ---
-title: Mad Max: Fury Road
+title: "Mad Max: Fury Road"
 year: 2015
 director: George Miller
 genre: [action, adventure, sci-fi]

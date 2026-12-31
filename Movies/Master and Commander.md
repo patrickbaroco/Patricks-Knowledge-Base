@@ -1,5 +1,5 @@
 ---
-title: Master and Commander: The Far Side of the World
+title: "Master and Commander: The Far Side of the World"
 year: 2003
 director: Peter Weir
 genre: [adventure, drama, war]
