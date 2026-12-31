@@ -1,25 +1,25 @@
 ---
 type: brief
-brief_date: 2026-12-30
-generated: "2026-12-30T06:14"
+brief_date: 2026-12-31
+generated: "2026-12-31T06:14"
 plan_status: provisional
-headline: "Patrick, a cold, blustery 24° on the summit today, so ski it as a half day after the fog lifts; Thursday and New Year's Day are the sunny full days."
+headline: "Patrick, this is the full day you've been waiting for: sunny, calm and 33° on the summit once the fog burns off by 10, and the ABIM questions are the one thing to clear before midnight."
 discretionary_hours: 0
 voice_applied: []
 day_start: "08:00"
 acts:
   - label: "8 AM – 12 PM"
     until: "12:00"
-    text: "Freezing fog and gusts to 36 mph on the summit, wind chill well below the 24° reading."
-    motif: ""
+    text: "Freezing fog lifts by 10 and the wind goes calm; first chair into a sunny morning."
+    motif: "sun"
   - label: "12 – 4 PM"
     until: "16:00"
-    text: "Partly sunny and still breezy; the fog clears by 3, the best stretch for a few hours on last night's snow."
+    text: "Mostly sunny and near 33°, the best afternoon of the trip so far."
     motif: "sun"
   - label: "4 – 9 PM"
     until: "21:00"
-    text: "Clearing and cold, 13° overnight, with the wind easing ahead of a calm, sunny Thursday."
-    motif: "birds"
+    text: "Clouds build into a calm, cold New Year's Eve, low 16°; a good evening for the LKA questions before they expire."
+    motif: "flag"
 events: []
 about: >-
   Today's plan, written provisionally every morning by Claude (Daily planner scheduled task) and rendered in
@@ -29,11 +29,11 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Mostly sunny and dry, high 43° with gusts to 14 mph; clear tonight, low 20°.
+**Fishersville.** Partly sunny and dry, high 44° with a light breeze; mainly clear tonight, low 24°.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Partly sunny and 24° today after a slight chance of early snow, with patchy freezing fog until 3pm and northwest gusts to 36 mph; partly cloudy tonight, low 13°. Thursday is sunny and 34° with the wind going calm, New Year's Day is partly sunny and 37°, then snow turning to rain and snow Friday night (60%), a chance of rain and snow Saturday morning at 34°, and a sunny Sunday at 38°.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Saturday brings a 20% chance of snow before 1pm, mostly cloudy at 32° with gusts to 29 mph, and Sunday is sunny at 38°, with Monday mostly sunny at 37° for the last morning. Today is mostly sunny and 33° after freezing fog until 10am, with the wind going calm, and tonight clouds increase with a low of 16°. New Year's Day is sunny and 37°, then snow is likely after 1am Friday night (under an inch). No NWS hazards.
 
-**Freezing and snow, 7 days:** Snowshoe: today 24°, tonight 13°, Thursday night 16°, New Year's night 30°, Saturday night 21°, Sunday night 21°, Monday night 26°. Fishersville: tonight 20°, Thursday night 23°, New Year's night 31°, Saturday night 22°, Sunday night 21°, Monday night 26°, Tuesday night 31°. Snow at Snowshoe: 20% before 7am today, snow then rain and snow New Year's night (60%), a chance of rain and snow Saturday morning, 30% Monday and 40% Monday night. Fishersville: a shower turning to freezing New Year's night, and rain with some freezing rain Tuesday night.
+**Freezing and snow, 7 days:** Snowshoe: tonight 16°, New Year's night 30°, Saturday 32°, Saturday night 15°, Sunday night 18°, Monday night 25°, Tuesday night 30°. Fishersville: tonight 24°, Saturday night 22°, Sunday night 21°, Monday night 29°, Tuesday night 31°. Snow at Snowshoe: under an inch late New Year's night, 20% Saturday morning, 30% Monday night, rain and snow Tuesday night (50%). Fishersville: a 21% chance of a wintry mix New Year's night.
 
 ## Today
 
@@ -41,8 +41,8 @@ about: >-
 No decisions this morning; the plan stands.
 
 **Needs attention**
-1. **[Vincent's personal statement](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1885958051599539808)** Vincent [shared his Personal Statement](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1885958051599539808) last night and invited you to edit; worth a read on a slow afternoon if application deadlines fall around the first of the year.
-2. **[Check Cal Pep reservations](https://app.todoist.com/app/task/6j4M3xPhRW4gFjww)** The [every-two-weeks check](https://app.todoist.com/app/task/6j4M3xPhRW4gFjww) on whether the May 28 dinner date has opened comes due today; a two-minute look.
+1. **[ABIM LKA questions](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886010534352027346)** The [ABIM reminder](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886010534352027346) says this quarter's questions expire today; an hour after skiing keeps the quarter from lapsing.
+2. **[Vincent's personal statement](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1885958051599539808)** The [shared draft](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1885958051599539808) is unopened; many application deadlines fall on January 1.
 
 **For Claude**
 No open requests.
@@ -50,4 +50,4 @@ No open requests.
 **Schedule**
 - Today through Friday: off, at Snowshoe; Monday the 4th off as well, back Tuesday the 5th.
 
-<small>Written 6:14am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville), NWS Snowshoe (updated 5:34am, no hazards) and Patrick's holiday schedule.</small>
+<small>Written 6:14am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville), NWS Snowshoe (updated 4:03am, no hazards) and Patrick's holiday schedule.</small>
