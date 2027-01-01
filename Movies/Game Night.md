@@ -7,9 +7,9 @@ rating: R
 rotten_tomatoes: 85
 runtime_minutes: 100
 family_friendly: true
-watched: false
-date_watched:
-my_rating:
+watched: true
+date_watched: 2026-12-31
+my_rating: 4.5
 planned: 2026-12-29
 ---
 

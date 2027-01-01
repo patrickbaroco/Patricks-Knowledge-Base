@@ -7,9 +7,9 @@ rating: R
 rotten_tomatoes: 68
 runtime_minutes: 99
 family_friendly: true
-watched: false
+watched: true
 date_watched:
-my_rating:
+my_rating: 5
 ---
 
 Ten years on, Columbus, Tallahassee, Wichita and Little Rock leave their home in the White House and head back on the road, facing evolved zombies and new human survivors.
