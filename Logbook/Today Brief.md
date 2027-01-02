@@ -1,24 +1,24 @@
 ---
 type: brief
-brief_date: 2027-01-01
-generated: "2027-01-01T06:14"
+brief_date: 2027-01-02
+generated: "2027-01-02T06:14"
 plan_status: provisional
-headline: "Happy New Year, Patrick: a mild, light-wind ski day at 37°, and a two-minute look at the house thermostat before you head out."
+headline: "Patrick, a gusty, icy start on the mountain that clears to sun by late morning; ski the afternoon, and save the legs for a sunny, calm Sunday."
 discretionary_hours: 0
 voice_applied: []
 day_start: "08:00"
 acts:
-  - label: "8 AM – 12 PM"
-    until: "12:00"
-    text: "Check the ecobee app, then a partly sunny morning on the mountain with a light west wind."
-    motif: "sun"
-  - label: "12 – 4 PM"
+  - label: "8 – 11 AM"
+    until: "11:00"
+    text: "Light snow and freezing rain end by 9, with north gusts near 38 mph and clouds breaking."
+    motif: ""
+  - label: "11 AM – 4 PM"
     until: "16:00"
-    text: "Near 37° and soft; a good full-day finish."
+    text: "Mostly sunny and 28° as the wind eases to 10 to 15 mph, the better half of the day."
     motif: "sun"
   - label: "4 – 9 PM"
     until: "21:00"
-    text: "Clouds thicken tonight ahead of a wintry mix after 2am."
+    text: "Clear and cold, 16° tonight."
     motif: "birds"
 events: []
 about: >-
@@ -29,11 +29,11 @@ about: >-
 
 ## Forecasts
 
-**Fishersville.** Clouds and sun and dry, high 47°; cloudy tonight, low 32°, with a 25% chance of a wintry mix.
+**Fishersville.** Mostly cloudy and dry with north gusts to 21 mph, high 43°; clear tonight, low 20°.
 
-**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** Saturday starts with a chance of snow and freezing rain before 7am, then turns mostly sunny but blustery at 29° with gusts to 37 mph, and Sunday is sunny and 38° with the wind going calm, with Monday mostly sunny at 39° for the drive home. Today is partly sunny and 37° with a light west wind; tonight brings a 40% chance of snow, freezing rain and sleet after 2am, low 26°, gusts to 31 mph. No NWS hazards.
+**Snowshoe.** ❄️ **Snow in the Snowshoe forecast. Ski season!** A chance of snow and freezing rain before 8am gives way to a slight chance of snow until 9, then clouds break to mostly sunny skies at 28°, with north winds gusting to 38 mph in the morning and easing in the afternoon; tonight is mostly clear, low 16°. Sunday is sunny and 37° with a light northeast wind, the pick of the weekend, and Monday stays mostly sunny at 41° for the last morning. NWS has a Special Weather Statement out for the area.
 
-**Freezing and snow, 7 days:** Snowshoe: tonight 26°, Saturday 29°, Saturday night 14°, Sunday night 18°, Monday night 25°, Tuesday night 31°. Fishersville: tonight 32°, Saturday night 20°, Sunday night 19°, Monday night 22°, Tuesday night 31°. Frozen precipitation at Snowshoe: snow, freezing rain and sleet tonight after 2am (40%, light), the same before 7am Saturday, and a chance of freezing rain early Wednesday morning. Fishersville: a 25% chance of a wintry mix tonight.
+**Freezing and snow, 7 days:** Snowshoe: today 28°, tonight 16°, Sunday night 16°, Monday night 22°, Tuesday night 27°. Fishersville: tonight 20°, Sunday night 17°, Monday night 19°, Tuesday night 28°. Frozen precipitation: at Snowshoe a chance of light snow and freezing rain before 8am and a slight chance of snow until 9am today; none in Fishersville.
 
 ## Today
 
@@ -41,8 +41,8 @@ about: >-
 No decisions this morning; the plan stands.
 
 **Needs attention**
-1. **[House thermostat](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886128155648070763)** [ecobee alerts](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886128155648070763) at 4:19pm yesterday had the upstairs at 49° and the main floor at 50°, at or below your 50° minimum; with nights near 20° this weekend, check in the app that the heat is holding before three more days away.
-2. **[Card declined on two subscriptions](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886132038496645478)** [Daily Stoic](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886132038496645478) could not charge your card, and [TRX](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886176861525348700) is asking for updated billing; if a card was replaced, other renewals may fail too. It can wait until you're home.
+1. **[House thermostat](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886128155648070763)** No new [ecobee alert](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886128155648070763) since Thursday afternoon's 49° reading; with Fishersville at 17° to 20° the next three nights, a glance in the app confirms the heat is holding.
+2. **[Card declined on two subscriptions](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886132038496645478)** [Daily Stoic](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886132038496645478) and [TRX](https://mail.google.com/mail/?authuser=patrick@baroco.me#all/thread-f:1886176861525348700) both failed to charge; it can wait until you're home.
 
 **For Claude**
 No open requests.
@@ -50,4 +50,4 @@ No open requests.
 **Schedule**
 - Off through Monday the 4th at Snowshoe; back Tuesday the 5th.
 
-<small>Written 6:14am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville), NWS Snowshoe (updated 5:03am, no hazards) and Patrick's holiday schedule.</small>
+<small>Written 6:14am from the voice inbox (no waiting entries), Google Calendar, Todoist, Gmail, AccuWeather (Fishersville), NWS Snowshoe (updated 5:18am, Special Weather Statement) and Patrick's holiday schedule.</small>
